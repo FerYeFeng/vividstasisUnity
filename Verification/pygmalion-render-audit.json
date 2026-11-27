@@ -1,0 +1,119 @@
+{
+    "results": [
+        {
+            "chart": "Charts/acolyte/OPENING.vsb",
+            "controller": "",
+            "error": "",
+            "notes": 310,
+            "total": 511,
+            "resolved": 511,
+            "score": 1010000,
+            "commands": 228,
+            "updateMs": 0.0996211111111112,
+            "drawMs": 1.8813072222222214,
+            "missing": [],
+            "visibilityErrors": [],
+            "modNames": []
+        },
+        {
+            "chart": "Charts/pygmalion/OPENING.vsb",
+            "controller": "obj_base_gimmick",
+            "error": "",
+            "notes": 425,
+            "total": 636,
+            "resolved": 636,
+            "score": 1010000,
+            "commands": 265,
+            "updateMs": 0.11453499999999996,
+            "drawMs": 1.8834961111111118,
+            "missing": [],
+            "visibilityErrors": [],
+            "modNames": [
+                "notealp",
+                "velocity",
+                "noterot",
+                "wave",
+                "boost_distance",
+                "fx_glow",
+                "beat",
+                "yoffset",
+                "drawdist"
+            ]
+        },
+        {
+            "chart": "Charts/pygmalion/MIDDLE.vsb",
+            "controller": "obj_base_gimmick",
+            "error": "",
+            "notes": 811,
+            "total": 1063,
+            "resolved": 1063,
+            "score": 1010000,
+            "commands": 366,
+            "updateMs": 0.1330288888888889,
+            "drawMs": 2.3367355555555555,
+            "missing": [],
+            "visibilityErrors": [],
+            "modNames": [
+                "notealp",
+                "velocity",
+                "wave",
+                "boost_distance",
+                "fx_glow",
+                "noterot",
+                "beat",
+                "yoffset",
+                "drawdist"
+            ]
+        },
+        {
+            "chart": "Charts/pygmalion/FINALE.vsb",
+            "controller": "obj_base_gimmick",
+            "error": "",
+            "notes": 937,
+            "total": 1280,
+            "resolved": 1280,
+            "score": 1010000,
+            "commands": 364,
+            "updateMs": 0.1820144444444445,
+            "drawMs": 2.5249877777777787,
+            "missing": [],
+            "visibilityErrors": [],
+            "modNames": [
+                "notealp",
+                "velocity",
+                "noterot",
+                "wave",
+                "boost_distance",
+                "fx_glow",
+                "beat",
+                "yoffset",
+                "drawdist"
+            ]
+        },
+        {
+            "chart": "Charts/pygmalion/ENCORE.vsb",
+            "controller": "obj_base_gimmick",
+            "error": "",
+            "notes": 1260,
+            "total": 1652,
+            "resolved": 1652,
+            "score": 1010000,
+            "commands": 433,
+            "updateMs": 0.11915499999999999,
+            "drawMs": 2.56116888888889,
+            "missing": [],
+            "visibilityErrors": [],
+            "modNames": [
+                "notealp",
+                "velocity",
+                "noterot",
+                "wave",
+                "boost_distance",
+                "fx_glow",
+                "beat",
+                "yoffset",
+                "drawdist"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 45c68eb18b0eac070b5d02662438183f
+TextureImporter:
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+  textureSettings:
+    filterMode: 0
+  nPOTScale: 0
+  maxTextureSize: 8192
+  textureCompression: 0
+  textureType: 0

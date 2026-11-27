@@ -1,0 +1,629 @@
+{
+  "buttons": [
+    {
+      "title": "Begin Chapter 6",
+      "icon": "sp_icon_ch6",
+      "conditions": [
+        0
+      ],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 0,
+      "destination": "scene_story",
+      "graphic": 8,
+      "menuTransition": false,
+      "episode": "ss_c1_ex1_1",
+      "action": "room"
+    },
+    {
+      "title": "Begin Chapter 5",
+      "icon": "sp_icon_ch5",
+      "conditions": [
+        4
+      ],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 0,
+      "destination": "scene_story",
+      "graphic": 8,
+      "menuTransition": false,
+      "episode": "ss_c1_e23_1",
+      "action": "room"
+    },
+    {
+      "title": "Begin Chapter 3",
+      "icon": "sp_icon_ch3",
+      "conditions": [
+        8
+      ],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 0,
+      "destination": "scene_story",
+      "graphic": 8,
+      "menuTransition": false,
+      "episode": "ss_c1_e16_1",
+      "action": "room"
+    },
+    {
+      "title": "Begin Chapter 2",
+      "icon": "sp_icon_ch2",
+      "conditions": [
+        12
+      ],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 0,
+      "destination": "scene_story",
+      "graphic": 8,
+      "menuTransition": false,
+      "episode": "ss_c1_e8_1",
+      "action": "room"
+    },
+    {
+      "title": "??????",
+      "icon": "sp_icon_hexima",
+      "conditions": [
+        16
+      ],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 0,
+      "destination": "scene_nh_opening_story",
+      "graphic": 8,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "Rhythm Play",
+      "icon": "sp_icon_rhythm_play",
+      "conditions": [],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 0,
+      "destination": "scene_songselect_old",
+      "graphic": 0,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "Worldcross Play",
+      "icon": "sp_icon_multiplayer",
+      "conditions": [],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 1,
+      "destination": "scene_multiplayer_lobby",
+      "graphic": 1,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "Course Mode",
+      "icon": "sp_icon_course_mode",
+      "conditions": [],
+      "unlockProgress": 9,
+      "unlockText": "Complete Chapter 2",
+      "obfuscate": 1,
+      "destination": "scene_courseselect",
+      "graphic": 2,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "Song Shop",
+      "icon": "sp_icon_song_shop",
+      "conditions": [],
+      "unlockProgress": 3,
+      "unlockText": "Complete Chapter 1",
+      "obfuscate": 1,
+      "destination": "scene_newstore",
+      "graphic": 3,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "Node Flowchart",
+      "icon": "sp_icon_ch0story",
+      "conditions": [],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 1,
+      "destination": "scene_eventline",
+      "graphic": 4,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "NEUTRON:HEXIMA",
+      "icon": "sp_icon_hexima",
+      "conditions": [
+        20
+      ],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 0,
+      "destination": "scene_neutronhexima",
+      "graphic": 8,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "Soundscan",
+      "icon": "sp_icon_soundscan",
+      "conditions": [],
+      "unlockProgress": 16,
+      "unlockText": "Complete Chapter 4",
+      "obfuscate": 1,
+      "destination": "scene_soundscan",
+      "graphic": 5,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "Betweenspace",
+      "icon": "sp_icon_node_flowchart",
+      "conditions": [
+        24
+      ],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 1,
+      "destination": "",
+      "graphic": 8,
+      "menuTransition": false,
+      "episode": "",
+      "action": "betweenspace"
+    },
+    {
+      "title": "Tamasatchi",
+      "icon": "sp_icon_tama",
+      "conditions": [
+        27
+      ],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 1,
+      "destination": "scene_tamasatchi",
+      "graphic": 7,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "Profile",
+      "icon": "sp_icon_profile",
+      "conditions": [],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 2,
+      "destination": "",
+      "graphic": 8,
+      "menuTransition": false,
+      "episode": "",
+      "action": "profile"
+    },
+    {
+      "title": "Rating List",
+      "icon": "sp_icon_rating_list",
+      "conditions": [],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 1,
+      "destination": "",
+      "graphic": 8,
+      "menuTransition": false,
+      "episode": "",
+      "action": "rating"
+    },
+    {
+      "title": "Character Change",
+      "icon": "sp_icon_character",
+      "conditions": [],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 1,
+      "destination": "",
+      "graphic": 8,
+      "menuTransition": false,
+      "episode": "",
+      "action": "characters"
+    },
+    {
+      "title": "Credits",
+      "icon": "sp_icon_credits",
+      "conditions": [],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 1,
+      "destination": "scene_credits",
+      "graphic": 8,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    },
+    {
+      "title": "System Options",
+      "icon": "sp_icon_system_options",
+      "conditions": [],
+      "unlockProgress": 0,
+      "unlockText": "",
+      "obfuscate": 0,
+      "destination": "scene_options",
+      "graphic": 8,
+      "menuTransition": true,
+      "episode": "",
+      "action": "room"
+    }
+  ],
+  "ratingClasses": [
+    {
+      "threshold": 0,
+      "name": "Initiate",
+      "font": 0,
+      "plus": 0
+    },
+    {
+      "threshold": 2.0,
+      "name": "Aqua",
+      "font": 1,
+      "plus": 0
+    },
+    {
+      "threshold": 4.0,
+      "name": "Aqua+",
+      "font": 1,
+      "plus": 1
+    },
+    {
+      "threshold": 6.0,
+      "name": "Emerald",
+      "font": 2,
+      "plus": 0
+    },
+    {
+      "threshold": 8.0,
+      "name": "Emerald+",
+      "font": 2,
+      "plus": 1
+    },
+    {
+      "threshold": 10.0,
+      "name": "Amethyst",
+      "font": 3,
+      "plus": 0
+    },
+    {
+      "threshold": 11.0,
+      "name": "Amethyst+",
+      "font": 3,
+      "plus": 1
+    },
+    {
+      "threshold": 12.0,
+      "name": "Citrine",
+      "font": 4,
+      "plus": 0
+    },
+    {
+      "threshold": 13.0,
+      "name": "Citrine+",
+      "font": 4,
+      "plus": 1
+    },
+    {
+      "threshold": 14.0,
+      "name": "Coral",
+      "font": 5,
+      "plus": 0
+    },
+    {
+      "threshold": 14.5,
+      "name": "Coral+",
+      "font": 5,
+      "plus": 1
+    },
+    {
+      "threshold": 15.0,
+      "name": "Diamond",
+      "font": 6,
+      "plus": 0
+    },
+    {
+      "threshold": 15.5,
+      "name": "Diamond+",
+      "font": 6,
+      "plus": 1
+    },
+    {
+      "threshold": 16.0,
+      "name": "Topaz",
+      "font": 7,
+      "plus": 0
+    },
+    {
+      "threshold": 16.5,
+      "name": "Topaz+",
+      "font": 7,
+      "plus": 1
+    },
+    {
+      "threshold": 17.0,
+      "name": "Quartz",
+      "font": 8,
+      "plus": 0
+    },
+    {
+      "threshold": 17.5,
+      "name": "Quartz+",
+      "font": 8,
+      "plus": 1
+    },
+    {
+      "threshold": 18.0,
+      "name": "Peridot",
+      "font": 9,
+      "plus": 0
+    },
+    {
+      "threshold": 18.25,
+      "name": "Peridot+",
+      "font": 9,
+      "plus": 1
+    },
+    {
+      "threshold": 18.5,
+      "name": "Peridot++",
+      "font": 9,
+      "plus": 2
+    },
+    {
+      "threshold": 18.75,
+      "name": "Peridot+++",
+      "font": 9,
+      "plus": 3
+    },
+    {
+      "threshold": 19.0,
+      "name": "Fluorite",
+      "font": 10,
+      "plus": 0
+    },
+    {
+      "threshold": 19.25,
+      "name": "Fluorite+",
+      "font": 10,
+      "plus": 1
+    },
+    {
+      "threshold": 19.5,
+      "name": "Fluorite++",
+      "font": 10,
+      "plus": 2
+    },
+    {
+      "threshold": 19.75,
+      "name": "Fluorite+++",
+      "font": 10,
+      "plus": 3
+    },
+    {
+      "threshold": 20.0,
+      "name": "Absolute",
+      "font": 11,
+      "plus": 0
+    },
+    {
+      "threshold": 20.5,
+      "name": "Absolute+",
+      "font": 11,
+      "plus": 1
+    },
+    {
+      "threshold": 21.0,
+      "name": "Absolute++",
+      "font": 11,
+      "plus": 2
+    },
+    {
+      "threshold": 21.5,
+      "name": "Absolute+++",
+      "font": 11,
+      "plus": 3
+    },
+    {
+      "threshold": 22.0,
+      "name": "Supernova",
+      "font": 11,
+      "plus": 4
+    },
+    {
+      "threshold": 99.0,
+      "name": "Error",
+      "font": 11,
+      "plus": 4
+    }
+  ],
+  "nodes": [
+    {
+      "op": "binary",
+      "text": "==",
+      "children": [
+        1,
+        3
+      ]
+    },
+    {
+      "op": "member",
+      "text": "story_progress",
+      "children": [
+        2
+      ]
+    },
+    {
+      "op": "name",
+      "text": "global",
+      "children": []
+    },
+    {
+      "op": "number",
+      "number": 23.0,
+      "children": []
+    },
+    {
+      "op": "binary",
+      "text": "==",
+      "children": [
+        5,
+        7
+      ]
+    },
+    {
+      "op": "member",
+      "text": "story_progress",
+      "children": [
+        6
+      ]
+    },
+    {
+      "op": "name",
+      "text": "global",
+      "children": []
+    },
+    {
+      "op": "number",
+      "number": 16.0,
+      "children": []
+    },
+    {
+      "op": "binary",
+      "text": "==",
+      "children": [
+        9,
+        11
+      ]
+    },
+    {
+      "op": "member",
+      "text": "story_progress",
+      "children": [
+        10
+      ]
+    },
+    {
+      "op": "name",
+      "text": "global",
+      "children": []
+    },
+    {
+      "op": "number",
+      "number": 9.0,
+      "children": []
+    },
+    {
+      "op": "binary",
+      "text": "==",
+      "children": [
+        13,
+        15
+      ]
+    },
+    {
+      "op": "member",
+      "text": "story_progress",
+      "children": [
+        14
+      ]
+    },
+    {
+      "op": "name",
+      "text": "global",
+      "children": []
+    },
+    {
+      "op": "number",
+      "number": 3.0,
+      "children": []
+    },
+    {
+      "op": "binary",
+      "text": "==",
+      "children": [
+        17,
+        19
+      ]
+    },
+    {
+      "op": "member",
+      "text": "alpha_story_progress",
+      "children": [
+        18
+      ]
+    },
+    {
+      "op": "name",
+      "text": "global",
+      "children": []
+    },
+    {
+      "op": "number",
+      "number": 5.0,
+      "children": []
+    },
+    {
+      "op": "binary",
+      "text": ">=",
+      "children": [
+        21,
+        23
+      ]
+    },
+    {
+      "op": "member",
+      "text": "alpha_story_progress",
+      "children": [
+        22
+      ]
+    },
+    {
+      "op": "name",
+      "text": "global",
+      "children": []
+    },
+    {
+      "op": "number",
+      "number": 6.0,
+      "children": []
+    },
+    {
+      "op": "call",
+      "children": [
+        25,
+        26
+      ]
+    },
+    {
+      "op": "name",
+      "text": "get_story_flag",
+      "children": []
+    },
+    {
+      "op": "string",
+      "text": "read19",
+      "children": []
+    },
+    {
+      "op": "name",
+      "text": "tama_unlock",
+      "children": []
+    }
+  ]
+}

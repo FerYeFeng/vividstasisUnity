@@ -1,0 +1,557 @@
+[
+  {
+    "name": "initiategame",
+    "emptyEvents": [
+      "Other_11",
+      "Other_12"
+    ]
+  },
+  {
+    "name": "o_00_movieplayer",
+    "emptyEvents": [
+      "Alarm_1",
+      "Draw_64",
+      "KeyPress_17"
+    ]
+  },
+  {
+    "name": "o_af2024_movieplayer",
+    "emptyEvents": [
+      "Alarm_1",
+      "Step_0",
+      "Draw_64",
+      "KeyPress_17"
+    ]
+  },
+  {
+    "name": "o_ch0_sg_encore",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_ch2_credits",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_ch2introslam",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_ch3_credits_badend",
+    "emptyEvents": [
+      "Alarm_0",
+      "Alarm_1",
+      "Alarm_2",
+      "KeyPress_18"
+    ]
+  },
+  {
+    "name": "o_ch3_credits",
+    "emptyEvents": [
+      "Alarm_0",
+      "Alarm_1",
+      "Alarm_2",
+      "Step_0",
+      "KeyPress_18"
+    ]
+  },
+  {
+    "name": "o_credits_letter",
+    "emptyEvents": [
+      "Other_10"
+    ]
+  },
+  {
+    "name": "o_credits_text",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "o_eventline_drawer",
+    "emptyEvents": [
+      "Alarm_0"
+    ]
+  },
+  {
+    "name": "o_eventline",
+    "emptyEvents": [
+      "KeyPress_112"
+    ]
+  },
+  {
+    "name": "o_fc_indicator",
+    "emptyEvents": [
+      "Other_16"
+    ]
+  },
+  {
+    "name": "o_firstbreath_movieplayer",
+    "emptyEvents": [
+      "Alarm_0",
+      "Alarm_1",
+      "Alarm_2"
+    ]
+  },
+  {
+    "name": "o_gameplay_sekaisenoverlay",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_glitchvfx_chroma_obj",
+    "emptyEvents": [
+      "KeyPress_32"
+    ]
+  },
+  {
+    "name": "o_glitchvfx_flow_obj",
+    "emptyEvents": [
+      "KeyPress_32"
+    ]
+  },
+  {
+    "name": "o_glitchvfx_invert_obj",
+    "emptyEvents": [
+      "KeyPress_32"
+    ]
+  },
+  {
+    "name": "o_glitchvfx_master",
+    "emptyEvents": [
+      "Create_0",
+      "Alarm_0"
+    ]
+  },
+  {
+    "name": "o_lastwish_movieplayer",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "o_miri_keypad",
+    "emptyEvents": [
+      "Mouse_4"
+    ]
+  },
+  {
+    "name": "o_msg_window",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "o_newmenu_chalpha_warn",
+    "emptyEvents": [
+      "Create_0"
+    ]
+  },
+  {
+    "name": "o_opn_duskbreakerchoice",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_opn_overlay",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "o_profile_select_2023boot",
+    "emptyEvents": [
+      "Alarm_0"
+    ]
+  },
+  {
+    "name": "o_profile_select",
+    "emptyEvents": [
+      "Alarm_0"
+    ]
+  },
+  {
+    "name": "o_pyro_movieplayer",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "o_scarletdeathclearchecker",
+    "emptyEvents": [
+      "Other_69"
+    ]
+  },
+  {
+    "name": "o_self_start",
+    "emptyEvents": [
+      "Create_0"
+    ]
+  },
+  {
+    "name": "o_songconfirm_input",
+    "emptyEvents": [
+      "KeyPress_13"
+    ]
+  },
+  {
+    "name": "o_songobject",
+    "emptyEvents": [
+      "Other_25"
+    ]
+  },
+  {
+    "name": "o_songselect_base",
+    "emptyEvents": [
+      "Mouse_60",
+      "KeyPress_119"
+    ]
+  },
+  {
+    "name": "o_songselect_shatterold",
+    "emptyEvents": [
+      "KeyPress_32"
+    ]
+  },
+  {
+    "name": "o_songselect_top_NEW",
+    "emptyEvents": [
+      "KeyPress_32"
+    ]
+  },
+  {
+    "name": "o_songselect_top",
+    "emptyEvents": [
+      "KeyPress_32"
+    ]
+  },
+  {
+    "name": "o_songselect",
+    "emptyEvents": [
+      "Other_25"
+    ]
+  },
+  {
+    "name": "o_storefinallanding",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_storelastwish",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_supernova_movieplayer",
+    "emptyEvents": [
+      "Alarm_0",
+      "Alarm_1",
+      "Alarm_2"
+    ]
+  },
+  {
+    "name": "o_techstats",
+    "emptyEvents": [
+      "KeyPress_79"
+    ]
+  },
+  {
+    "name": "o_touch_input_handler",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_transitionletter",
+    "emptyEvents": [
+      "Create_0"
+    ]
+  },
+  {
+    "name": "o_tvo_circle",
+    "emptyEvents": [
+      "Create_0",
+      "Step_0",
+      "CleanUp_0"
+    ]
+  },
+  {
+    "name": "o_tvo_key_ast",
+    "emptyEvents": [
+      "Create_0"
+    ]
+  },
+  {
+    "name": "o_tvo_key_exec",
+    "emptyEvents": [
+      "Create_0"
+    ]
+  },
+  {
+    "name": "o_tvo",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "o_unlock_c0_end",
+    "emptyEvents": [
+      "Alarm_0"
+    ]
+  },
+  {
+    "name": "o_worldcross_maintenance",
+    "emptyEvents": [
+      "Create_0"
+    ]
+  },
+  {
+    "name": "o_wws",
+    "emptyEvents": [
+      "Create_0"
+    ]
+  },
+  {
+    "name": "obj_astellion_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_ce_base_note",
+    "emptyEvents": [
+      "Mouse_6"
+    ]
+  },
+  {
+    "name": "obj_ce_divider",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_ce_seeker",
+    "emptyEvents": [
+      "Alarm_0"
+    ]
+  },
+  {
+    "name": "obj_ce_track",
+    "emptyEvents": [
+      "Alarm_0"
+    ]
+  },
+  {
+    "name": "obj_convergence_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_cutsceneHandler",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj_extendnova_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_lane",
+    "emptyEvents": [
+      "KeyPress_18"
+    ]
+  },
+  {
+    "name": "obj_lastwish_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_libertia_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_mainmenuCharacter",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj_mapmanager",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj_memories_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_menuControl",
+    "emptyEvents": [
+      "Step_0",
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_menuEffect",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj_noteArrow",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_noteEffect",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_notehit",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj_noteSwapped",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_plaudite_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_presenceold",
+    "emptyEvents": [
+      "KeyPress_27"
+    ]
+  },
+  {
+    "name": "obj_ratingDisplay",
+    "emptyEvents": [
+      "CleanUp_0"
+    ]
+  },
+  {
+    "name": "obj_sekaisen_gimmick",
+    "emptyEvents": [
+      "Other_20",
+      "Other_21"
+    ]
+  },
+  {
+    "name": "obj_self_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_songInfoWindow",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj_splash_haji_animator",
+    "emptyEvents": [
+      "Alarm_3"
+    ]
+  },
+  {
+    "name": "obj_starcrashers_gimmick",
+    "emptyEvents": [
+      "Other_20",
+      "Other_21"
+    ]
+  },
+  {
+    "name": "obj_stargazers_gimmick",
+    "emptyEvents": [
+      "Draw_64",
+      "CleanUp_0"
+    ]
+  },
+  {
+    "name": "obj_stopmotion_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_textboxHandler",
+    "emptyEvents": [
+      "Alarm_0"
+    ]
+  },
+  {
+    "name": "obj_times_gimmick",
+    "emptyEvents": [
+      "Draw_64"
+    ]
+  },
+  {
+    "name": "obj_titlemenu",
+    "emptyEvents": [
+      "Alarm_0",
+      "KeyPress_13",
+      "KeyPress_18"
+    ]
+  },
+  {
+    "name": "obj_transitionLeft",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj_transitionMasterTemp",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj_transitionRight",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "obj3DCam",
+    "emptyEvents": [
+      "Step_0"
+    ]
+  },
+  {
+    "name": "oCoroutineManager",
+    "emptyEvents": [
+      "Create_0"
+    ]
+  }
+]

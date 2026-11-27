@@ -1,0 +1,747 @@
+{
+  "packs": 14,
+  "songs": 202,
+  "verifiedStats": 629,
+  "invalidOrMissingStats": [
+    "Charts/terabyte/MIDDLE.vsb",
+    "Charts/minus1/FINALE.vsb",
+    "Charts/321/MIDDLE.vsb",
+    "Charts/321/FINALE.vsb",
+    "Charts/31vc1/OPENING.vsb",
+    "Charts/31vc1/MIDDLE.vsb",
+    "Charts/31vc1/FINALE.vsb",
+    "Charts/c3c/OPENING.vsb",
+    "Charts/c3c/MIDDLE.vsb",
+    "Charts/acolyte/FINALE.vsb",
+    "Charts/astellion/OPENING.vsb",
+    "Charts/astellion/MIDDLE.vsb",
+    "Charts/astellion/FINALE.vsb",
+    "Charts/badsecret/OPENING.vsb",
+    "Charts/badsecret/MIDDLE.vsb",
+    "Charts/collab_battle/OPENING.vsb",
+    "Charts/collab_battle/MIDDLE.vsb",
+    "Charts/collab_battle/FINALE.vsb",
+    "Charts/candy/FINALE.vsb",
+    "Charts/collab_city/OPENING.vsb",
+    "Charts/collab_city/MIDDLE.vsb",
+    "Charts/collab_city/FINALE.vsb",
+    "Charts/claudia/FINALE.vsb",
+    "Charts/libertia/OPENING.vsb",
+    "Charts/libertia/MIDDLE.vsb",
+    "Charts/libertia/FINALE.vsb",
+    "Charts/libertia/ENCORE.vsb",
+    "Charts/credits/OPENING.vsb",
+    "Charts/credits/MIDDLE.vsb",
+    "Charts/credits/FINALE.vsb",
+    "Charts/crosshatch/OPENING.vsb",
+    "Charts/collab_8boss2/ENCORE.vsb",
+    "Charts/doppelganger/MIDDLE.vsb",
+    "Charts/doppelganger/FINALE.vsb",
+    "Charts/energy/ENCORE.vsb",
+    "Charts/fuli/OPENING.vsb",
+    "Charts/fuli/MIDDLE.vsb",
+    "Charts/fuli/FINALE.vsb",
+    "Charts/grode/ENCORE.vsb",
+    "Charts/creation/FINALE.vsb",
+    "Charts/lostcity/FINALE.vsb",
+    "Charts/nightshade/MIDDLE.vsb",
+    "Charts/nightshade/FINALE.vsb",
+    "Charts/opslimone/FINALE.vsb",
+    "Charts/confecute/MIDDLE.vsb",
+    "Charts/pictured/FINALE.vsb",
+    "Charts/collab_garden/OPENING.vsb",
+    "Charts/revelation/OPENING.vsb",
+    "Charts/revelation/MIDDLE.vsb",
+    "Charts/collab_8boss1/FINALE.vsb",
+    "Charts/spelldiver/OPENING.vsb",
+    "Charts/spelldiver/MIDDLE.vsb",
+    "Charts/spelldiver/FINALE.vsb",
+    "Charts/collab_star/OPENING.vsb",
+    "Charts/supernova/OPENING.vsb",
+    "Charts/supernova/MIDDLE.vsb",
+    "Charts/supernova/FINALE.vsb",
+    "Charts/synthesis/OPENING.vsb",
+    "Charts/synthesis/FINALE.vsb",
+    "Charts/synthesizerparty/OPENING.vsb",
+    "Charts/synthesizerparty/MIDDLE.vsb",
+    "Charts/synthesizerparty/FINALE.vsb",
+    "Charts/collab_trip/MIDDLE.vsb",
+    "Charts/utf/OPENING.vsb",
+    "Charts/valor/FINALE.vsb",
+    "Charts/wavetapper/FINALE.vsb",
+    "Charts/dragon/OPENING.vsb",
+    "Charts/dragon/MIDDLE.vsb"
+  ],
+  "recalculatedStats": 68,
+  "cacheDifferences": [
+    {
+      "file": "Charts/terabyte/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 16.327059,
+      "calculated": 14.763829787234044
+    },
+    {
+      "file": "Charts/terabyte/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 31.452059,
+      "calculated": 28.630851063829788
+    },
+    {
+      "file": "Charts/apocalypse/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 19.054657,
+      "calculated": 18.692307692307693
+    },
+    {
+      "file": "Charts/apocalypse/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 29.195833,
+      "calculated": 28.64326923076923
+    },
+    {
+      "file": "Charts/apocalypse/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 38.234069,
+      "calculated": 37.5076923076923
+    },
+    {
+      "file": "Charts/apocalypse/ENCORE.vsb",
+      "key": "averageDensity",
+      "cached": 43.489706,
+      "calculated": 42.661538461538456
+    },
+    {
+      "file": "Charts/chrono/ENCORE.vsb",
+      "key": "averageDensity",
+      "cached": 8.700152,
+      "calculated": 34.333333333333336
+    },
+    {
+      "file": "Charts/chrono/ENCORE.vsb",
+      "key": "peakDensity",
+      "cached": 17.0,
+      "calculated": 51.24999999999999
+    },
+    {
+      "file": "Charts/chrono/ENCORE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 20505.627197265625
+    },
+    {
+      "file": "Charts/chrono/ENCORE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 101387.73205566406
+    },
+    {
+      "file": "Charts/claudia/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 5.794665,
+      "calculated": 11.63231707317073
+    },
+    {
+      "file": "Charts/claudia/OPENING.vsb",
+      "key": "peakDensity",
+      "cached": 10.0,
+      "calculated": 17.55
+    },
+    {
+      "file": "Charts/claudia/OPENING.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 4975.0
+    },
+    {
+      "file": "Charts/convergence/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 16.478351,
+      "calculated": 16.393846153846155
+    },
+    {
+      "file": "Charts/convergence/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 24.895876,
+      "calculated": 24.783589743589744
+    },
+    {
+      "file": "Charts/convergence/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 35.021392,
+      "calculated": 34.928205128205136
+    },
+    {
+      "file": "Charts/convergence/ENCORE.vsb",
+      "key": "averageDensity",
+      "cached": 41.383247,
+      "calculated": 41.2574358974359
+    },
+    {
+      "file": "Charts/credits/ENCORE.vsb",
+      "key": "averageDensity",
+      "cached": 14.275704,
+      "calculated": 29.041366906474824
+    },
+    {
+      "file": "Charts/credits/ENCORE.vsb",
+      "key": "peakDensity",
+      "cached": 22.4,
+      "calculated": 43.099999999999994
+    },
+    {
+      "file": "Charts/credits/ENCORE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 82849.1552734375
+    },
+    {
+      "file": "Charts/credits/ENCORE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 49117.2802734375
+    },
+    {
+      "file": "Charts/grodermx/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 3.782178,
+      "calculated": 10.479104477611939
+    },
+    {
+      "file": "Charts/grodermx/OPENING.vsb",
+      "key": "peakDensity",
+      "cached": 10.0,
+      "calculated": 25.5
+    },
+    {
+      "file": "Charts/grodermx/OPENING.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 31166.685546875
+    },
+    {
+      "file": "Charts/grodermx/OPENING.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 4749.998046875
+    },
+    {
+      "file": "Charts/grodermx/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 5.475248,
+      "calculated": 14.914925373134329
+    },
+    {
+      "file": "Charts/grodermx/MIDDLE.vsb",
+      "key": "peakDensity",
+      "cached": 15.0,
+      "calculated": 30.20000000000001
+    },
+    {
+      "file": "Charts/grodermx/MIDDLE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 36208.312744140625
+    },
+    {
+      "file": "Charts/grodermx/MIDDLE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 29916.673828125
+    },
+    {
+      "file": "Charts/collab_gormx/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 14.6,
+      "calculated": 14.324528301886792
+    },
+    {
+      "file": "Charts/collab_gormx/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 20.683333,
+      "calculated": 20.29308176100629
+    },
+    {
+      "file": "Charts/collab_gormx/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 27.623077,
+      "calculated": 27.101886792452834
+    },
+    {
+      "file": "Charts/obair/ENCORE.vsb",
+      "key": "averageDensity",
+      "cached": 11.014028,
+      "calculated": 28.93953488372093
+    },
+    {
+      "file": "Charts/obair/ENCORE.vsb",
+      "key": "peakDensity",
+      "cached": 24.0,
+      "calculated": 48.599999999999994
+    },
+    {
+      "file": "Charts/obair/ENCORE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 8898.0
+    },
+    {
+      "file": "Charts/obair/ENCORE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 23348.0
+    },
+    {
+      "file": "Charts/octava/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 10.598465,
+      "calculated": 26.241197183098596
+    },
+    {
+      "file": "Charts/octava/FINALE.vsb",
+      "key": "peakDensity",
+      "cached": 25.0,
+      "calculated": 42.39999999999999
+    },
+    {
+      "file": "Charts/octava/FINALE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 51409.02001953125
+    },
+    {
+      "file": "Charts/octava/FINALE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 45090.93359375
+    },
+    {
+      "file": "Charts/orphen/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 5.410853,
+      "calculated": 16.315584415584414
+    },
+    {
+      "file": "Charts/orphen/OPENING.vsb",
+      "key": "peakDensity",
+      "cached": 9.0,
+      "calculated": 27.0
+    },
+    {
+      "file": "Charts/orphen/OPENING.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 13300.0
+    },
+    {
+      "file": "Charts/orphen/OPENING.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 15750.0
+    },
+    {
+      "file": "Charts/orphen/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 7.829457,
+      "calculated": 22.70909090909091
+    },
+    {
+      "file": "Charts/orphen/MIDDLE.vsb",
+      "key": "peakDensity",
+      "cached": 16.0,
+      "calculated": 38.69999999999999
+    },
+    {
+      "file": "Charts/orphen/MIDDLE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 22725.0
+    },
+    {
+      "file": "Charts/orphen/MIDDLE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 28800.0
+    },
+    {
+      "file": "Charts/orphen/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 11.860465,
+      "calculated": 33.33766233766234
+    },
+    {
+      "file": "Charts/orphen/FINALE.vsb",
+      "key": "peakDensity",
+      "cached": 24.0,
+      "calculated": 57.89999999999996
+    },
+    {
+      "file": "Charts/orphen/FINALE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 24300.0
+    },
+    {
+      "file": "Charts/orphen/FINALE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 76862.5
+    },
+    {
+      "file": "Charts/pictured/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 4.519328,
+      "calculated": 10.476623376623378
+    },
+    {
+      "file": "Charts/pictured/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 8.422969,
+      "calculated": 19.516233766233768
+    },
+    {
+      "file": "Charts/safestate/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 5.063636,
+      "calculated": 12.532121212121213
+    },
+    {
+      "file": "Charts/safestate/OPENING.vsb",
+      "key": "peakDensity",
+      "cached": 9.0,
+      "calculated": 19.85
+    },
+    {
+      "file": "Charts/safestate/OPENING.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 10656.1298828125
+    },
+    {
+      "file": "Charts/safestate/OPENING.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 20468.75
+    },
+    {
+      "file": "Charts/safestate/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 6.836364,
+      "calculated": 16.62545454545455
+    },
+    {
+      "file": "Charts/safestate/MIDDLE.vsb",
+      "key": "peakDensity",
+      "cached": 15.0,
+      "calculated": 31.85
+    },
+    {
+      "file": "Charts/safestate/MIDDLE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 18406.25
+    },
+    {
+      "file": "Charts/safestate/MIDDLE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 26281.369140625
+    },
+    {
+      "file": "Charts/safestate/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 10.363636,
+      "calculated": 24.573333333333334
+    },
+    {
+      "file": "Charts/safestate/FINALE.vsb",
+      "key": "peakDensity",
+      "cached": 17.0,
+      "calculated": 39.7
+    },
+    {
+      "file": "Charts/safestate/FINALE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 36811.0
+    },
+    {
+      "file": "Charts/safestate/FINALE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 69817.5849609375
+    },
+    {
+      "file": "Charts/self/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 7.309948,
+      "calculated": 7.348421052631579
+    },
+    {
+      "file": "Charts/self/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 12.638743,
+      "calculated": 12.705263157894738
+    },
+    {
+      "file": "Charts/self/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 18.31623,
+      "calculated": 18.41263157894737
+    },
+    {
+      "file": "Charts/seraphiel/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 5.571429,
+      "calculated": 16.94345238095238
+    },
+    {
+      "file": "Charts/seraphiel/MIDDLE.vsb",
+      "key": "peakDensity",
+      "cached": 12.0,
+      "calculated": 28.800000000000004
+    },
+    {
+      "file": "Charts/seraphiel/MIDDLE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 16285.71875
+    },
+    {
+      "file": "Charts/seraphiel/MIDDLE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 31571.4140625
+    },
+    {
+      "file": "Charts/stardust/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 15.213253,
+      "calculated": 15.588888888888889
+    },
+    {
+      "file": "Charts/stardust/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 18.806024,
+      "calculated": 19.270370370370372
+    },
+    {
+      "file": "Charts/stardust/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 28.077108,
+      "calculated": 28.770370370370372
+    },
+    {
+      "file": "Charts/stargazers/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 16.875439,
+      "calculated": 16.81656976744186
+    },
+    {
+      "file": "Charts/stargazers/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 14.950437,
+      "calculated": 27.296802325581396
+    },
+    {
+      "file": "Charts/stargazers/MIDDLE.vsb",
+      "key": "peakDensity",
+      "cached": 26.0,
+      "calculated": 45.5
+    },
+    {
+      "file": "Charts/stargazers/MIDDLE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 43983.91015625
+    },
+    {
+      "file": "Charts/stargazers/MIDDLE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 33933.6064453125
+    },
+    {
+      "file": "Charts/stargazers/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 38.622807,
+      "calculated": 38.50494186046512
+    },
+    {
+      "file": "Charts/stargazers/ENCORE.vsb",
+      "key": "multiNoteCount",
+      "cached": 559.0,
+      "calculated": 561
+    },
+    {
+      "file": "Charts/stargazers/ENCORE.vsb",
+      "key": "averageDensity",
+      "cached": 41.8,
+      "calculated": 41.64360465116279
+    },
+    {
+      "file": "Charts/supernova/ENCORE.vsb",
+      "key": "averageDensity",
+      "cached": 21.682692,
+      "calculated": 37.87379807692308
+    },
+    {
+      "file": "Charts/supernova/ENCORE.vsb",
+      "key": "peakDensity",
+      "cached": 36.0,
+      "calculated": 62.099999999999994
+    },
+    {
+      "file": "Charts/supernova/ENCORE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 33689.1650390625
+    },
+    {
+      "file": "Charts/supernova/ENCORE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 175035.580078125
+    },
+    {
+      "file": "Charts/lastpage/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 3.27193,
+      "calculated": 9.505714285714285
+    },
+    {
+      "file": "Charts/lastpage/OPENING.vsb",
+      "key": "peakDensity",
+      "cached": 6.0,
+      "calculated": 15.600000000000001
+    },
+    {
+      "file": "Charts/lastpage/OPENING.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 12307.73779296875
+    },
+    {
+      "file": "Charts/lastpage/OPENING.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 10692.3125
+    },
+    {
+      "file": "Charts/lastpage/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 5.087719,
+      "calculated": 14.94857142857143
+    },
+    {
+      "file": "Charts/lastpage/MIDDLE.vsb",
+      "key": "peakDensity",
+      "cached": 9.0,
+      "calculated": 24.700000000000003
+    },
+    {
+      "file": "Charts/lastpage/MIDDLE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 17538.5029296875
+    },
+    {
+      "file": "Charts/lastpage/MIDDLE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 20999.9296875
+    },
+    {
+      "file": "Charts/lastpage/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 7.482456,
+      "calculated": 21.995714285714286
+    },
+    {
+      "file": "Charts/lastpage/FINALE.vsb",
+      "key": "peakDensity",
+      "cached": 15.0,
+      "calculated": 38.85000000000001
+    },
+    {
+      "file": "Charts/lastpage/FINALE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 10076.8974609375
+    },
+    {
+      "file": "Charts/lastpage/FINALE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 33153.814453125
+    },
+    {
+      "file": "Charts/there/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 4.850538,
+      "calculated": 7.472083333333333
+    },
+    {
+      "file": "Charts/there/MIDDLE.vsb",
+      "key": "averageDensity",
+      "cached": 8.822581,
+      "calculated": 13.6225
+    },
+    {
+      "file": "Charts/there/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 11.268817,
+      "calculated": 17.451666666666668
+    },
+    {
+      "file": "Charts/tormented/FINALE.vsb",
+      "key": "averageDensity",
+      "cached": 11.105145,
+      "calculated": 30.006711409395972
+    },
+    {
+      "file": "Charts/tormented/FINALE.vsb",
+      "key": "peakDensity",
+      "cached": 18.0,
+      "calculated": 47.25
+    },
+    {
+      "file": "Charts/tormented/FINALE.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 64388.818359375
+    },
+    {
+      "file": "Charts/tormented/FINALE.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 116583.2578125
+    },
+    {
+      "file": "Charts/collab_trip/OPENING.vsb",
+      "key": "averageDensity",
+      "cached": 6.161285,
+      "calculated": 12.335763888888888
+    },
+    {
+      "file": "Charts/collab_trip/OPENING.vsb",
+      "key": "peakDensity",
+      "cached": 10.0,
+      "calculated": 17.5
+    },
+    {
+      "file": "Charts/collab_trip/OPENING.vsb",
+      "key": "jackStat",
+      "cached": 0.0,
+      "calculated": 4473.703125
+    },
+    {
+      "file": "Charts/collab_trip/OPENING.vsb",
+      "key": "chainStat",
+      "cached": 0.0,
+      "calculated": 23999.96484375
+    }
+  ],
+  "ungroupedSongs": [
+    "tutorial"
+  ]
+}

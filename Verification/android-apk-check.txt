@@ -1,0 +1,1 @@
+PASS: ARM64 Unity/IL2CPP/FMOD libraries; bootstrap + Main scenes; Java content picker and FMOD bridge; import callbacks and touch controls preserved.

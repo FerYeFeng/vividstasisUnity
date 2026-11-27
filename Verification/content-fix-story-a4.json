@@ -1,0 +1,1 @@
+[{"script":"ss_c1_ea4_1","language":0,"frames":84,"dialogue":3,"destination":"scene_2023boot","missing":[],"lastText":"Rest well, Dawn Hisomeru.","objects":["o_a4_choice","o_a4_dawnvoid","o_bg","o_cutsceneConductor","o_SharedTweener","o_story_tint","o_textbox","obj_textboxHandler","oCoroutineManager"],"status":"pass"}]

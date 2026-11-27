@@ -1,0 +1,22 @@
+{
+    "results": [
+        {
+            "chart": "Charts/convergence/OPENING_STORY.vsb",
+            "audio": "Audio/convergence.ogg",
+            "status": "pass",
+            "error": ""
+        },
+        {
+            "chart": "Charts/dual/SHATTER.vsb",
+            "audio": "Audio/Original/music_chart_dual.ogg",
+            "status": "pass",
+            "error": ""
+        },
+        {
+            "chart": "Charts/convergence/FINALE_STORY.vsb",
+            "audio": "Audio/convergence.ogg",
+            "status": "pass",
+            "error": ""
+        }
+    ]
+}

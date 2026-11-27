@@ -1,0 +1,1 @@
+PASS: selection settings mouse entry; Gameplay > Tilted Lane Settings mouse entry; independently saved 5.4/8.2 speeds; both modes entered actual gameplay; track-only tilt with upright HUD; 40% combo opacity; screenshots captured.

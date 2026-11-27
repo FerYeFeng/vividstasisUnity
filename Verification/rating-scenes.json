@@ -1,0 +1,51 @@
+{
+  "scenes": [
+    {
+      "scene": "Courses.unity",
+      "objects": 634,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Credits.unity",
+      "objects": 634,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Gameplay.unity",
+      "objects": 634,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Main.unity",
+      "objects": 634,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "MainMenu.unity",
+      "objects": 634,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "SongSelect.unity",
+      "objects": 634,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "SongShop.unity",
+      "objects": 634,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Worldcross.unity",
+      "objects": 634,
+      "allBindingsAssigned": true
+    }
+  ],
+  "titles": 162,
+  "catalogSongs": 202,
+  "recordedChartKeys": 697,
+  "backgrounds": 6,
+  "launchedGame": false,
+  "liveSteamVerified": false,
+  "runtimeImageExportVerified": false
+}

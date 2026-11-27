@@ -1,0 +1,1 @@
+PASS: real GPU orthogonal/perspective track stays above scenery, GUI CGs, background particles, Draw74 and Draw75 effects; background uses the native pixel grid. Aleph, Plaudite and extended SUPERNOVA actual gameplay render smoke checks pass in both modes.

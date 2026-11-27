@@ -1,0 +1,615 @@
+{
+  "index": 207,
+  "name": "scene_soundscan",
+  "width": 320,
+  "height": 180,
+  "speed": 0,
+  "persistent": false,
+  "creationCode": "gml_Room_scene_soundscan_Create",
+  "instances": [],
+  "layers": [
+    {
+      "ParentRoom": null,
+      "LayerName": "Instances",
+      "LayerId": 1235,
+      "LayerType": 2,
+      "LayerDepth": 0,
+      "XOffset": 0.0,
+      "YOffset": 0.0,
+      "HSpeed": 0.0,
+      "VSpeed": 0.0,
+      "IsVisible": true,
+      "Data": {
+        "Instances": []
+      },
+      "InstancesData": {
+        "Instances": []
+      },
+      "TilesData": null,
+      "BackgroundData": null,
+      "AssetsData": null,
+      "EffectData": null,
+      "EffectEnabled": true,
+      "EffectType": null,
+      "EffectProperties": []
+    },
+    {
+      "ParentRoom": null,
+      "LayerName": "Background",
+      "LayerId": 1236,
+      "LayerType": 1,
+      "LayerDepth": 100,
+      "XOffset": 0.0,
+      "YOffset": 0.0,
+      "HSpeed": 0.0,
+      "VSpeed": 0.0,
+      "IsVisible": false,
+      "Data": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": "bg_eventline",
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 4292148992,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 30.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "InstancesData": null,
+      "TilesData": null,
+      "BackgroundData": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": "bg_eventline",
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 4292148992,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 30.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "AssetsData": null,
+      "EffectData": null,
+      "EffectEnabled": true,
+      "EffectType": "_filter_underwater",
+      "EffectProperties": [
+        {
+          "Kind": 0,
+          "Name": "g_Distort1Speed",
+          "Value": "0"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_Distort2Speed",
+          "Value": "0.022"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_Distort1Scale",
+          "Value": "35"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_Distort1Scale",
+          "Value": "35"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_Distort2Scale",
+          "Value": "35"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_Distort2Scale",
+          "Value": "35"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_Distort1Amount",
+          "Value": "0"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_Distort2Amount",
+          "Value": "3"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_ChromaSpreadAmount",
+          "Value": "10"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_CamOffsetScale",
+          "Value": "1"
+        },
+        {
+          "Kind": 1,
+          "Name": "g_GlintCol",
+          "Value": "#FF191919"
+        },
+        {
+          "Kind": 1,
+          "Name": "g_TintCol",
+          "Value": "#FFFFCC7F"
+        },
+        {
+          "Kind": 1,
+          "Name": "g_AddCol",
+          "Value": "#FF331900"
+        },
+        {
+          "Kind": 2,
+          "Name": "g_DistortTexture",
+          "Value": "_filter_underwater_noise_sprite"
+        }
+      ]
+    },
+    {
+      "ParentRoom": null,
+      "LayerName": "Backgrounds_1",
+      "LayerId": 1237,
+      "LayerType": 1,
+      "LayerDepth": 200,
+      "XOffset": 0.0,
+      "YOffset": 0.0,
+      "HSpeed": 0.0,
+      "VSpeed": 0.0,
+      "IsVisible": false,
+      "Data": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": null,
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 4285824768,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 15.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "InstancesData": null,
+      "TilesData": null,
+      "BackgroundData": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": null,
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 4285824768,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 15.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "AssetsData": null,
+      "EffectData": null,
+      "EffectEnabled": true,
+      "EffectType": null,
+      "EffectProperties": []
+    },
+    {
+      "ParentRoom": null,
+      "LayerName": "Background_recontrast",
+      "LayerId": 1238,
+      "LayerType": 6,
+      "LayerDepth": 300,
+      "XOffset": 0.0,
+      "YOffset": 0.0,
+      "HSpeed": 0.0,
+      "VSpeed": 0.0,
+      "IsVisible": true,
+      "Data": {
+        "EffectType": "_filter_contrast",
+        "Properties": [
+          {
+            "Kind": 0,
+            "Name": "g_ContrastIntensity",
+            "Value": "1"
+          },
+          {
+            "Kind": 0,
+            "Name": "g_ContrastBrightness",
+            "Value": "0.4"
+          }
+        ]
+      },
+      "InstancesData": null,
+      "TilesData": null,
+      "BackgroundData": null,
+      "AssetsData": null,
+      "EffectData": {
+        "EffectType": "_filter_contrast",
+        "Properties": [
+          {
+            "Kind": 0,
+            "Name": "g_ContrastIntensity",
+            "Value": "1"
+          },
+          {
+            "Kind": 0,
+            "Name": "g_ContrastBrightness",
+            "Value": "0.4"
+          }
+        ]
+      },
+      "EffectEnabled": true,
+      "EffectType": "_filter_contrast",
+      "EffectProperties": [
+        {
+          "Kind": 0,
+          "Name": "g_ContrastIntensity",
+          "Value": "1"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_ContrastBrightness",
+          "Value": "0.4"
+        }
+      ]
+    },
+    {
+      "ParentRoom": null,
+      "LayerName": "Background_recolour",
+      "LayerId": 1239,
+      "LayerType": 6,
+      "LayerDepth": 400,
+      "XOffset": 0.0,
+      "YOffset": 0.0,
+      "HSpeed": 0.0,
+      "VSpeed": 0.0,
+      "IsVisible": true,
+      "Data": {
+        "EffectType": "_filter_colourise",
+        "Properties": [
+          {
+            "Kind": 0,
+            "Name": "g_Intensity",
+            "Value": "1"
+          },
+          {
+            "Kind": 1,
+            "Name": "g_TintCol",
+            "Value": "#FF0000FF"
+          }
+        ]
+      },
+      "InstancesData": null,
+      "TilesData": null,
+      "BackgroundData": null,
+      "AssetsData": null,
+      "EffectData": {
+        "EffectType": "_filter_colourise",
+        "Properties": [
+          {
+            "Kind": 0,
+            "Name": "g_Intensity",
+            "Value": "1"
+          },
+          {
+            "Kind": 1,
+            "Name": "g_TintCol",
+            "Value": "#FF0000FF"
+          }
+        ]
+      },
+      "EffectEnabled": true,
+      "EffectType": "_filter_colourise",
+      "EffectProperties": [
+        {
+          "Kind": 0,
+          "Name": "g_Intensity",
+          "Value": "1"
+        },
+        {
+          "Kind": 1,
+          "Name": "g_TintCol",
+          "Value": "#FF0000FF"
+        }
+      ]
+    },
+    {
+      "ParentRoom": null,
+      "LayerName": "Backgrounds_4",
+      "LayerId": 1240,
+      "LayerType": 1,
+      "LayerDepth": 500,
+      "XOffset": 0.0,
+      "YOffset": 0.0,
+      "HSpeed": 0.0,
+      "VSpeed": 0.0,
+      "IsVisible": true,
+      "Data": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": null,
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 2449473535,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 15.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "InstancesData": null,
+      "TilesData": null,
+      "BackgroundData": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": null,
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 2449473535,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 15.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "AssetsData": null,
+      "EffectData": null,
+      "EffectEnabled": true,
+      "EffectType": "_filter_stripes",
+      "EffectProperties": [
+        {
+          "Kind": 0,
+          "Name": "g_StripesWidth",
+          "Value": "9"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesDirection",
+          "Value": "24"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesOffset",
+          "Value": "0"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesOffset",
+          "Value": "0"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesDisplacement",
+          "Value": "1"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesSpeed",
+          "Value": "2"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesFrequency",
+          "Value": "120"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesAmplitude",
+          "Value": "225"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesColours",
+          "Value": "5"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_StripesSharpness",
+          "Value": "2"
+        },
+        {
+          "Kind": 2,
+          "Name": "g_StripesPalette",
+          "Value": "sp_soundscanbg"
+        }
+      ]
+    },
+    {
+      "ParentRoom": null,
+      "LayerName": "Backgrounds_3",
+      "LayerId": 1241,
+      "LayerType": 1,
+      "LayerDepth": 600,
+      "XOffset": 0.0,
+      "YOffset": 0.0,
+      "HSpeed": 0.0,
+      "VSpeed": 0.0,
+      "IsVisible": true,
+      "Data": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": null,
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 4294967295,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 15.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "InstancesData": null,
+      "TilesData": null,
+      "BackgroundData": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": null,
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 4294967295,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 15.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "AssetsData": null,
+      "EffectData": null,
+      "EffectEnabled": true,
+      "EffectType": "_filter_boxes",
+      "EffectProperties": [
+        {
+          "Kind": 0,
+          "Name": "g_BoxesScale",
+          "Value": "6"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesSize",
+          "Value": "0"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesSize",
+          "Value": "1"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesDisplacement",
+          "Value": "1"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesSpeed",
+          "Value": "2"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesAngle",
+          "Value": "0"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesRotation",
+          "Value": "5"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesRotation",
+          "Value": "-5"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesRoundness",
+          "Value": "0"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesColourSpeed",
+          "Value": "2"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesColours",
+          "Value": "5"
+        },
+        {
+          "Kind": 0,
+          "Name": "g_BoxesSharpness",
+          "Value": "0.664"
+        },
+        {
+          "Kind": 2,
+          "Name": "g_BoxesPalette",
+          "Value": "sp_soundscanbg"
+        }
+      ]
+    },
+    {
+      "ParentRoom": null,
+      "LayerName": "Backgrounds_2",
+      "LayerId": 1242,
+      "LayerType": 1,
+      "LayerDepth": 700,
+      "XOffset": 0.0,
+      "YOffset": 0.0,
+      "HSpeed": 0.0,
+      "VSpeed": 0.0,
+      "IsVisible": true,
+      "Data": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": null,
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 4294967295,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 15.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "InstancesData": null,
+      "TilesData": null,
+      "BackgroundData": {
+        "ParentLayer": null,
+        "CalcScaleX": 0.0,
+        "CalcScaleY": 0.0,
+        "Visible": true,
+        "Foreground": false,
+        "Sprite": null,
+        "TiledHorizontally": false,
+        "TiledVertically": false,
+        "Stretch": false,
+        "Color": 4294967295,
+        "FirstFrame": 0.0,
+        "AnimationSpeed": 15.0,
+        "AnimationSpeedType": 0,
+        "XOffset": 0.0,
+        "YOffset": 0.0
+      },
+      "AssetsData": null,
+      "EffectData": null,
+      "EffectEnabled": true,
+      "EffectType": null,
+      "EffectProperties": []
+    }
+  ]
+}

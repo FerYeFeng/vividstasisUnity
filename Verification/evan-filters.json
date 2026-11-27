@@ -1,0 +1,42 @@
+[
+  {
+    "shader": "_filter_hue_shader",
+    "originalSha256": "c7bf84e8fc0f154428d9d7ab6ab9f94d6dfe938e7301e43841ccd516b0279cf4"
+  },
+  {
+    "shader": "_filter_edgedetect_shader",
+    "originalSha256": "0c1d71168ceb464f4723fb00a63d9eb59c29d883941a42872deb1ac1484b4761"
+  },
+  {
+    "shader": "_filter_posterise_shader",
+    "originalSha256": "fe441ce59fecd2c4244940adb282d449fb284c5bb8af15692fec78de356dbc66"
+  },
+  {
+    "shader": "_filter_colour_balance_shader",
+    "originalSha256": "d99e34cde1d79ea5ac87bc3fb14596dcffe93f22f45cbb3693c42746e49ed62f"
+  },
+  {
+    "shader": "_filter_zoom_blur_shader",
+    "originalSha256": "cf03dfb95ba17c588c9c39d6ebd3e88b41a77af8858aba55fe0a7ef6099589ac"
+  },
+  {
+    "shader": "_filter_contrast_shader",
+    "originalSha256": "5f3a764f5df69f063e997873eae3172668a5827c9d1a2bb0280a99a76ae03264"
+  },
+  {
+    "shader": "_filter_colourise_shader",
+    "originalSha256": "6e0ea2012ea17dbc09111dd2d1fbad240f1021aff36cd187b6671ff82b89949b"
+  },
+  {
+    "shader": "_filter_old_film_shader",
+    "originalSha256": "cf52ebaf4aafde312fab99c5fa6f7a9b62b3fca0fd2d595877b70d33cba88d69"
+  },
+  {
+    "shader": "_filter_large_blur_shader",
+    "originalSha256": "61b9a0561c5a902f831a12baacb96c4bd1ad472505381822b1c0a7f783dc23cf"
+  },
+  {
+    "shader": "_filter_twirl_distort_shader",
+    "originalSha256": "311e0f4c894d5b6272812d238b0b0e0e249de8c9ab23aa56872a8beb503f43ea"
+  }
+]

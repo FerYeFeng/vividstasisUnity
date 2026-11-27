@@ -1,0 +1,10714 @@
+{
+  "sprites": [
+    {
+      "name": "_filter_large_blur_noise",
+      "width": 32,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "_filter_zoom_blur_noise",
+      "width": 64,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "_filter_underwater_noise_sprite",
+      "width": 256,
+      "height": 256,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "_filter_old_film_texture",
+      "width": 64,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "_filter_heathaze_noise_sprite",
+      "width": 64,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_angry",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_bash",
+      "width": 979,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_frustrated",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_fu_bash",
+      "width": 979,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_angry",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_bash",
+      "width": 979,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_frustrated",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_neutral",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_sad",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_surprise",
+      "width": 979,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_talking",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_worried",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hd_yawn",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_angry",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_frustrated",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_neutral",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_sad",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_smug",
+      "width": 979,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_surprise",
+      "width": 979,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_talking",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_worried",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_hu_yawn",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_neutral",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_sad",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_smug",
+      "width": 979,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_surprise",
+      "width": 979,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_talking",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_worried",
+      "width": 882,
+      "height": 1321,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "alli_yawn",
+      "width": 894,
+      "height": 1311,
+      "x": 401,
+      "y": 1047,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive1_star",
+      "width": 48,
+      "height": 48,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive1",
+      "width": 640,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive2_star",
+      "width": 640,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive2",
+      "width": 640,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive3",
+      "width": 480,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive4",
+      "width": 720,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive5",
+      "width": 640,
+      "height": 640,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive6a",
+      "width": 320,
+      "height": 240,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive6b",
+      "width": 320,
+      "height": 240,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive7a",
+      "width": 560,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "archive7b",
+      "width": 800,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "argglowdeco",
+      "width": 2211,
+      "height": 1200,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_bs_earthquake",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_bs_gate",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_bs_hub",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_bs_hub2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_bs_nowhere",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_e24_satalli",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_eventline",
+      "width": 1000,
+      "height": 750,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_nm_cafeteria",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_nm_exterior",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_nm_parking",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_placeholder",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_satapt395",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_sn_escape",
+      "width": 640,
+      "height": 448,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_allihouse",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_e_geology_ext",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_e_park_2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_e_precinct_ext",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_geology_ext",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_geology_int",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_hospital_ceiling",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_hospital_room",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_park_1",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_park_2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_precinct_cubi",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_precinct_ext",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_precinct_ext2",
+      "width": 320,
+      "height": 190,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_precinct_int",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tg_terminal_int",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_airport_ext",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_airport_int",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_akiba",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_alley",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_alli_oldroom",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_apt_bathroom",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_apt_bedroom",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_apt",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_arcade",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_cafelax1",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_cafelax2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_e_arcade",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_e_gamestore",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_e_shinjuku",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_e_shinjuku2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_e_sunrise_ext",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_gamestore",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_ginza_foodcourt",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_ginza_st",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_ginza",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_hachigrave",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_hachigravepath",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_hachioji",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_hachiojist",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_ikealley",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_ikebukuro",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_ikepark",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_kanshioffice",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_metro",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_shinjuku",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_sunrise_elev",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_sunrise_ext",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_sunrise_hall",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_sunrise_lobby",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_sunrise_office",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_sunrise_undg",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_tk_y_line",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_un_dining",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_un_door",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_un_lounge",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_aboveshed",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_airport_ext",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_airport_int",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_airport_movator",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_apartment1",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_apartment3",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_beach",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_bedroom",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_blockedcave",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_e_shrine",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_ferry",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_ferrycafe",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_ferrychiyo",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_minami",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_minamiapt",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_minamihotel",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_minamiport",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_minamiroad",
+      "width": 320,
+      "height": 190,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_nightstreet",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_ramenshop",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_shrine",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_shrinestairs",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_sunriselab",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bg_wm_undershrine",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bsintro1",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bsintro2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "bsintro3",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "cge43",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_alert",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_confused",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_happy",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_joy",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_neutral",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_pissed",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_shock",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_smile",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_surprise",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_unamused",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "chiyo_worried",
+      "width": 1800,
+      "height": 2161,
+      "x": 695,
+      "y": 1336,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "code_bg",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_gloom",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_happy",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_happy2",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_neutral",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_neutral2",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_neutral3",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_smile",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_whuh",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_wink",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_wonder",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hd_worry",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_gloom",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_happy",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_happy2",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_neutral",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_neutral2",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_neutral3",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_smile",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_whuh",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_wink",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_wonder",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dawn_hu_worry",
+      "width": 900,
+      "height": 1300,
+      "x": 396,
+      "y": 956,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "dreamtower",
+      "width": 1280,
+      "height": 240,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "ee_archive",
+      "width": 1600,
+      "height": 1600,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "ee_facility",
+      "width": 2400,
+      "height": 2400,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "ee_radio_bg",
+      "width": 332,
+      "height": 176,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "ee_radio",
+      "width": 1840,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "ee_town",
+      "width": 2112,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_flinch_hu",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_flinch",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_happy_2",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_happy",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_neutral_hu",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_neutral",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_neutral2_hu",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_neutral2",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_pissed_hu",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_pissed",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_silly",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_smile",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_upset_hu",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "eri_upset",
+      "width": 1140,
+      "height": 1747,
+      "x": 552,
+      "y": 1378,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "finallanding_star",
+      "width": 960,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "finallanding",
+      "width": 960,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "flbg1",
+      "width": 161,
+      "height": 115,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "flbg2",
+      "width": 161,
+      "height": 115,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "flbg3",
+      "width": 161,
+      "height": 115,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "flbg4",
+      "width": 161,
+      "height": 115,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "gc_east_1",
+      "width": 560,
+      "height": 352,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "gc_east_2",
+      "width": 416,
+      "height": 544,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "gc_east_3",
+      "width": 896,
+      "height": 1456,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "gc_west_1",
+      "width": 560,
+      "height": 400,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "gc_west_2",
+      "width": 480,
+      "height": 320,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "gc_west_3",
+      "width": 336,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "gc_west_4",
+      "width": 352,
+      "height": 432,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "grotto_1",
+      "width": 800,
+      "height": 528,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "grotto_2",
+      "width": 1120,
+      "height": 1120,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "grotto_3",
+      "width": 1120,
+      "height": 816,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "grotto_4",
+      "width": 208,
+      "height": 288,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub1",
+      "width": 400,
+      "height": 400,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub2_1",
+      "width": 560,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub2_2",
+      "width": 480,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub2_3",
+      "width": 336,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub2_bse",
+      "width": 48,
+      "height": 36,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub2",
+      "width": 720,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub3_star",
+      "width": 432,
+      "height": 2832,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub3",
+      "width": 432,
+      "height": 2832,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "hub4",
+      "width": 384,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_eyeclosed_au",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_eyeclosed_hd",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_eyeclosed_hu",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_happy_au",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_happy_hu",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_neutral_au",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_smile_hu",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_squint_hd",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_squint_hu",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_talking_au",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_talking_hd",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_talking_hu",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kanshi_unamused_hd",
+      "width": 2106,
+      "height": 2024,
+      "x": 980,
+      "y": 1695,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_ad_cloudy",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_ad_defeated",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_ad_neutral",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_ad_panic",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_ad_pissed",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_ad_smile",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_ad_unamused",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_ad_wonder",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_au_cloudy",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_au_neutral",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_au_panic",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_au_pissewd",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_au_smile",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_au_surprised",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_bashful",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_cloudy",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_defeated",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_excited",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_hh_neutral",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_neutral",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_panic",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_pissed",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_smile",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_surprised",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_unamused",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "kot_wonder",
+      "width": 900,
+      "height": 1450,
+      "x": 331,
+      "y": 1041,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "Map308",
+      "width": 560,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_argmaps",
+      "width": 2211,
+      "height": 1200,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_caves",
+      "width": 2400,
+      "height": 1600,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_chronohub_star",
+      "width": 720,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_chronohub",
+      "width": 720,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_finalcliffs",
+      "width": 2400,
+      "height": 816,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_fishing",
+      "width": 1616,
+      "height": 864,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_hiddentown_star",
+      "width": 1600,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_hiddentown",
+      "width": 1600,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_mountain",
+      "width": 1504,
+      "height": 1504,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_sdtransition_star",
+      "width": 80,
+      "height": 46,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_sdtransition",
+      "width": 352,
+      "height": 576,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_sector",
+      "width": 1696,
+      "height": 320,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_sentinel",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_skyzone",
+      "width": 480,
+      "height": 2400,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_voidend",
+      "width": 432,
+      "height": 400,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "misc_voidzones",
+      "width": 2960,
+      "height": 900,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "pt_diamonddust",
+      "width": 9,
+      "height": 9,
+      "x": 4,
+      "y": 4,
+      "count": 4,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "pt_invertdiamond",
+      "width": 9,
+      "height": 9,
+      "x": 4,
+      "y": 4,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "rpg_backrooms_lights",
+      "width": 1360,
+      "height": 1040,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "rpg_backrooms",
+      "width": 1360,
+      "height": 1040,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_angry",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_bashful",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_frown",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_happy_2",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_happy",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_neutral",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_overjoy",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_pissed_2",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_pissed",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_raised_2",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_raised",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_smile",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_smug",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_soft_2",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_soft",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_speak",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat_think",
+      "width": 875,
+      "height": 1500,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_angry_1",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_happy_1",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_happy_2",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_happy_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_happy_4",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_joy_1",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_joy_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_joy_4",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_neutral_1",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_neutral_2",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_neutral_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_pissed_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_pissed_4",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_sad_1",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_sad_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_sad_5",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_shock_2",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_shock_4",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_shock_5",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_sigh_2",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_sigh_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_smile_4",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_talk_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_talk_4",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_talk_5",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_unamuse_1",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_unamuse_2",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_unamuse_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_whuh_1",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_whuh_4",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_whuh_5",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_wonder_2",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_wonder_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_wonder_5",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_worry_2",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_worry_3",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sat2_worry_5",
+      "width": 2106,
+      "height": 2123,
+      "x": 1004,
+      "y": 1457,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "saturday_test",
+      "width": 1787,
+      "height": 2388,
+      "x": 320,
+      "y": 1080,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer1",
+      "width": 800,
+      "height": 640,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer10",
+      "width": 368,
+      "height": 1120,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer11",
+      "width": 688,
+      "height": 400,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer12",
+      "width": 560,
+      "height": 400,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer2",
+      "width": 640,
+      "height": 400,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer3",
+      "width": 1120,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer3a",
+      "width": 400,
+      "height": 336,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer4",
+      "width": 480,
+      "height": 640,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer5",
+      "width": 528,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer6a",
+      "width": 720,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer6b",
+      "width": 800,
+      "height": 320,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer7",
+      "width": 384,
+      "height": 640,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer8",
+      "width": 1280,
+      "height": 1600,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sewer9",
+      "width": 1840,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_00_af",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_00",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_acil",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_angelstar",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_angelstarplus",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_astellion",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_avalon",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_calming",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_cd",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_collab_looptrue",
+      "width": 1500,
+      "height": 1500,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_convergence",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_creditsenc",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_cycles",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_desparola_enc",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_desparola",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_dracula",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_dual",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_era",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_generic",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_grode_end",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_grodescarer",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_libertia",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_lockedout",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_multigrode",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_n7",
+      "width": 1900,
+      "height": 1900,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_nulctrl",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_nullbreak",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_obscured",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_plaudite",
+      "width": 1500,
+      "height": 1500,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_pyromania",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_ram",
+      "width": 560,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 24,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_red",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_river",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_scarlet",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_stopmotion",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 103,
+      "speed": 25.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_supernova",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_terabyte",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_terabyteenc",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_transparent",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_tvo",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_unraveling",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_unsigned",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_unsigned1",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "song_valor",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_00_blip",
+      "width": 256,
+      "height": 128,
+      "x": 128,
+      "y": 64,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_00_cursor",
+      "width": 7,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_00_saturday",
+      "width": 320,
+      "height": 384,
+      "x": 160,
+      "y": 192,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_18",
+      "width": 12,
+      "height": 9,
+      "x": 6,
+      "y": 4,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_18particles",
+      "width": 5,
+      "height": 5,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_2024cc_score",
+      "width": 61,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_2024pause_bar",
+      "width": 320,
+      "height": 7,
+      "x": 160,
+      "y": 3,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_2024pause_cursor",
+      "width": 47,
+      "height": 13,
+      "x": 0,
+      "y": 6,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_2024pause_menu",
+      "width": 173,
+      "height": 25,
+      "x": 86,
+      "y": 12,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_49bg_building",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_49bg_ikebukuro",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_49bg_library1",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_49bg_library2",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_79arg_h2bg",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a_d",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a_l",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a_r",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a_u",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a3_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a3_noise",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a4_dawngun",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a4_dawnvoid",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_a4_flashforward",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_af2024_fruitmemory",
+      "width": 87,
+      "height": 67,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_af2024_multi_dialogue",
+      "width": 252,
+      "height": 39,
+      "x": 126,
+      "y": 19,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_al_d",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_allcrit",
+      "width": 52,
+      "height": 22,
+      "x": 26,
+      "y": 11,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_angelstar_checker",
+      "width": 10,
+      "height": 10,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_argvote",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_assistmode_confirm",
+      "width": 165,
+      "height": 39,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ast_bar",
+      "width": 320,
+      "height": 20,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ast_u_bg",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_astellion_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_astellion_ul_bg",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_bad_garfield",
+      "width": 16,
+      "height": 24,
+      "x": 0,
+      "y": 8,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_battery",
+      "width": 9,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_bs_48arg_nums",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 10,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_bt_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_acvortex",
+      "width": 48,
+      "height": 16,
+      "x": 16,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_arggate",
+      "width": 80,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_avy_d",
+      "width": 17,
+      "height": 29,
+      "x": 8,
+      "y": 21,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_avy_l",
+      "width": 17,
+      "height": 28,
+      "x": 7,
+      "y": 22,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_avy_r",
+      "width": 17,
+      "height": 28,
+      "x": 9,
+      "y": 22,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_avy_u",
+      "width": 17,
+      "height": 28,
+      "x": 8,
+      "y": 21,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_crystal",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_doc_blue",
+      "width": 16,
+      "height": 24,
+      "x": 0,
+      "y": 8,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_doc_red",
+      "width": 32,
+      "height": 24,
+      "x": 16,
+      "y": 8,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_doc_tori",
+      "width": 16,
+      "height": 24,
+      "x": 0,
+      "y": 8,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_fasttravel",
+      "width": 48,
+      "height": 64,
+      "x": 15,
+      "y": 48,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_finalfasttravel",
+      "width": 240,
+      "height": 167,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_fl_astgate",
+      "width": 64,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_ftlock",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_ftswitch",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_gatedown",
+      "width": 32,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_grave",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_l2_censor",
+      "width": 116,
+      "height": 76,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_l2_gclock_horiz",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_l2_gclock_verti",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_l2_portal",
+      "width": 24,
+      "height": 48,
+      "x": 4,
+      "y": 28,
+      "count": 2,
+      "speed": 4.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_lens",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_memory",
+      "width": 25,
+      "height": 24,
+      "x": 5,
+      "y": 8,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_pause_tally_bg",
+      "width": 131,
+      "height": 30,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_pause_tally_text",
+      "width": 91,
+      "height": 22,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_pausecursor",
+      "width": 5,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_pauseline",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 34,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_pausemenu",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 34,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_postgame_dest",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_postgame_light",
+      "width": 48,
+      "height": 48,
+      "x": 16,
+      "y": 32,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_postgamelamp",
+      "width": 48,
+      "height": 48,
+      "x": 16,
+      "y": 32,
+      "count": 7,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_profile",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 9,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_sdnpcs",
+      "width": 23,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 13,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_sentinelstart",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_sentinelwindow",
+      "width": 170,
+      "height": 110,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_song_sentinel",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_song",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_soulproof",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_starpass",
+      "width": 128,
+      "height": 256,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_tally_bonus",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 9,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_tally_npc",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 2.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_tally",
+      "width": 300,
+      "height": 140,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_ts_sewer",
+      "width": 128,
+      "height": 336,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_ui_counter",
+      "width": 44,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_ui_lock",
+      "width": 39,
+      "height": 12,
+      "x": 19,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_ui_name_edge",
+      "width": 9,
+      "height": 12,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_ui_time",
+      "width": 64,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_c0_ui_vignette",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_ep46",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_ep47",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_ep48",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_ep49_1",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_ep49_2",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_ep49_3",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_ep50_2",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_ep50",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cg_train",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch0_arg_elev",
+      "width": 64,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch0_arg_flame",
+      "width": 16,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 4.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch0_crystal_gate",
+      "width": 48,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch0_fake",
+      "width": 9,
+      "height": 48,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch0_l2_terminal",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 3.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch0_marenol_gate",
+      "width": 80,
+      "height": 48,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch0_tab",
+      "width": 96,
+      "height": 35,
+      "x": 48,
+      "y": 17,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch0_tama",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch1_endscreen",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch1_openingcreds",
+      "width": 149,
+      "height": 69,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch2_endscreen",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch4_endscreen",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch4_newintro_bg",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch4_newintro_fg",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ch5_endscreen",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_challengegauge_inner",
+      "width": 12,
+      "height": 100,
+      "x": 0,
+      "y": 100,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_challengegauge_outer",
+      "width": 16,
+      "height": 104,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_challengegauge_types",
+      "width": 9,
+      "height": 65,
+      "x": 1,
+      "y": 4,
+      "count": 20,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_chaptercover",
+      "width": 320,
+      "height": 90,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_chapters",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 9,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cheryl_d",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cheryl_l",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cheryl_r",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cheryl_u",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_classes",
+      "width": 47,
+      "height": 17,
+      "x": 0,
+      "y": 0,
+      "count": 14,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cn_boss_terminal_1",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cn_boss_terminal_2",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cn_boss_terminal_3",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cn_boss_terminal_4",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cn_boss_terminal_5",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cn_puzzleinput_new",
+      "width": 110,
+      "height": 17,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cn_puzzleinput_static",
+      "width": 110,
+      "height": 17,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cn_puzzleinput_throwback",
+      "width": 110,
+      "height": 17,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_collision_map",
+      "width": 96,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_combofont_newer",
+      "width": 32,
+      "height": 32,
+      "x": 14,
+      "y": 12,
+      "count": 95,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_convergence_cg",
+      "width": 1280,
+      "height": 720,
+      "x": 640,
+      "y": 0,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_convergence_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cover2",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cover3",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cover4",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cyclesbsgraph",
+      "width": 97,
+      "height": 124,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_cyclesbsnodes",
+      "width": 7,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 8,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_dailybonus",
+      "width": 155,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_default_actor_sprite",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_desktop",
+      "width": 640,
+      "height": 360,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_df_grid",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_df_sideline",
+      "width": 1,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_dialogue_grads",
+      "width": 320,
+      "height": 2,
+      "x": 0,
+      "y": 0,
+      "count": 11,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_dialogue",
+      "width": 320,
+      "height": 58,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_disboard",
+      "width": 180,
+      "height": 55,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ds_inputs",
+      "width": 9,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 28,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_duskbreaker_bigcircle",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_duskbreaker_option",
+      "width": 116,
+      "height": 33,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e12_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 12,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e14_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e15_cg_mini",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e15_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e16_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e19_end",
+      "width": 206,
+      "height": 78,
+      "x": 103,
+      "y": 39,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e21_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e22_cg_dawn",
+      "width": 1920,
+      "height": 2174,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e22_cg_tsuki",
+      "width": 1920,
+      "height": 2174,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e22_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e25_cg1",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e25_cg2",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e26_cg1",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e26_cg2",
+      "width": 1920,
+      "height": 1300,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e26_dualbumper",
+      "width": 90,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_e7_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_empty",
+      "width": 1,
+      "height": 1,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_eo_satend_dawn",
+      "width": 80,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_eo_satend_sat",
+      "width": 80,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_eo_satend_storyteller",
+      "width": 80,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_eo_satend_tsuki",
+      "width": 80,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex10b_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex10c_cg",
+      "width": 1920,
+      "height": 1341,
+      "x": 0,
+      "y": 0,
+      "count": 13,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_bossui",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_check",
+      "width": 9,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_cursor",
+      "width": 7,
+      "height": 5,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_door",
+      "width": 48,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_doorcursor",
+      "width": 4,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_doormenu",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_escroom_site",
+      "width": 832,
+      "height": 528,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_escroom_star",
+      "width": 832,
+      "height": 528,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_escroom",
+      "width": 832,
+      "height": 528,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_n1",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_n2",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_n3",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_n4",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_n5",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_site",
+      "width": 200,
+      "height": 100,
+      "x": 35,
+      "y": 20,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_t1",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_t2",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_t3",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_t4",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle_t5",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_puzzle1",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex11_static",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 15.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex5_cg",
+      "width": 1920,
+      "height": 1331,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ex6_cg",
+      "width": 1920,
+      "height": 1757,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_extnova_cg",
+      "width": 1280,
+      "height": 720,
+      "x": 640,
+      "y": 0,
+      "count": 24,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_extnova_chorusbg",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_extnova_enddropbg",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_extnova_hpbar_fill",
+      "width": 208,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_extnova_hpbar",
+      "width": 320,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_favourite",
+      "width": 9,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fb_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fb_grid",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fc_indicator",
+      "width": 7,
+      "height": 13,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_firstbreath_bg",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_firstbreath_cg",
+      "width": 1280,
+      "height": 720,
+      "x": 640,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_firstbreath_mountain",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_firstbreath_sidething",
+      "width": 120,
+      "height": 180,
+      "x": 60,
+      "y": 90,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fl_bg_cc_border",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fl_bg_cc_grad_trans",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fl_bg_cc_grad",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fl_bg_end_border",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fl_bg_or_checker",
+      "width": 480,
+      "height": 270,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_font_techstat",
+      "width": 32,
+      "height": 32,
+      "x": 13,
+      "y": 11,
+      "count": 10,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_fullcombo",
+      "width": 40,
+      "height": 22,
+      "x": 20,
+      "y": 11,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_gameplayoverlay2024",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_heightpreview",
+      "width": 16,
+      "height": 132,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hit_display",
+      "width": 81,
+      "height": 6,
+      "x": 40,
+      "y": 0,
+      "count": 1,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hitdisplay_note",
+      "width": 1,
+      "height": 6,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_e_exthotel",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_e_hallway",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_e_hotelroom",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_e_inthotel",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_e_sapporo",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_e_sky",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_exthotel",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_inthotel",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_inthotel2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_sky",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_hk_soya",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_holdnote_overlay_stargazers",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_holdnote_overlay_stopmotion",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_holdnote_overlay",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_judgements_2",
+      "width": 75,
+      "height": 16,
+      "x": 37,
+      "y": 3,
+      "count": 6,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_judgements",
+      "width": 60,
+      "height": 8,
+      "x": 30,
+      "y": 0,
+      "count": 6,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_l2puzzle_blank",
+      "width": 140,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_l2puzzle_east1",
+      "width": 140,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_l2puzzle_east2",
+      "width": 140,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_l2puzzle_south1",
+      "width": 140,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_l2puzzle_south2",
+      "width": 140,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_l2puzzle_west1",
+      "width": 140,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_l2puzzle_west2",
+      "width": 140,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_laneOverlay_allison",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_laneOverlay",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_lastwish_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_lastwish_text",
+      "width": 70,
+      "height": 30,
+      "x": 35,
+      "y": 15,
+      "count": 5,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_libertia_cg",
+      "width": 1280,
+      "height": 720,
+      "x": 640,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_lifedepleted_tint",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_lifedepleted",
+      "width": 171,
+      "height": 18,
+      "x": 85,
+      "y": 9,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_lockbreakcg",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 7,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_lorelei_mountain",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_lorelei_sidething",
+      "width": 120,
+      "height": 180,
+      "x": 60,
+      "y": 90,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_mb_characters_load",
+      "width": 66,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 9,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_mb_characters_save",
+      "width": 70,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 9,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_mb_databanks",
+      "width": 185,
+      "height": 25,
+      "x": 53,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_mb_load",
+      "width": 39,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_mb_save",
+      "width": 39,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_a_ab",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_a_ac",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_a_au",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_a_mouth",
+      "width": 42,
+      "height": 24,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_c_ab",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_c_ac",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_c_au",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_c_mouth",
+      "width": 34,
+      "height": 23,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_c2_ab",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_c2_ac",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_c2_au",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_c2_mouth",
+      "width": 41,
+      "height": 20,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_keypad",
+      "width": 22,
+      "height": 22,
+      "x": 0,
+      "y": 0,
+      "count": 10,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_n_ab",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_n_ac",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_n_au",
+      "width": 1265,
+      "height": 1349,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 6.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri_n_mouth",
+      "width": 33,
+      "height": 20,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_miri",
+      "width": 4096,
+      "height": 4096,
+      "x": 2158,
+      "y": 2602,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_msg_windows",
+      "width": 200,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 8,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_multiplayer_entercode",
+      "width": 50,
+      "height": 11,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_multiplayer_newlobby",
+      "width": 320,
+      "height": 120,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_MVoverlay_bloom",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_MVoverlay_firstbreath",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_MVoverlay_pygmalion",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_MVoverlay_supernova",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_MVoverlay_ua",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_n_songselect_bar",
+      "width": 148,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_namebox_new",
+      "width": 100,
+      "height": 8,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_newdifficultyindicator",
+      "width": 44,
+      "height": 11,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_newdifficultylevel",
+      "width": 20,
+      "height": 5,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_newdifficultynumbers",
+      "width": 14,
+      "height": 6,
+      "x": 0,
+      "y": 0,
+      "count": 28,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_newfl_end",
+      "width": 48,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_newfl_gate",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_newfl_gate2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_newsetup_bg",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_newtransitiondrapes",
+      "width": 186,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 8,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_blankedchallenge",
+      "width": 77,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_bossbar",
+      "width": 202,
+      "height": 11,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_bosscursor",
+      "width": 92,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_bossgate_disabled",
+      "width": 48,
+      "height": 48,
+      "x": 16,
+      "y": 32,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_bossgate",
+      "width": 48,
+      "height": 48,
+      "x": 16,
+      "y": 32,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_bossmenu",
+      "width": 225,
+      "height": 98,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_help",
+      "width": 225,
+      "height": 98,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatrediamonds_filled",
+      "width": 8,
+      "height": 8,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatrediamonds",
+      "width": 8,
+      "height": 8,
+      "x": 0,
+      "y": 0,
+      "count": 9,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatreinteract",
+      "width": 64,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatrelights",
+      "width": 13,
+      "height": 14,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatremenu",
+      "width": 200,
+      "height": 137,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatrepath1",
+      "width": 43,
+      "height": 29,
+      "x": 0,
+      "y": 21,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatrepath2",
+      "width": 43,
+      "height": 29,
+      "x": 35,
+      "y": 21,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatrepath3",
+      "width": 33,
+      "height": 47,
+      "x": 0,
+      "y": 39,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nexus_theatrepath4",
+      "width": 33,
+      "height": 47,
+      "x": 25,
+      "y": 39,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nh_checkbox",
+      "width": 7,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nh_cursor1",
+      "width": 11,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nh_cursor2",
+      "width": 11,
+      "height": 7,
+      "x": 0,
+      "y": 7,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nh_gatemenu",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nh_gatestatic",
+      "width": 320,
+      "height": 57,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nh_lddifficulty",
+      "width": 90,
+      "height": 20,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_nh_lddifficultysel",
+      "width": 92,
+      "height": 22,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_noise2",
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_allison",
+      "width": 59,
+      "height": 7,
+      "x": 29,
+      "y": 3,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_extendnova",
+      "width": 107,
+      "height": 7,
+      "x": 53,
+      "y": 3,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_mine_normal",
+      "width": 45,
+      "height": 7,
+      "x": 22,
+      "y": 3,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_normal",
+      "width": 107,
+      "height": 7,
+      "x": 53,
+      "y": 3,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_stargazers",
+      "width": 59,
+      "height": 7,
+      "x": 29,
+      "y": 3,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_stopmotion",
+      "width": 43,
+      "height": 7,
+      "x": 21,
+      "y": 3,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_timing_allison",
+      "width": 59,
+      "height": 7,
+      "x": 29,
+      "y": 3,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_timing_normal",
+      "width": 107,
+      "height": 7,
+      "x": 53,
+      "y": 3,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_bumper_timing_stargazers",
+      "width": 59,
+      "height": 7,
+      "x": 29,
+      "y": 3,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_chip_allison",
+      "width": 22,
+      "height": 7,
+      "x": 11,
+      "y": 3,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_chip_extendnova",
+      "width": 22,
+      "height": 7,
+      "x": 11,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_chip_mine_normal",
+      "width": 22,
+      "height": 7,
+      "x": 11,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_chip_normal",
+      "width": 22,
+      "height": 7,
+      "x": 11,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_chip_stargazers",
+      "width": 20,
+      "height": 7,
+      "x": 10,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_chip_stopmotion",
+      "width": 20,
+      "height": 7,
+      "x": 10,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_allison",
+      "width": 22,
+      "height": 1,
+      "x": 11,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_end_stargazers",
+      "width": 20,
+      "height": 7,
+      "x": 10,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_end_stopmotion",
+      "width": 20,
+      "height": 7,
+      "x": 10,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_extendnova",
+      "width": 22,
+      "height": 1,
+      "x": 11,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_normal",
+      "width": 22,
+      "height": 1,
+      "x": 11,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_stargazers",
+      "width": 20,
+      "height": 1,
+      "x": 10,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_start_stargazers",
+      "width": 20,
+      "height": 7,
+      "x": 10,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_start_stopmotion",
+      "width": 20,
+      "height": 7,
+      "x": 10,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_hold_stopmotion",
+      "width": 20,
+      "height": 1,
+      "x": 10,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_note_nh_heal",
+      "width": 141,
+      "height": 7,
+      "x": 25,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_noteoverlay",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_noteparticle",
+      "width": 4,
+      "height": 4,
+      "x": 2,
+      "y": 2,
+      "count": 5,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opn_bg",
+      "width": 32,
+      "height": 18,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opn_duskbreaker_select",
+      "width": 52,
+      "height": 44,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opn_setting_arrow",
+      "width": 4,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opt_bgwhite_trans",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opt_bgwhite",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opt_endtext1",
+      "width": 99,
+      "height": 23,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opt_endtext2",
+      "width": 110,
+      "height": 23,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opt_grid",
+      "width": 320,
+      "height": 74,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opt_rotate",
+      "width": 48,
+      "height": 48,
+      "x": 24,
+      "y": 24,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opt_shapes",
+      "width": 64,
+      "height": 64,
+      "x": 32,
+      "y": 32,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_opt_window",
+      "width": 64,
+      "height": 64,
+      "x": 32,
+      "y": 24,
+      "count": 5,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_original",
+      "width": 27,
+      "height": 5,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_originalgimmick",
+      "width": 28,
+      "height": 4,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_overlaynew",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pack_gradient",
+      "width": 254,
+      "height": 54,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pack_object",
+      "width": 260,
+      "height": 60,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_particle",
+      "width": 32,
+      "height": 32,
+      "x": 16,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_1_pinkbg",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_1_speech",
+      "width": 140,
+      "height": 6,
+      "x": 70,
+      "y": 3,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_2_circ",
+      "width": 10,
+      "height": 10,
+      "x": 5,
+      "y": 5,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_2_dialbox",
+      "width": 320,
+      "height": 20,
+      "x": 160,
+      "y": 10,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_2_pics",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 26,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_2_pulsar",
+      "width": 2,
+      "height": 8,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_3_holdguard",
+      "width": 320,
+      "height": 36,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_depthguard",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_font",
+      "width": 64,
+      "height": 64,
+      "x": 27,
+      "y": 27,
+      "count": 95,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_pixel",
+      "width": 1,
+      "height": 1,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pictured_wipe",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pixel",
+      "width": 1,
+      "height": 1,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_plaudite_cg",
+      "width": 1280,
+      "height": 720,
+      "x": 640,
+      "y": 0,
+      "count": 8,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_plaudite_cyc",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_plaudite_finaldropbg",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_plaudite_finalplay1",
+      "width": 93,
+      "height": 123,
+      "x": 0,
+      "y": 30,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_plaudite_finalplay2",
+      "width": 93,
+      "height": 118,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_plaudite_mem",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 11,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_plaudite_post",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 12,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_plus",
+      "width": 3,
+      "height": 3,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_points",
+      "width": 9,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pressindicator_iidxstyle_allison",
+      "width": 22,
+      "height": 144,
+      "x": 11,
+      "y": 144,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pressindicator_iidxstyle",
+      "width": 22,
+      "height": 144,
+      "x": 11,
+      "y": 144,
+      "count": 2,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pyro_difficultysel",
+      "width": 68,
+      "height": 23,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_pyrounlock_notif",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_raingrad",
+      "width": 3024,
+      "height": 144,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 15.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ram_car1",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ram_car2",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ram_car3",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ram_car4",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ram_cat",
+      "width": 64,
+      "height": 64,
+      "x": 32,
+      "y": 32,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ram_plane",
+      "width": 498,
+      "height": 280,
+      "x": 249,
+      "y": 140,
+      "count": 61,
+      "speed": 18.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ram_presidential",
+      "width": 64,
+      "height": 64,
+      "x": 32,
+      "y": 32,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_rate1225_star",
+      "width": 7,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 72,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ratingBoxClasses",
+      "width": 95,
+      "height": 19,
+      "x": 0,
+      "y": 0,
+      "count": 18,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_rpg_window",
+      "width": 12,
+      "height": 12,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_satdoor",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sc_blackfade",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sc_centerrect_black",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sc_centerrect_red",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sc_firework_particle",
+      "width": 9,
+      "height": 9,
+      "x": 4,
+      "y": 4,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sc_firework_star",
+      "width": 14,
+      "height": 14,
+      "x": 7,
+      "y": 7,
+      "count": 1,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sc_grave1",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sc_grave2",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scbg_ch1",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scbg_ch2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scbg_ch3",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scbg_ch6",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scbg_intrograd",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scbg_satalli",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scmask_alli",
+      "width": 58,
+      "height": 65,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scmask_buildup",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 10,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scmask_sat",
+      "width": 58,
+      "height": 73,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_scmask_town",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sd_heartattack1",
+      "width": 40,
+      "height": 17,
+      "x": 20,
+      "y": 8,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sd_heartattack2",
+      "width": 38,
+      "height": 13,
+      "x": 19,
+      "y": 6,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sd_heartattack3",
+      "width": 73,
+      "height": 22,
+      "x": 36,
+      "y": 11,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sd_heartattack4",
+      "width": 17,
+      "height": 13,
+      "x": 8,
+      "y": 6,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sd_heartattack5",
+      "width": 59,
+      "height": 18,
+      "x": 29,
+      "y": 9,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sd_heartattack6",
+      "width": 69,
+      "height": 18,
+      "x": 34,
+      "y": 9,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sd_inputs",
+      "width": 9,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 28,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sekaisen_jacket",
+      "width": 256,
+      "height": 256,
+      "x": 0,
+      "y": 0,
+      "count": 8,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sekaisen_point",
+      "width": 6,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sekaisen_track",
+      "width": 5,
+      "height": 162,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_self_grave",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 360,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_self_stargazing_tsuki",
+      "width": 160,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_self_stargazing",
+      "width": 160,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_selfstart_window",
+      "width": 127,
+      "height": 80,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sg_endblip",
+      "width": 32,
+      "height": 54,
+      "x": 16,
+      "y": 27,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sg_star",
+      "width": 7,
+      "height": 7,
+      "x": 3,
+      "y": 3,
+      "count": 4,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_shaq",
+      "width": 60,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_shw_bg_hao1",
+      "width": 512,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_shw_bg_hao2",
+      "width": 512,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_shw_bg_hao3",
+      "width": 485,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_shw_bg_hao4",
+      "width": 512,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sidebar3",
+      "width": 120,
+      "height": 180,
+      "x": 60,
+      "y": 90,
+      "count": 1,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sidebar4",
+      "width": 120,
+      "height": 180,
+      "x": 60,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sk_star",
+      "width": 14,
+      "height": 14,
+      "x": 7,
+      "y": 7,
+      "count": 4,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_small_boi",
+      "width": 12,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_arrow",
+      "width": 23,
+      "height": 20,
+      "x": 11,
+      "y": 10,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_difficultyarrows",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_diffpick",
+      "width": 47,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_door",
+      "width": 31,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_escape_scroll",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_finalmaze_bg",
+      "width": 1280,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_finalmaze",
+      "width": 544,
+      "height": 544,
+      "x": 272,
+      "y": 272,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_gui_orbs",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_orb1",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_orb2",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_orb3",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_orb4",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_pedestal1",
+      "width": 16,
+      "height": 32,
+      "x": 0,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_pedestal2",
+      "width": 16,
+      "height": 32,
+      "x": 0,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_pedestal3",
+      "width": 16,
+      "height": 32,
+      "x": 0,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_pedestal4",
+      "width": 16,
+      "height": 32,
+      "x": 0,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_pedestal5",
+      "width": 16,
+      "height": 32,
+      "x": 0,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_puzzleinput",
+      "width": 110,
+      "height": 17,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_terminal1",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 3.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_terminal2",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 3.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_terminal3",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 3.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_terminal4",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 3.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sn_terminal5",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 3.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songconfirm_arrows",
+      "width": 102,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songconfirm_crystal",
+      "width": 11,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songconfirm_overlay_old",
+      "width": 320,
+      "height": 180,
+      "x": 2,
+      "y": 7,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songjacket_obfuscated_bg",
+      "width": 100,
+      "height": 100,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 15.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songjacket_obfuscated_fg",
+      "width": 100,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songobject_lamp",
+      "width": 19,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songobject_obfuscated",
+      "width": 155,
+      "height": 19,
+      "x": 0,
+      "y": 0,
+      "count": 8,
+      "speed": 15.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_bottom",
+      "width": 320,
+      "height": 14,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_confirm_cursor",
+      "width": 7,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_confirm_difficulty",
+      "width": 175,
+      "height": 39,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_confirm_overlay",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_confirm_speed_act",
+      "width": 9,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_confirm_speed",
+      "width": 108,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_confirm_window",
+      "width": 184,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_diffsel",
+      "width": 17,
+      "height": 11,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_new_diffconfirm",
+      "width": 55,
+      "height": 26,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_newconfirm_crystal",
+      "width": 13,
+      "height": 11,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_newconfirm_difficulties",
+      "width": 208,
+      "height": 75,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_newobj",
+      "width": 106,
+      "height": 132,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_newtop",
+      "width": 320,
+      "height": 32,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_shatter_track",
+      "width": 199,
+      "height": 23,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_sort_order",
+      "width": 5,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_tooltips",
+      "width": 12,
+      "height": 12,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_top",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselect_track",
+      "width": 199,
+      "height": 23,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_songselectdiamonds",
+      "width": 64,
+      "height": 64,
+      "x": 32,
+      "y": 32,
+      "count": 4,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_arcade_difficulties",
+      "width": 180,
+      "height": 31,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_arcademapdetails",
+      "width": 320,
+      "height": 27,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_arcademapselect",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_arcadereward_cursor",
+      "width": 8,
+      "height": 5,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_arcadereward",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_fakemap",
+      "width": 162,
+      "height": 29,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_gate",
+      "width": 5,
+      "height": 5,
+      "x": 0,
+      "y": 2,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_gatepath",
+      "width": 272,
+      "height": 13,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_infopanel",
+      "width": 143,
+      "height": 170,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_map",
+      "width": 162,
+      "height": 29,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_mapdetails",
+      "width": 320,
+      "height": 27,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_paths",
+      "width": 88,
+      "height": 15,
+      "x": 0,
+      "y": 0,
+      "count": 3,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_shop_cursor",
+      "width": 8,
+      "height": 10,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_shop",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_type_icons",
+      "width": 7,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 13,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_unlock",
+      "width": 190,
+      "height": 29,
+      "x": 95,
+      "y": 14,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_soundscan_voidchallenge",
+      "width": 105,
+      "height": 23,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sqdiffs2_bst",
+      "width": 20,
+      "height": 20,
+      "x": 0,
+      "y": 0,
+      "count": 28,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sqdiffs2_enc",
+      "width": 19,
+      "height": 19,
+      "x": 0,
+      "y": 0,
+      "count": 28,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sqdiffs2_fin",
+      "width": 20,
+      "height": 20,
+      "x": 0,
+      "y": 0,
+      "count": 28,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sqdiffs2_mid",
+      "width": 19,
+      "height": 19,
+      "x": 0,
+      "y": 0,
+      "count": 28,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_sqdiffs2_opn",
+      "width": 19,
+      "height": 19,
+      "x": 0,
+      "y": 0,
+      "count": 28,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_stargazers_bg",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_stargazers_checkers",
+      "width": 320,
+      "height": 176,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_stargazers_judgeline",
+      "width": 123,
+      "height": 1,
+      "x": 61,
+      "y": 0,
+      "count": 1,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_stargazers_lanelines",
+      "width": 1,
+      "height": 137,
+      "x": 0,
+      "y": 137,
+      "count": 3,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_static",
+      "width": 64,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_stopmotion_opbar",
+      "width": 15,
+      "height": 104,
+      "x": 1,
+      "y": 3,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_storypause_btn",
+      "width": 102,
+      "height": 17,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_supernova_cg",
+      "width": 1280,
+      "height": 720,
+      "x": 640,
+      "y": 0,
+      "count": 4,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_supernova_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_supernovaunlock",
+      "width": 420,
+      "height": 180,
+      "x": 50,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_battlecursor",
+      "width": 90,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_bg",
+      "width": 8,
+      "height": 8,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_bgfinal",
+      "width": 8,
+      "height": 8,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_classes",
+      "width": 70,
+      "height": 70,
+      "x": 0,
+      "y": 0,
+      "count": 9,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_enemies",
+      "width": 400,
+      "height": 167,
+      "x": 198,
+      "y": 88,
+      "count": 23,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_hpbar",
+      "width": 86,
+      "height": 8,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_itemcursor",
+      "width": 5,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_menu_asc",
+      "width": 199,
+      "height": 36,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_menu",
+      "width": 199,
+      "height": 36,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 0.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_stats",
+      "width": 43,
+      "height": 35,
+      "x": 0,
+      "y": 0,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_window1",
+      "width": 268,
+      "height": 92,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_windowbattle",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_windowclass",
+      "width": 220,
+      "height": 92,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_windowgacha",
+      "width": 199,
+      "height": 92,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_windowitem",
+      "width": 220,
+      "height": 92,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_windowname",
+      "width": 130,
+      "height": 19,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tama_windowshop",
+      "width": 199,
+      "height": 92,
+      "x": 0,
+      "y": 0,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_techstats",
+      "width": 102,
+      "height": 102,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_techstats2025",
+      "width": 36,
+      "height": 40,
+      "x": 0,
+      "y": 0,
+      "count": 2,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_theatre_bg",
+      "width": 1279,
+      "height": 720,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_theatrebg",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tint_pause",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tint",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_topbar",
+      "width": 320,
+      "height": 19,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tori_npc",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tori",
+      "width": 3072,
+      "height": 4096,
+      "x": 1622,
+      "y": 3174,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tp_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_bt",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_convergence",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_diamond",
+      "width": 2,
+      "height": 2,
+      "x": 1,
+      "y": 1,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_fb",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_lw",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_supernova",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_tp",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_ua",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transition_valorgray",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transitionbg",
+      "width": 320,
+      "height": 180,
+      "x": 160,
+      "y": 90,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_transitionjacket",
+      "width": 104,
+      "height": 104,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_trash",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_trigger_layer",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_trigger_leap",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_trigger_level_warp",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_trigger_script",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_trigger_warp_tag",
+      "width": 16,
+      "height": 16,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tutorial_coverhideui",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tutorial_texts",
+      "width": 160,
+      "height": 75,
+      "x": 0,
+      "y": 0,
+      "count": 18,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tvo_key_exec",
+      "width": 136,
+      "height": 136,
+      "x": 68,
+      "y": 68,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_tvo_key_notif",
+      "width": 194,
+      "height": 25,
+      "x": 97,
+      "y": 12,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_alli_d",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_alli_l",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_alli_r",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_alli_u",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_chiyo_d",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_chiyo_l",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_chiyo_r",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_chiyo_u",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_eri_d",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_eri_l",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_eri_r",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_eri_u",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_kot_d",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_kot_l",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_kot_r",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_kot_u",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_tsuki_d",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_tsuki_l",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_tsuki_r",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_u_tsuki_u",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_ua_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_un_npcs",
+      "width": 24,
+      "height": 32,
+      "x": 4,
+      "y": 16,
+      "count": 5,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_unravelunlock",
+      "width": 420,
+      "height": 180,
+      "x": 50,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_valorgray_drapes",
+      "width": 197,
+      "height": 180,
+      "x": 0,
+      "y": 180,
+      "count": 6,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_valorunlock_notif",
+      "width": 420,
+      "height": 180,
+      "x": 50,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_vrank",
+      "width": 64,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_wc_line",
+      "width": 121,
+      "height": 1,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_wc_newlobby_menu",
+      "width": 177,
+      "height": 25,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_wc_player",
+      "width": 148,
+      "height": 33,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_wc_sticker_window",
+      "width": 143,
+      "height": 51,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_wc_stickercursor",
+      "width": 22,
+      "height": 22,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_wc_stickers",
+      "width": 300,
+      "height": 300,
+      "x": 300,
+      "y": 150,
+      "count": 12,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sp_window320",
+      "width": 324,
+      "height": 196,
+      "x": 2,
+      "y": 14,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "sprChromatic1",
+      "width": 256,
+      "height": 256,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 1.0,
+      "speedType": 1
+    },
+    {
+      "name": "sprMaskWide1",
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 1.0,
+      "speedType": 1
+    },
+    {
+      "name": "sprNoise1",
+      "width": 256,
+      "height": 256,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 1.0,
+      "speedType": 1
+    },
+    {
+      "name": "sprScanline1",
+      "width": 32,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 1.0,
+      "speedType": 1
+    },
+    {
+      "name": "sprStatic1",
+      "width": 512,
+      "height": 512,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 1.0,
+      "speedType": 1
+    },
+    {
+      "name": "st_hm_1",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_hm_2",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_hm_3",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_laugh_1",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_laugh_2",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_laugh_3",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_neutral_1",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_neutral_2",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_neutral_3",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_smile_1",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_smile_2",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_smile_3",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_unamuse1_1",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_unamuse1_2",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_unamuse1_3",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_unamuse2_1",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_unamuse2_2",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "st_unamuse2_3",
+      "width": 897,
+      "height": 1109,
+      "x": 388,
+      "y": 713,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple1_star",
+      "width": 480,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple1",
+      "width": 480,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple2",
+      "width": 560,
+      "height": 480,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple3_star",
+      "width": 560,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple3",
+      "width": 560,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple4",
+      "width": 720,
+      "height": 640,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple5_star",
+      "width": 432,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple5",
+      "width": 432,
+      "height": 560,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple6_star",
+      "width": 960,
+      "height": 320,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple6",
+      "width": 960,
+      "height": 320,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple7_star",
+      "width": 640,
+      "height": 1600,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple7",
+      "width": 640,
+      "height": 1600,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple8_star",
+      "width": 400,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple8",
+      "width": 400,
+      "height": 800,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "temple9",
+      "width": 800,
+      "height": 320,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_angry_1",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_angry_2",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_angry_3",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_angry_4",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_angry_5",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_happy_2",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_happy_3",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_happy_4",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_happy_5",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_neutral_1",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_neutral_2",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_neutral_3",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_neutral_4",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_neutral_5",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_shock_1",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_shock_2",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_shock_3",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_shock_4",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_shock_5",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_unamused_1",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_unamused_2",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_unamused_3",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_unamused_4",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_unamused_5",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_upset_1",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_upset_2",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_upset_3",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_upset_4",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_worry_1",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_worry_2",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_worry_3",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_worry_4",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "tsuki_worry_5",
+      "width": 1080,
+      "height": 1300,
+      "x": 533,
+      "y": 951,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "unitynexus_bg",
+      "width": 2368,
+      "height": 1728,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "unitynexus_deco",
+      "width": 2368,
+      "height": 1728,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    },
+    {
+      "name": "unitynexus_star",
+      "width": 2368,
+      "height": 1728,
+      "x": 0,
+      "y": 0,
+      "count": 1,
+      "speed": 30.0,
+      "speedType": 0
+    }
+  ]
+}

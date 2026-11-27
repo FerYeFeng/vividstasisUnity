@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "name": "NarrativeAudio0",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "NarrativeAudio1",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "NarrativeAudio2",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "NarrativeAudio3",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "NarrativeAudio4",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "NarrativeAudio5",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "NarrativeAudio6",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "NarrativeAudio7",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "bindings": [
+    {
+      "field": "sounds",
+      "names": [
+        "NarrativeAudio0",
+        "NarrativeAudio1",
+        "NarrativeAudio2",
+        "NarrativeAudio3",
+        "NarrativeAudio4",
+        "NarrativeAudio5",
+        "NarrativeAudio6",
+        "NarrativeAudio7"
+      ],
+      "component": 82,
+      "array": true
+    }
+  ]
+}

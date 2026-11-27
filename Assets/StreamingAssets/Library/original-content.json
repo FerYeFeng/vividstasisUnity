@@ -1,0 +1,1971 @@
+{
+  "charts": [
+    "Charts/00/FINALE.vsb",
+    "Charts/00/MIDDLE.vsb",
+    "Charts/00/OPENING.vsb",
+    "Charts/00/SHATTER.vsb",
+    "Charts/00/SLUMPAGE.vsb",
+    "Charts/31vc1/FINALE.vsb",
+    "Charts/31vc1/MIDDLE.vsb",
+    "Charts/31vc1/OPENING.vsb",
+    "Charts/321/FINALE.vsb",
+    "Charts/321/MIDDLE.vsb",
+    "Charts/321/OPENING.vsb",
+    "Charts/89momentum/FINALE.vsb",
+    "Charts/89momentum/MIDDLE.vsb",
+    "Charts/89momentum/OPENING.vsb",
+    "Charts/accelerondo/OPENING.vsb",
+    "Charts/acolyte/ENCORE.vsb",
+    "Charts/acolyte/FINALE.vsb",
+    "Charts/acolyte/MIDDLE.vsb",
+    "Charts/acolyte/OPENING.vsb",
+    "Charts/aleph/FINALE.vsb",
+    "Charts/aleph/MIDDLE.vsb",
+    "Charts/aleph/OPENING.vsb",
+    "Charts/anarchic/ENCORE.vsb",
+    "Charts/anarchic/FINALE.vsb",
+    "Charts/anarchic/MIDDLE.vsb",
+    "Charts/anarchic/OPENING.vsb",
+    "Charts/angelstar/SHATTER.vsb",
+    "Charts/angelstarplus/SHATTER.vsb",
+    "Charts/angelswindow/ENCORE.vsb",
+    "Charts/angelswindow/FINALE.vsb",
+    "Charts/angelswindow/MIDDLE.vsb",
+    "Charts/angelswindow/OPENING.vsb",
+    "Charts/apocalypse/ENCORE.vsb",
+    "Charts/apocalypse/FINALE.vsb",
+    "Charts/apocalypse/MIDDLE.vsb",
+    "Charts/apocalypse/OPENING.vsb",
+    "Charts/apollo/FINALE.vsb",
+    "Charts/apollo/MIDDLE.vsb",
+    "Charts/apollo/OPENING.vsb",
+    "Charts/aquaregia/FINALE.vsb",
+    "Charts/aquaregia/MIDDLE.vsb",
+    "Charts/aquaregia/OPENING.vsb",
+    "Charts/arcady/FINALE.vsb",
+    "Charts/arcady/MIDDLE.vsb",
+    "Charts/arcady/OPENING.vsb",
+    "Charts/astellion/ENCORE.vsb",
+    "Charts/astellion/FINALE.vsb",
+    "Charts/astellion/MIDDLE.vsb",
+    "Charts/astellion/OPENING.vsb",
+    "Charts/asymmetry/FINALE.vsb",
+    "Charts/asymmetry/MIDDLE.vsb",
+    "Charts/asymmetry/OPENING.vsb",
+    "Charts/attheend/FINALE.vsb",
+    "Charts/attheend/MIDDLE.vsb",
+    "Charts/attheend/OPENING.vsb",
+    "Charts/attractor/FINALE.vsb",
+    "Charts/attractor/MIDDLE.vsb",
+    "Charts/attractor/OPENING.vsb",
+    "Charts/avalon/ENCORE.vsb",
+    "Charts/avalon/FINALE.vsb",
+    "Charts/avalon/MIDDLE.vsb",
+    "Charts/avalon/OPENING.vsb",
+    "Charts/avalon/SHATTER.vsb",
+    "Charts/badsecret/ENCORE.vsb",
+    "Charts/badsecret/FINALE.vsb",
+    "Charts/badsecret/MIDDLE.vsb",
+    "Charts/badsecret/OPENING.vsb",
+    "Charts/bardess/FINALE.vsb",
+    "Charts/bardess/MIDDLE.vsb",
+    "Charts/bardess/OPENING.vsb",
+    "Charts/biet/FINALE.vsb",
+    "Charts/biet/MIDDLE.vsb",
+    "Charts/biet/OPENING.vsb",
+    "Charts/bloom/ENCORE.vsb",
+    "Charts/bloom/FINALE.vsb",
+    "Charts/bloom/MIDDLE.vsb",
+    "Charts/bloom/OPENING.vsb",
+    "Charts/bpm/FINALE.vsb",
+    "Charts/bpm/MIDDLE.vsb",
+    "Charts/bpm/OPENING.vsb",
+    "Charts/brokenheart/FINALE.vsb",
+    "Charts/brokenheart/MIDDLE.vsb",
+    "Charts/brokenheart/OPENING.vsb",
+    "Charts/c3c/ENCORE.vsb",
+    "Charts/c3c/FINALE.vsb",
+    "Charts/c3c/MIDDLE.vsb",
+    "Charts/c3c/OPENING.vsb",
+    "Charts/calming/MIDDLE.vsb",
+    "Charts/calypso/ENCORE.vsb",
+    "Charts/calypso/FINALE.vsb",
+    "Charts/calypso/MIDDLE.vsb",
+    "Charts/calypso/OPENING.vsb",
+    "Charts/candy/FINALE.vsb",
+    "Charts/candy/MIDDLE.vsb",
+    "Charts/candy/OPENING.vsb",
+    "Charts/cd/FINALE.vsb",
+    "Charts/cd/MIDDLE.vsb",
+    "Charts/cd/OPENING.vsb",
+    "Charts/cd/SHATTER.vsb",
+    "Charts/chrono/ENCORE.vsb",
+    "Charts/chrono/FINALE.vsb",
+    "Charts/chrono/MIDDLE.vsb",
+    "Charts/chrono/OPENING.vsb",
+    "Charts/chronomia/ENCORE.vsb",
+    "Charts/chronomia/FINALE.vsb",
+    "Charts/chronomia/MIDDLE.vsb",
+    "Charts/chronomia/OPENING.vsb",
+    "Charts/cityride/FINALE.vsb",
+    "Charts/cityride/MIDDLE.vsb",
+    "Charts/cityride/OPENING.vsb",
+    "Charts/claudia/FINALE.vsb",
+    "Charts/claudia/MIDDLE.vsb",
+    "Charts/claudia/OPENING.vsb",
+    "Charts/collab_25c1/ENCORE.vsb",
+    "Charts/collab_25c1/FINALE.vsb",
+    "Charts/collab_25c1/MIDDLE.vsb",
+    "Charts/collab_25c1/OPENING.vsb",
+    "Charts/collab_7boss/ENCORE.vsb",
+    "Charts/collab_7boss/FINALE.vsb",
+    "Charts/collab_7boss/MIDDLE.vsb",
+    "Charts/collab_7boss/OPENING.vsb",
+    "Charts/collab_8boss1/FINALE.vsb",
+    "Charts/collab_8boss1/MIDDLE.vsb",
+    "Charts/collab_8boss1/OPENING.vsb",
+    "Charts/collab_8boss2/ENCORE.vsb",
+    "Charts/collab_8boss2/FINALE.vsb",
+    "Charts/collab_8boss2/MIDDLE.vsb",
+    "Charts/collab_8boss2/OPENING.vsb",
+    "Charts/collab_battle/FINALE.vsb",
+    "Charts/collab_battle/MIDDLE.vsb",
+    "Charts/collab_battle/OPENING.vsb",
+    "Charts/collab_body/ENCORE.vsb",
+    "Charts/collab_body/FINALE.vsb",
+    "Charts/collab_body/MIDDLE.vsb",
+    "Charts/collab_body/OPENING.vsb",
+    "Charts/collab_city/FINALE.vsb",
+    "Charts/collab_city/MIDDLE.vsb",
+    "Charts/collab_city/OPENING.vsb",
+    "Charts/collab_dreams/ENCORE.vsb",
+    "Charts/collab_dreams/FINALE.vsb",
+    "Charts/collab_dreams/MIDDLE.vsb",
+    "Charts/collab_dreams/OPENING.vsb",
+    "Charts/collab_et/ENCORE.vsb",
+    "Charts/collab_et/FINALE.vsb",
+    "Charts/collab_et/MIDDLE.vsb",
+    "Charts/collab_et/OPENING.vsb",
+    "Charts/collab_garden/FINALE.vsb",
+    "Charts/collab_garden/MIDDLE.vsb",
+    "Charts/collab_garden/OPENING.vsb",
+    "Charts/collab_gormx/FINALE.vsb",
+    "Charts/collab_gormx/MIDDLE.vsb",
+    "Charts/collab_gormx/OPENING.vsb",
+    "Charts/collab_ign/FINALE - Copy.vsb",
+    "Charts/collab_ign/FINALE.vsb",
+    "Charts/collab_ign/MIDDLE.vsb",
+    "Charts/collab_ign/OPENING.vsb",
+    "Charts/collab_image/FINALE.vsb",
+    "Charts/collab_image/MIDDLE.vsb",
+    "Charts/collab_image/OPENING.vsb",
+    "Charts/collab_loop/ENCORE.vsb",
+    "Charts/collab_loop/FINALE.vsb",
+    "Charts/collab_loop/MIDDLE.vsb",
+    "Charts/collab_loop/OPENING.vsb",
+    "Charts/collab_lumen/FINALE.vsb",
+    "Charts/collab_lumen/MIDDLE.vsb",
+    "Charts/collab_lumen/OPENING.vsb",
+    "Charts/collab_multi/ENCORE.vsb",
+    "Charts/collab_multi/FINALE.vsb",
+    "Charts/collab_multi/MIDDLE.vsb",
+    "Charts/collab_multi/OPENING.vsb",
+    "Charts/collab_night/FINALE.vsb",
+    "Charts/collab_night/MIDDLE.vsb",
+    "Charts/collab_night/OPENING.vsb",
+    "Charts/collab_novena/FINALE.vsb",
+    "Charts/collab_novena/MIDDLE.vsb",
+    "Charts/collab_novena/OPENING.vsb",
+    "Charts/collab_precious/ENCORE.vsb",
+    "Charts/collab_precious/FINALE.vsb",
+    "Charts/collab_precious/MIDDLE.vsb",
+    "Charts/collab_precious/OPENING.vsb",
+    "Charts/collab_prp/ENCORE.vsb",
+    "Charts/collab_prp/FINALE.vsb",
+    "Charts/collab_prp/MIDDLE.vsb",
+    "Charts/collab_prp/OPENING.vsb",
+    "Charts/collab_punch/FINALE.vsb",
+    "Charts/collab_punch/MIDDLE.vsb",
+    "Charts/collab_punch/OPENING.vsb",
+    "Charts/collab_real/FINALE.vsb",
+    "Charts/collab_real/MIDDLE.vsb",
+    "Charts/collab_real/OPENING.vsb",
+    "Charts/collab_san/ENCORE.vsb",
+    "Charts/collab_san/FINALE.vsb",
+    "Charts/collab_san/MIDDLE.vsb",
+    "Charts/collab_san/OPENING.vsb",
+    "Charts/collab_secil/FINALE.vsb",
+    "Charts/collab_secil/MIDDLE.vsb",
+    "Charts/collab_secil/OPENING.vsb",
+    "Charts/collab_soma1/FINALE.vsb",
+    "Charts/collab_soma1/MIDDLE.vsb",
+    "Charts/collab_soma1/OPENING.vsb",
+    "Charts/collab_soma2/FINALE.vsb",
+    "Charts/collab_soma2/MIDDLE.vsb",
+    "Charts/collab_soma2/OPENING.vsb",
+    "Charts/collab_star/FINALE.vsb",
+    "Charts/collab_star/MIDDLE.vsb",
+    "Charts/collab_star/OPENING.vsb",
+    "Charts/collab_time/ENCORE.vsb",
+    "Charts/collab_time/FINALE.vsb",
+    "Charts/collab_time/MIDDLE.vsb",
+    "Charts/collab_time/OPENING.vsb",
+    "Charts/collab_trip/FINALE.vsb",
+    "Charts/collab_trip/MIDDLE.vsb",
+    "Charts/collab_trip/OPENING.vsb",
+    "Charts/collab_ult/ENCORE.vsb",
+    "Charts/collab_ult/FINALE.vsb",
+    "Charts/collab_ult/MIDDLE.vsb",
+    "Charts/collab_ult/OPENING.vsb",
+    "Charts/collab_until/ENCORE.vsb",
+    "Charts/collab_until/FINALE.vsb",
+    "Charts/collab_until/MIDDLE.vsb",
+    "Charts/collab_until/OPENING.vsb",
+    "Charts/collab_wave/FINALE.vsb",
+    "Charts/collab_wave/MIDDLE.vsb",
+    "Charts/collab_wave/OPENING.vsb",
+    "Charts/collab_worn/FINALE.vsb",
+    "Charts/collab_worn/MIDDLE.vsb",
+    "Charts/collab_worn/OPENING.vsb",
+    "Charts/concrete/ENCORE.vsb",
+    "Charts/concrete/FINALE.vsb",
+    "Charts/concrete/MIDDLE.vsb",
+    "Charts/concrete/OPENING.vsb",
+    "Charts/confecute/FINALE.vsb",
+    "Charts/confecute/MIDDLE.vsb",
+    "Charts/confecute/OPENING.vsb",
+    "Charts/convergence/ENCORE.vsb",
+    "Charts/convergence/ENCORE_STORY.vsb",
+    "Charts/convergence/FINALE.vsb",
+    "Charts/convergence/FINALE_STORY.vsb",
+    "Charts/convergence/MIDDLE.vsb",
+    "Charts/convergence/MIDDLE_STORY.vsb",
+    "Charts/convergence/OPENING.vsb",
+    "Charts/convergence/OPENING_STORY.vsb",
+    "Charts/convergence/PRELUDE.vsb",
+    "Charts/cookbook/ENCORE.vsb",
+    "Charts/cookbook/FINALE.vsb",
+    "Charts/cookbook/MIDDLE.vsb",
+    "Charts/cookbook/OPENING.vsb",
+    "Charts/cookbook/timing.vsb",
+    "Charts/cosmo/FINALE.vsb",
+    "Charts/cosmo/MIDDLE.vsb",
+    "Charts/cosmo/OPENING.vsb",
+    "Charts/courage/FINALE.vsb",
+    "Charts/courage/MIDDLE.vsb",
+    "Charts/courage/OPENING.vsb",
+    "Charts/crack/FINALE.vsb",
+    "Charts/crack/MIDDLE.vsb",
+    "Charts/crack/OPENING.vsb",
+    "Charts/creation/FINALE.vsb",
+    "Charts/creation/MIDDLE.vsb",
+    "Charts/creation/OPENING.vsb",
+    "Charts/creation/OPENING2.vsb",
+    "Charts/credits/ENCORE.vsb",
+    "Charts/credits/FINALE.vsb",
+    "Charts/credits/MIDDLE.vsb",
+    "Charts/credits/OPENING.vsb",
+    "Charts/crimson/ENCORE.vsb",
+    "Charts/crimson/FINALE.vsb",
+    "Charts/crimson/MIDDLE.vsb",
+    "Charts/crimson/OPENING.vsb",
+    "Charts/crosshatch/FINALE.vsb",
+    "Charts/crosshatch/MIDDLE.vsb",
+    "Charts/crosshatch/OPENING.vsb",
+    "Charts/cyclical/FINALE.vsb",
+    "Charts/cyclical/MIDDLE.vsb",
+    "Charts/cyclical/OPENING.vsb",
+    "Charts/desparola/SHATTER.vsb",
+    "Charts/domain/FINALE.vsb",
+    "Charts/domain/MIDDLE.vsb",
+    "Charts/domain/OPENING.vsb",
+    "Charts/doppelganger/ENCORE.vsb",
+    "Charts/doppelganger/FINALE.vsb",
+    "Charts/doppelganger/MIDDLE.vsb",
+    "Charts/doppelganger/OPENING.vsb",
+    "Charts/dracula/EVIL.vsb",
+    "Charts/dracula/FINALE.vsb",
+    "Charts/dracula/SHATTER.vsb",
+    "Charts/dragon/FINALE.vsb",
+    "Charts/dragon/MIDDLE.vsb",
+    "Charts/dragon/OPENING.vsb",
+    "Charts/dual/FINALE.vsb",
+    "Charts/dual/SHATTER.vsb",
+    "Charts/endless/FINALE.vsb",
+    "Charts/endless/MIDDLE.vsb",
+    "Charts/endless/OPENING.vsb",
+    "Charts/endsummer/FINALE.vsb",
+    "Charts/endsummer/MIDDLE.vsb",
+    "Charts/endsummer/OPENING.vsb",
+    "Charts/energy/ENCORE.vsb",
+    "Charts/energy/FINALE.vsb",
+    "Charts/energy/MIDDLE.vsb",
+    "Charts/energy/OPENING.vsb",
+    "Charts/eo/ENCORE.vsb",
+    "Charts/eo/FINALE.vsb",
+    "Charts/eo/MIDDLE.vsb",
+    "Charts/eo/OPENING.vsb",
+    "Charts/ephemeral/FINALE.vsb",
+    "Charts/ephemeral/MIDDLE.vsb",
+    "Charts/ephemeral/OPENING.vsb",
+    "Charts/esm/ENCORE.vsb",
+    "Charts/esm/FINALE.vsb",
+    "Charts/esm/MIDDLE.vsb",
+    "Charts/esm/OPENING.vsb",
+    "Charts/eva/ENCORE.vsb",
+    "Charts/eva/FINALE.vsb",
+    "Charts/eva/MIDDLE.vsb",
+    "Charts/eva/OPENING.vsb",
+    "Charts/execute/ENCORE.vsb",
+    "Charts/execute/FINALE.vsb",
+    "Charts/execute/MIDDLE.vsb",
+    "Charts/execute/OPENING.vsb",
+    "Charts/execution/ENCORE.vsb",
+    "Charts/execution/FINALE.vsb",
+    "Charts/execution/MIDDLE.vsb",
+    "Charts/execution/OPENING.vsb",
+    "Charts/exterminate/FINALE.vsb",
+    "Charts/exterminate/MIDDLE.vsb",
+    "Charts/exterminate/OPENING.vsb",
+    "Charts/f1055/ENCORE.vsb",
+    "Charts/f1055/FINALE.vsb",
+    "Charts/f1055/MIDDLE.vsb",
+    "Charts/f1055/OPENING.vsb",
+    "Charts/farewell/ENCORE.vsb",
+    "Charts/farewell/FINALE.vsb",
+    "Charts/farewell/MIDDLE.vsb",
+    "Charts/farewell/OPENING.vsb",
+    "Charts/fauxreal/FINALE.vsb",
+    "Charts/fauxreal/MIDDLE.vsb",
+    "Charts/fauxreal/OPENING.vsb",
+    "Charts/firstbreath/ENCORE.vsb",
+    "Charts/firstbreath/ENCORE_STORY.vsb",
+    "Charts/firstbreath/FINALE.vsb",
+    "Charts/firstbreath/FINALE_STORY.vsb",
+    "Charts/firstbreath/MIDDLE.vsb",
+    "Charts/firstbreath/MIDDLE_STORY.vsb",
+    "Charts/firstbreath/OPENING.vsb",
+    "Charts/firstbreath/OPENING_STORY.vsb",
+    "Charts/fixations/FINALE.vsb",
+    "Charts/fixations/MIDDLE.vsb",
+    "Charts/fixations/OPENING.vsb",
+    "Charts/foolish/FINALE.vsb",
+    "Charts/foolish/MIDDLE.vsb",
+    "Charts/foolish/OPENING.vsb",
+    "Charts/fuli/FINALE.vsb",
+    "Charts/fuli/MIDDLE.vsb",
+    "Charts/fuli/OPENING.vsb",
+    "Charts/fulibuster/FINALE.vsb",
+    "Charts/fulibuster/MIDDLE.vsb",
+    "Charts/fulibuster/OPENING.vsb",
+    "Charts/gauntlet/ENCORE.vsb",
+    "Charts/gauntlet/FINALE.vsb",
+    "Charts/gauntlet/MIDDLE.vsb",
+    "Charts/gauntlet/OPENING.vsb",
+    "Charts/gengaozo/ENCORE.vsb",
+    "Charts/gengaozo/FINALE.vsb",
+    "Charts/gengaozo/MIDDLE.vsb",
+    "Charts/gengaozo/OPENING.vsb",
+    "Charts/goodrage/ENCORE.vsb",
+    "Charts/goodrage/FINALE.vsb",
+    "Charts/goodrage/MIDDLE.vsb",
+    "Charts/goodrage/OPENING.vsb",
+    "Charts/grode/ENCORE.vsb",
+    "Charts/grode/FINALE.vsb",
+    "Charts/grode/MIDDLE.vsb",
+    "Charts/grode/OPENING.vsb",
+    "Charts/grodefrums/ENCORE.vsb",
+    "Charts/grodefrums/FINALE.vsb",
+    "Charts/grodefrums/MIDDLE.vsb",
+    "Charts/grodefrums/OPENING.vsb",
+    "Charts/grodermx/FINALE.vsb",
+    "Charts/grodermx/MIDDLE.vsb",
+    "Charts/grodermx/OPENING.vsb",
+    "Charts/grodescarer/SHATTER.vsb",
+    "Charts/happygo/ENCORE.vsb",
+    "Charts/happygo/FINALE.vsb",
+    "Charts/happygo/MIDDLE.vsb",
+    "Charts/happygo/OPENING.vsb",
+    "Charts/heptagramme/FINALE.vsb",
+    "Charts/heptagramme/MIDDLE.vsb",
+    "Charts/heptagramme/OPENING.vsb",
+    "Charts/hotline/FINALE.vsb",
+    "Charts/hotline/MIDDLE.vsb",
+    "Charts/hotline/OPENING.vsb",
+    "Charts/https/FINALE.vsb",
+    "Charts/https/MIDDLE.vsb",
+    "Charts/https/OPENING.vsb",
+    "Charts/idealized/ENCORE.vsb",
+    "Charts/idealized/FINALE.vsb",
+    "Charts/idealized/MIDDLE.vsb",
+    "Charts/idealized/OPENING.vsb",
+    "Charts/infiniteenergy/FINALE.vsb",
+    "Charts/infiniteenergy/MIDDLE.vsb",
+    "Charts/infiniteenergy/OPENING.vsb",
+    "Charts/ione/FINALE.vsb",
+    "Charts/ione/MIDDLE.vsb",
+    "Charts/ione/OPENING.vsb",
+    "Charts/isthisit/FINALE.vsb",
+    "Charts/isthisit/MIDDLE.vsb",
+    "Charts/isthisit/OPENING.vsb",
+    "Charts/itgo/FINALE.vsb",
+    "Charts/itgo/MIDDLE.vsb",
+    "Charts/itgo/OPENING.vsb",
+    "Charts/lastpage/FINALE.vsb",
+    "Charts/lastpage/MIDDLE.vsb",
+    "Charts/lastpage/OPENING.vsb",
+    "Charts/lastwish/ENCORE.vsb",
+    "Charts/lastwish/FINALE.vsb",
+    "Charts/lastwish/MIDDLE.vsb",
+    "Charts/lastwish/OPENING.vsb",
+    "Charts/lastwish/PRELUDE.vsb",
+    "Charts/libertia/ENCORE.vsb",
+    "Charts/libertia/ENCORE_STORY.vsb",
+    "Charts/libertia/FINALE.vsb",
+    "Charts/libertia/FINALE_STORY.vsb",
+    "Charts/libertia/MIDDLE.vsb",
+    "Charts/libertia/MIDDLE_STORY.vsb",
+    "Charts/libertia/OPENING.vsb",
+    "Charts/libertia/OPENING_STORY.vsb",
+    "Charts/libertia/PRELUDE.vsb",
+    "Charts/lockedout/FINALE.vsb",
+    "Charts/lockedout/MIDDLE.vsb",
+    "Charts/lockedout/VANDALIZED.vsb",
+    "Charts/lostcity/FINALE.vsb",
+    "Charts/lostcity/MIDDLE.vsb",
+    "Charts/lostcity/OPENING.vsb",
+    "Charts/lostconnection/FINALE.vsb",
+    "Charts/lostconnection/MIDDLE.vsb",
+    "Charts/lostconnection/OPENING.vsb",
+    "Charts/luminaria/ENCORE.vsb",
+    "Charts/luminaria/FINALE.vsb",
+    "Charts/luminaria/MIDDLE.vsb",
+    "Charts/luminaria/OPENING.vsb",
+    "Charts/macro/FINALE.vsb",
+    "Charts/macro/MIDDLE.vsb",
+    "Charts/macro/OPENING.vsb",
+    "Charts/marenol/FINALE.vsb",
+    "Charts/marenol/MIDDLE.vsb",
+    "Charts/marenol/OPENING.vsb",
+    "Charts/memories/SHATTER.vsb",
+    "Charts/minus1/FINALE.vsb",
+    "Charts/minus1/MIDDLE.vsb",
+    "Charts/minus1/OPENING.vsb",
+    "Charts/moreicarry/FINALE.vsb",
+    "Charts/moreicarry/MIDDLE.vsb",
+    "Charts/moreicarry/OPENING.vsb",
+    "Charts/multigrode/SHATTER.vsb",
+    "Charts/mysterious/ENCORE.vsb",
+    "Charts/mysterious/FINALE.vsb",
+    "Charts/mysterious/MIDDLE.vsb",
+    "Charts/mysterious/OPENING.vsb",
+    "Charts/n1/ENCORE.vsb",
+    "Charts/n1/FINALE.vsb",
+    "Charts/n1/MIDDLE.vsb",
+    "Charts/n1/OPENING.vsb",
+    "Charts/n2/ENCORE.vsb",
+    "Charts/n2/FINALE.vsb",
+    "Charts/n2/MIDDLE.vsb",
+    "Charts/n2/OPENING.vsb",
+    "Charts/n3/ENCORE.vsb",
+    "Charts/n3/FINALE.vsb",
+    "Charts/n3/MIDDLE.vsb",
+    "Charts/n3/OPENING.vsb",
+    "Charts/n4/ENCORE.vsb",
+    "Charts/n4/FINALE.vsb",
+    "Charts/n4/MIDDLE.vsb",
+    "Charts/n4/OPENING.vsb",
+    "Charts/n6/ENCORE.vsb",
+    "Charts/n6/FINALE.vsb",
+    "Charts/n6/MIDDLE.vsb",
+    "Charts/n6/OPENING.vsb",
+    "Charts/n7/ENCORE.vsb",
+    "Charts/n7/FINALE.vsb",
+    "Charts/n7/MIDDLE.vsb",
+    "Charts/n7/OPENING.vsb",
+    "Charts/n7full/SHATTER.vsb",
+    "Charts/nhelv/ENCORE.vsb",
+    "Charts/nhelv/FINALE.vsb",
+    "Charts/nhelv/MIDDLE.vsb",
+    "Charts/nhelv/OPENING.vsb",
+    "Charts/nightfright/FINALE.vsb",
+    "Charts/nightfright/MIDDLE.vsb",
+    "Charts/nightfright/OPENING.vsb",
+    "Charts/nightshade/ENCORE.vsb",
+    "Charts/nightshade/FINALE.vsb",
+    "Charts/nightshade/MIDDLE.vsb",
+    "Charts/nightshade/OPENING.vsb",
+    "Charts/nonsense/FINALE.vsb",
+    "Charts/nonsense/MIDDLE.vsb",
+    "Charts/nonsense/OPENING.vsb",
+    "Charts/nulctrl/ENCORE.vsb",
+    "Charts/nulctrl/FINALE.vsb",
+    "Charts/nulctrl/MIDDLE.vsb",
+    "Charts/nulctrl/OPENING.vsb",
+    "Charts/nulctrlex/SHATTER.vsb",
+    "Charts/nullbreak/ENCORE.vsb",
+    "Charts/nullbreak/FINALE.vsb",
+    "Charts/nullbreak/MIDDLE.vsb",
+    "Charts/nullbreak/OPENING.vsb",
+    "Charts/nullbreak/SHATTER.vsb",
+    "Charts/obair/ENCORE.vsb",
+    "Charts/obair/FINALE.vsb",
+    "Charts/obair/MIDDLE.vsb",
+    "Charts/obair/OPENING.vsb",
+    "Charts/obair/SHATTER.vsb",
+    "Charts/octava/FINALE.vsb",
+    "Charts/octava/MIDDLE.vsb",
+    "Charts/octava/OPENING.vsb",
+    "Charts/opslimone/FINALE.vsb",
+    "Charts/opslimone/MIDDLE.vsb",
+    "Charts/opslimone/OPENING.vsb",
+    "Charts/options/FINALE.vsb",
+    "Charts/options/MIDDLE.vsb",
+    "Charts/options/OPENING.vsb",
+    "Charts/orphen/FINALE.vsb",
+    "Charts/orphen/MIDDLE.vsb",
+    "Charts/orphen/OPENING.vsb",
+    "Charts/party/ENCORE.vsb",
+    "Charts/party/FINALE.vsb",
+    "Charts/party/MIDDLE.vsb",
+    "Charts/party/OPENING.vsb",
+    "Charts/pictured/ENCORE.vsb",
+    "Charts/pictured/FINALE.vsb",
+    "Charts/pictured/MIDDLE.vsb",
+    "Charts/pictured/OPENING.vsb",
+    "Charts/plaudite/ENCORE.vsb",
+    "Charts/plaudite/FINALE.vsb",
+    "Charts/plaudite/MIDDLE.vsb",
+    "Charts/plaudite/OPENING.vsb",
+    "Charts/plauditefull/SHATTER.vsb",
+    "Charts/poisongarden/FINALE.vsb",
+    "Charts/poisongarden/MIDDLE.vsb",
+    "Charts/poisongarden/OPENING.vsb",
+    "Charts/prime/FINALE.vsb",
+    "Charts/prime/MIDDLE.vsb",
+    "Charts/prime/OPENING.vsb",
+    "Charts/prismatic/ENCORE.vsb",
+    "Charts/prismatic/FINALE.vsb",
+    "Charts/prismatic/MIDDLE.vsb",
+    "Charts/prismatic/OPENING.vsb",
+    "Charts/properrhythm/ENCORE.vsb",
+    "Charts/properrhythm/FINALE.vsb",
+    "Charts/properrhythm/MIDDLE.vsb",
+    "Charts/properrhythm/OPENING.vsb",
+    "Charts/psy/FINALE.vsb",
+    "Charts/psy/MIDDLE.vsb",
+    "Charts/psy/OPENING.vsb",
+    "Charts/pygmalion/ENCORE.vsb",
+    "Charts/pygmalion/FINALE.vsb",
+    "Charts/pygmalion/MIDDLE.vsb",
+    "Charts/pygmalion/OPENING.vsb",
+    "Charts/pyromania/ENCORE.vsb",
+    "Charts/pyromania/FINALE.vsb",
+    "Charts/pyromania/MIDDLE.vsb",
+    "Charts/pyromania/OPENING.vsb",
+    "Charts/pyromania/PRELUDE.vsb",
+    "Charts/quasar/FINALE.vsb",
+    "Charts/quasar/MIDDLE.vsb",
+    "Charts/quasar/OPENING.vsb",
+    "Charts/rafflesia/FINALE.vsb",
+    "Charts/rafflesia/MIDDLE.vsb",
+    "Charts/rafflesia/OPENING.vsb",
+    "Charts/ram/SHATTER.vsb",
+    "Charts/random/FINALE.vsb",
+    "Charts/random/MIDDLE.vsb",
+    "Charts/random/OPENING.vsb",
+    "Charts/reboot/FINALE.vsb",
+    "Charts/reboot/MIDDLE.vsb",
+    "Charts/reboot/OPENING.vsb",
+    "Charts/refract/ENCORE.vsb",
+    "Charts/refract/FINALE.vsb",
+    "Charts/refract/MIDDLE.vsb",
+    "Charts/refract/OPENING.vsb",
+    "Charts/rena/FINALE.vsb",
+    "Charts/rena/MIDDLE.vsb",
+    "Charts/rena/OPENING.vsb",
+    "Charts/revelation/FINALE.vsb",
+    "Charts/revelation/MIDDLE.vsb",
+    "Charts/revelation/OPENING.vsb",
+    "Charts/rise/FINALE.vsb",
+    "Charts/rise/MIDDLE.vsb",
+    "Charts/rise/OPENING.vsb",
+    "Charts/ruinatedwinds/ENCORE.vsb",
+    "Charts/ruinatedwinds/FINALE.vsb",
+    "Charts/ruinatedwinds/MIDDLE.vsb",
+    "Charts/ruinatedwinds/OPENING.vsb",
+    "Charts/rush/ENCORE.vsb",
+    "Charts/rush/FINALE.vsb",
+    "Charts/rush/MIDDLE.vsb",
+    "Charts/rush/OPENING.vsb",
+    "Charts/safestate/FINALE.vsb",
+    "Charts/safestate/MIDDLE.vsb",
+    "Charts/safestate/OPENING.vsb",
+    "Charts/seeyoumove/ENCORE.vsb",
+    "Charts/seeyoumove/FINALE.vsb",
+    "Charts/seeyoumove/MIDDLE.vsb",
+    "Charts/seeyoumove/OPENING.vsb",
+    "Charts/self/FINALE.vsb",
+    "Charts/self/MIDDLE.vsb",
+    "Charts/self/OPENING.vsb",
+    "Charts/sentinel/ENCORE.vsb",
+    "Charts/sentinel/FINALE.vsb",
+    "Charts/sentinel/MIDDLE.vsb",
+    "Charts/sentinel/OPENING.vsb",
+    "Charts/septima/FINALE.vsb",
+    "Charts/septima/MIDDLE (2).vsb",
+    "Charts/septima/MIDDLE.vsb",
+    "Charts/septima/OPENING.vsb",
+    "Charts/seraphiel/FINALE.vsb",
+    "Charts/seraphiel/MIDDLE.vsb",
+    "Charts/seraphiel/OPENING.vsb",
+    "Charts/shatteredsky/ENCORE.vsb",
+    "Charts/shatteredsky/FINALE.vsb",
+    "Charts/shatteredsky/MIDDLE.vsb",
+    "Charts/shatteredsky/OPENING.vsb",
+    "Charts/showdown/FINALE.vsb",
+    "Charts/showdown/MIDDLE.vsb",
+    "Charts/showdown/OPENING.vsb",
+    "Charts/signals/FINALE.vsb",
+    "Charts/signals/MIDDLE.vsb",
+    "Charts/signals/OPENING.vsb",
+    "Charts/simulated/FINALE.vsb",
+    "Charts/simulated/MIDDLE.vsb",
+    "Charts/simulated/OPENING.vsb",
+    "Charts/singularity/FINALE.vsb",
+    "Charts/singularity/MIDDLE.vsb",
+    "Charts/singularity/OPENING.vsb",
+    "Charts/sky/FINALE.vsb",
+    "Charts/sky/MIDDLE.vsb",
+    "Charts/sky/OPENING.vsb",
+    "Charts/slic/ENCORE.vsb",
+    "Charts/slic/FINALE.vsb",
+    "Charts/slic/MIDDLE.vsb",
+    "Charts/slic/OPENING.vsb",
+    "Charts/smots/ENCORE.vsb",
+    "Charts/smots/FINALE.vsb",
+    "Charts/smots/MIDDLE.vsb",
+    "Charts/smots/OPENING.vsb",
+    "Charts/solomon/ENCORE.vsb",
+    "Charts/solomon/FINALE.vsb",
+    "Charts/solomon/MIDDLE.vsb",
+    "Charts/solomon/OPENING.vsb",
+    "Charts/soyoufelt/ENCORE.vsb",
+    "Charts/soyoufelt/FINALE.vsb",
+    "Charts/soyoufelt/MIDDLE.vsb",
+    "Charts/soyoufelt/OPENING.vsb",
+    "Charts/spelldiver/FINALE.vsb",
+    "Charts/spelldiver/MIDDLE.vsb",
+    "Charts/spelldiver/OPENING.vsb",
+    "Charts/spincycle/FINALE.vsb",
+    "Charts/spincycle/MIDDLE.vsb",
+    "Charts/spincycle/OPENING.vsb",
+    "Charts/starcrashers/ENCORE.vsb",
+    "Charts/starcrashers/FINALE.vsb",
+    "Charts/starcrashers/MIDDLE.vsb",
+    "Charts/starcrashers/OPENING.vsb",
+    "Charts/stardream/FINALE.vsb",
+    "Charts/stardream/MIDDLE.vsb",
+    "Charts/stardream/OPENING.vsb",
+    "Charts/stardust/FINALE.vsb",
+    "Charts/stardust/MIDDLE.vsb",
+    "Charts/stardust/OPENING.vsb",
+    "Charts/stargazers/ENCORE.vsb",
+    "Charts/stargazers/FINALE.vsb",
+    "Charts/stargazers/MIDDLE.vsb",
+    "Charts/stargazers/OPENING.vsb",
+    "Charts/stellaria/ENCORE.vsb",
+    "Charts/stellaria/FINALE.vsb",
+    "Charts/stellaria/MIDDLE.vsb",
+    "Charts/stellaria/OPENING.vsb",
+    "Charts/sternstunde/FINALE.vsb",
+    "Charts/sternstunde/MIDDLE.vsb",
+    "Charts/sternstunde/OPENING.vsb",
+    "Charts/stopmotion/ENCORE.vsb",
+    "Charts/stopmotion/ENCORE2.vsb",
+    "Charts/stopmotion/FINALE.vsb",
+    "Charts/stopmotion/MIDDLE.vsb",
+    "Charts/stopmotion/OPENING.vsb",
+    "Charts/stopmotion/PRELUDE.vsb",
+    "Charts/supernova/ENCORE.vsb",
+    "Charts/supernova/ENCORE_STORY.vsb",
+    "Charts/supernova/FINALE.vsb",
+    "Charts/supernova/FINALE_STORY.vsb",
+    "Charts/supernova/MIDDLE.vsb",
+    "Charts/supernova/MIDDLE_STORY.vsb",
+    "Charts/supernova/OPENING.vsb",
+    "Charts/supernova/OPENING_STORY.vsb",
+    "Charts/supernova/PRELUDE.vsb",
+    "Charts/surtr/ENCORE.vsb",
+    "Charts/surtr/FINALE.vsb",
+    "Charts/surtr/MIDDLE.vsb",
+    "Charts/surtr/OPENING.vsb",
+    "Charts/synthesis/ENCORE.vsb",
+    "Charts/synthesis/FINALE.vsb",
+    "Charts/synthesis/MIDDLE.vsb",
+    "Charts/synthesis/OPENING.vsb",
+    "Charts/synthesizerparty/FINALE.vsb",
+    "Charts/synthesizerparty/MIDDLE.vsb",
+    "Charts/synthesizerparty/OPENING.vsb",
+    "Charts/t/ENCORE.vsb",
+    "Charts/t/FINALE.vsb",
+    "Charts/t/MIDDLE.vsb",
+    "Charts/t/OPENING.vsb",
+    "Charts/taffy/FINALE.vsb",
+    "Charts/taffy/MIDDLE.vsb",
+    "Charts/taffy/OPENING.vsb",
+    "Charts/tavgha/FINALE.vsb",
+    "Charts/tavgha/MIDDLE.vsb",
+    "Charts/tavgha/OPENING.vsb",
+    "Charts/tenpo/ENCORE.vsb",
+    "Charts/tenpo/FINALE.vsb",
+    "Charts/tenpo/MIDDLE.vsb",
+    "Charts/tenpo/OPENING.vsb",
+    "Charts/terabyte/ENCORE.vsb",
+    "Charts/terabyte/FINALE.vsb",
+    "Charts/terabyte/MIDDLE.vsb",
+    "Charts/terabyte/OPENING.vsb",
+    "Charts/terabyte/SHATTER.vsb",
+    "Charts/there/ENCORE.vsb",
+    "Charts/there/FINALE.vsb",
+    "Charts/there/MIDDLE.vsb",
+    "Charts/there/OPENING.vsb",
+    "Charts/tiebreaker1/FINALE.vsb",
+    "Charts/tiebreaker1/MIDDLE.vsb",
+    "Charts/tiebreaker1/OPENING.vsb",
+    "Charts/times/ENCORE.vsb",
+    "Charts/times/FINALE.vsb",
+    "Charts/times/MIDDLE.vsb",
+    "Charts/times/OPENING.vsb",
+    "Charts/tormented/FINALE.vsb",
+    "Charts/tormented/MIDDLE.vsb",
+    "Charts/tormented/OPENING.vsb",
+    "Charts/trail/FINALE.vsb",
+    "Charts/trail/MIDDLE.vsb",
+    "Charts/trail/OPENING.vsb",
+    "Charts/tripcoffee/FINALE.vsb",
+    "Charts/tripcoffee/MIDDLE.vsb",
+    "Charts/tripcoffee/OPENING.vsb",
+    "Charts/tutorial/FINALE.vsb",
+    "Charts/tutorial2/FINALE.vsb",
+    "Charts/ua/ENCORE.vsb",
+    "Charts/ua/FINALE.vsb",
+    "Charts/ua/MIDDLE.vsb",
+    "Charts/ua/OPENING.vsb",
+    "Charts/ultimate/ENCORE.vsb",
+    "Charts/ultimate/FINALE.vsb",
+    "Charts/ultimate/MIDDLE.vsb",
+    "Charts/ultimate/OPENING.vsb",
+    "Charts/ultimatum/FINALE.vsb",
+    "Charts/ultimatum/MIDDLE.vsb",
+    "Charts/ultimatum/OPENING.vsb",
+    "Charts/unraveling/ENCORE.vsb",
+    "Charts/unraveling/FINALE.vsb",
+    "Charts/unraveling/MIDDLE.vsb",
+    "Charts/unraveling/OPENING.vsb",
+    "Charts/unraveling/PRELUDE.vsb",
+    "Charts/unsigned/SHATTER.vsb",
+    "Charts/untechnical/ENCORE.vsb",
+    "Charts/untechnical/FINALE.vsb",
+    "Charts/untechnical/MIDDLE.vsb",
+    "Charts/untechnical/OPENING.vsb",
+    "Charts/utf/ENCORE.vsb",
+    "Charts/utf/FINALE.vsb",
+    "Charts/utf/MIDDLE.vsb",
+    "Charts/utf/OPENING.vsb",
+    "Charts/valor/ENCORE.vsb",
+    "Charts/valor/FINALE.vsb",
+    "Charts/valor/MIDDLE.vsb",
+    "Charts/valor/OPENING.vsb",
+    "Charts/valor/PRELUDE.vsb",
+    "Charts/vol/FINALE.vsb",
+    "Charts/vol/MIDDLE.vsb",
+    "Charts/vol/OPENING.vsb",
+    "Charts/voltage/ENCORE.vsb",
+    "Charts/voltage/FINALE.vsb",
+    "Charts/voltage/MIDDLE.vsb",
+    "Charts/voltage/OPENING.vsb",
+    "Charts/wavetapper/FINALE.vsb",
+    "Charts/wavetapper/MIDDLE.vsb",
+    "Charts/wavetapper/OPENING.vsb",
+    "Charts/whatyoulove/FINALE.vsb",
+    "Charts/whatyoulove/MIDDLE.vsb",
+    "Charts/whatyoulove/OPENING.vsb",
+    "Charts/wolv/FINALE.vsb",
+    "Charts/wolv/MIDDLE.vsb",
+    "Charts/wolv/OPENING.vsb",
+    "Charts/xn/FINALE.vsb",
+    "Charts/xn/MIDDLE.vsb",
+    "Charts/xn/OPENING.vsb",
+    "Charts/yamai/ENCORE.vsb",
+    "Charts/yamai/FINALE.vsb",
+    "Charts/yamai/MIDDLE.vsb",
+    "Charts/yamai/OPENING.vsb",
+    "Charts/zylph/ENCORE.vsb",
+    "Charts/zylph/FINALE.vsb",
+    "Charts/zylph/MIDDLE.vsb",
+    "Charts/zylph/OPENING.vsb"
+  ],
+  "audio": [
+    {
+      "name": "music_chart_00",
+      "file": "Audio/Original/music_chart_00.ogg",
+      "duration": 186.44000244140625
+    },
+    {
+      "name": "music_chart_31vc1",
+      "file": "Audio/Original/music_chart_31vc1.ogg",
+      "duration": 156.94000244140625
+    },
+    {
+      "name": "music_chart_321",
+      "file": "Audio/Original/music_chart_321.ogg",
+      "duration": 131.58999633789062
+    },
+    {
+      "name": "music_chart_89momentum",
+      "file": "Audio/Original/music_chart_89momentum.ogg",
+      "duration": 135.94000244140625
+    },
+    {
+      "name": "music_chart_acil",
+      "file": "Audio/Original/music_chart_acil.ogg",
+      "duration": 122.95999908447266
+    },
+    {
+      "name": "music_chart_acolyte",
+      "file": "Audio/Original/music_chart_acolyte.ogg",
+      "duration": 176.47000122070312
+    },
+    {
+      "name": "music_chart_aleph",
+      "file": "Audio/Original/music_chart_aleph.ogg",
+      "duration": 140.13999938964844
+    },
+    {
+      "name": "music_chart_anarchic",
+      "file": "Audio/Original/music_chart_anarchic.ogg",
+      "duration": 120.58000183105469
+    },
+    {
+      "name": "music_chart_angelstar",
+      "file": "Audio/Original/music_chart_angelstar.ogg",
+      "duration": 245.44000244140625
+    },
+    {
+      "name": "music_chart_angelstarplus",
+      "file": "Audio/Original/music_chart_angelstarplus.ogg",
+      "duration": 347.45001220703125
+    },
+    {
+      "name": "music_chart_angelswindow",
+      "file": "Audio/Original/music_chart_angelswindow.ogg",
+      "duration": 143.42999267578125
+    },
+    {
+      "name": "music_chart_apocalypse",
+      "file": "Audio/Original/music_chart_apocalypse.ogg",
+      "duration": 208.22999572753906
+    },
+    {
+      "name": "music_chart_apollo",
+      "file": "Audio/Original/music_chart_apollo.ogg",
+      "duration": 142.04000854492188
+    },
+    {
+      "name": "music_chart_aquaregia",
+      "file": "Audio/Original/music_chart_aquaregia.ogg",
+      "duration": 142.74000549316406
+    },
+    {
+      "name": "music_chart_arcady",
+      "file": "Audio/Original/music_chart_arcady.ogg",
+      "duration": 123.69000244140625
+    },
+    {
+      "name": "music_chart_astellion",
+      "file": "Audio/Original/music_chart_astellion.ogg",
+      "duration": 193.10000610351562
+    },
+    {
+      "name": "music_chart_asymmetry",
+      "file": "Audio/Original/music_chart_asymmetry.ogg",
+      "duration": 120.68000030517578
+    },
+    {
+      "name": "music_chart_attheend",
+      "file": "Audio/Original/music_chart_attheend.ogg",
+      "duration": 171.1999969482422
+    },
+    {
+      "name": "music_chart_attractor",
+      "file": "Audio/Original/music_chart_attractor.ogg",
+      "duration": 141.27999877929688
+    },
+    {
+      "name": "music_chart_avalon",
+      "file": "Audio/Original/music_chart_avalon.ogg",
+      "duration": 159.6199951171875
+    },
+    {
+      "name": "music_chart_avalonOLD",
+      "file": "Audio/Original/music_chart_avalonOLD.ogg",
+      "duration": 125.38999938964844
+    },
+    {
+      "name": "music_chart_badsecret",
+      "file": "Audio/Original/music_chart_badsecret.ogg",
+      "duration": 151.00999450683594
+    },
+    {
+      "name": "music_chart_bardess",
+      "file": "Audio/Original/music_chart_bardess.ogg",
+      "duration": 187.72999572753906
+    },
+    {
+      "name": "music_chart_bloom",
+      "file": "Audio/Original/music_chart_bloom.ogg",
+      "duration": 168.88999938964844
+    },
+    {
+      "name": "music_chart_bpm",
+      "file": "Audio/Original/music_chart_bpm.ogg",
+      "duration": 172.24000549316406
+    },
+    {
+      "name": "music_chart_brokenheart",
+      "file": "Audio/Original/music_chart_brokenheart.ogg",
+      "duration": 130.64999389648438
+    },
+    {
+      "name": "music_chart_c3c",
+      "file": "Audio/Original/music_chart_c3c.ogg",
+      "duration": 195.1699981689453
+    },
+    {
+      "name": "music_chart_calming",
+      "file": "Audio/Original/music_chart_calming.ogg",
+      "duration": 170.1300048828125
+    },
+    {
+      "name": "music_chart_calypso",
+      "file": "Audio/Original/music_chart_calypso.ogg",
+      "duration": 190.50999450683594
+    },
+    {
+      "name": "music_chart_candy",
+      "file": "Audio/Original/music_chart_candy.ogg",
+      "duration": 137.1199951171875
+    },
+    {
+      "name": "music_chart_cd",
+      "file": "Audio/Original/music_chart_cd.ogg",
+      "duration": 184.08999633789062
+    },
+    {
+      "name": "music_chart_chrono",
+      "file": "Audio/Original/music_chart_chrono.ogg",
+      "duration": 147.63999938964844
+    },
+    {
+      "name": "music_chart_chronomia",
+      "file": "Audio/Original/music_chart_chronomia.ogg",
+      "duration": 146.95999145507812
+    },
+    {
+      "name": "music_chart_claudia",
+      "file": "Audio/Original/music_chart_claudia.ogg",
+      "duration": 164.39999389648438
+    },
+    {
+      "name": "music_chart_collab_25c1",
+      "file": "Audio/Original/music_chart_collab_25c1.ogg",
+      "duration": 153.04000854492188
+    },
+    {
+      "name": "music_chart_collab_7boss",
+      "file": "Audio/Original/music_chart_collab_7boss.ogg",
+      "duration": 203.16000366210938
+    },
+    {
+      "name": "music_chart_collab_8boss1",
+      "file": "Audio/Original/music_chart_collab_8boss1.ogg",
+      "duration": 132.6300048828125
+    },
+    {
+      "name": "music_chart_collab_8boss2",
+      "file": "Audio/Original/music_chart_collab_8boss2.ogg",
+      "duration": 160.0
+    },
+    {
+      "name": "music_chart_collab_battle",
+      "file": "Audio/Original/music_chart_collab_battle.ogg",
+      "duration": 168.0
+    },
+    {
+      "name": "music_chart_collab_body",
+      "file": "Audio/Original/music_chart_collab_body.ogg",
+      "duration": 170.05999755859375
+    },
+    {
+      "name": "music_chart_collab_city",
+      "file": "Audio/Original/music_chart_collab_city.ogg",
+      "duration": 138.17999267578125
+    },
+    {
+      "name": "music_chart_collab_dreams",
+      "file": "Audio/Original/music_chart_collab_dreams.ogg",
+      "duration": 150.9199981689453
+    },
+    {
+      "name": "music_chart_collab_et",
+      "file": "Audio/Original/music_chart_collab_et.ogg",
+      "duration": 137.6199951171875
+    },
+    {
+      "name": "music_chart_collab_garden",
+      "file": "Audio/Original/music_chart_collab_garden.ogg",
+      "duration": 197.17999267578125
+    },
+    {
+      "name": "music_chart_collab_gormx",
+      "file": "Audio/Original/music_chart_collab_gormx.ogg",
+      "duration": 159.0
+    },
+    {
+      "name": "music_chart_collab_ign",
+      "file": "Audio/Original/music_chart_collab_ign.ogg",
+      "duration": 160.5
+    },
+    {
+      "name": "music_chart_collab_image",
+      "file": "Audio/Original/music_chart_collab_image.ogg",
+      "duration": 196.8000030517578
+    },
+    {
+      "name": "music_chart_collab_loop",
+      "file": "Audio/Original/music_chart_collab_loop.ogg",
+      "duration": 170.17999267578125
+    },
+    {
+      "name": "music_chart_collab_lumen",
+      "file": "Audio/Original/music_chart_collab_lumen.ogg",
+      "duration": 156.0
+    },
+    {
+      "name": "music_chart_collab_multi",
+      "file": "Audio/Original/music_chart_collab_multi.ogg",
+      "duration": 178.83999633789062
+    },
+    {
+      "name": "music_chart_collab_multi_full",
+      "file": "Audio/Original/music_chart_collab_multi_full.ogg",
+      "duration": 278.7099914550781
+    },
+    {
+      "name": "music_chart_collab_night",
+      "file": "Audio/Original/music_chart_collab_night.ogg",
+      "duration": 181.39999389648438
+    },
+    {
+      "name": "music_chart_collab_night552",
+      "file": "Audio/Original/music_chart_collab_night552.ogg",
+      "duration": 181.39999389648438
+    },
+    {
+      "name": "music_chart_collab_novena",
+      "file": "Audio/Original/music_chart_collab_novena.ogg",
+      "duration": 135.1199951171875
+    },
+    {
+      "name": "music_chart_collab_precious",
+      "file": "Audio/Original/music_chart_collab_precious.ogg",
+      "duration": 134.39999389648438
+    },
+    {
+      "name": "music_chart_collab_prp",
+      "file": "Audio/Original/music_chart_collab_prp.ogg",
+      "duration": 149.72000122070312
+    },
+    {
+      "name": "music_chart_collab_punch",
+      "file": "Audio/Original/music_chart_collab_punch.ogg",
+      "duration": 121.13999938964844
+    },
+    {
+      "name": "music_chart_collab_real",
+      "file": "Audio/Original/music_chart_collab_real.ogg",
+      "duration": 140.64999389648438
+    },
+    {
+      "name": "music_chart_collab_san",
+      "file": "Audio/Original/music_chart_collab_san.ogg",
+      "duration": 172.8000030517578
+    },
+    {
+      "name": "music_chart_collab_secil",
+      "file": "Audio/Original/music_chart_collab_secil.ogg",
+      "duration": 150.0
+    },
+    {
+      "name": "music_chart_collab_soma1",
+      "file": "Audio/Original/music_chart_collab_soma1.ogg",
+      "duration": 126.0
+    },
+    {
+      "name": "music_chart_collab_soma2",
+      "file": "Audio/Original/music_chart_collab_soma2.ogg",
+      "duration": 174.10000610351562
+    },
+    {
+      "name": "music_chart_collab_star",
+      "file": "Audio/Original/music_chart_collab_star.ogg",
+      "duration": 126.86000061035156
+    },
+    {
+      "name": "music_chart_collab_time",
+      "file": "Audio/Original/music_chart_collab_time.ogg",
+      "duration": 158.89999389648438
+    },
+    {
+      "name": "music_chart_collab_trip",
+      "file": "Audio/Original/music_chart_collab_trip.ogg",
+      "duration": 144.0
+    },
+    {
+      "name": "music_chart_collab_ult",
+      "file": "Audio/Original/music_chart_collab_ult.ogg",
+      "duration": 166.45999145507812
+    },
+    {
+      "name": "music_chart_collab_until",
+      "file": "Audio/Original/music_chart_collab_until.ogg",
+      "duration": 176.0
+    },
+    {
+      "name": "music_chart_collab_wave",
+      "file": "Audio/Original/music_chart_collab_wave.ogg",
+      "duration": 124.19000244140625
+    },
+    {
+      "name": "music_chart_collab_worn",
+      "file": "Audio/Original/music_chart_collab_worn.ogg",
+      "duration": 151.41000366210938
+    },
+    {
+      "name": "music_chart_concrete",
+      "file": "Audio/Original/music_chart_concrete.ogg",
+      "duration": 178.5
+    },
+    {
+      "name": "music_chart_confecute",
+      "file": "Audio/Original/music_chart_confecute.ogg",
+      "duration": 112.54000091552734
+    },
+    {
+      "name": "music_chart_convergence",
+      "file": "Audio/Original/music_chart_convergence.ogg",
+      "duration": 195.0
+    },
+    {
+      "name": "music_chart_cosmo",
+      "file": "Audio/Original/music_chart_cosmo.ogg",
+      "duration": 145.3300018310547
+    },
+    {
+      "name": "music_chart_courage",
+      "file": "Audio/Original/music_chart_courage.ogg",
+      "duration": 165.17999267578125
+    },
+    {
+      "name": "music_chart_crack",
+      "file": "Audio/Original/music_chart_crack.ogg",
+      "duration": 108.0
+    },
+    {
+      "name": "music_chart_creation",
+      "file": "Audio/Original/music_chart_creation.ogg",
+      "duration": 151.14999389648438
+    },
+    {
+      "name": "music_chart_credits",
+      "file": "Audio/Original/music_chart_credits.ogg",
+      "duration": 142.1199951171875
+    },
+    {
+      "name": "music_chart_credits_encore",
+      "file": "Audio/Original/music_chart_credits_encore.ogg",
+      "duration": 139.44000244140625
+    },
+    {
+      "name": "music_chart_crimson",
+      "file": "Audio/Original/music_chart_crimson.ogg",
+      "duration": 189.5399932861328
+    },
+    {
+      "name": "music_chart_crosshatch",
+      "file": "Audio/Original/music_chart_crosshatch.ogg",
+      "duration": 106.49000549316406
+    },
+    {
+      "name": "music_chart_cycles",
+      "file": "Audio/Original/music_chart_cycles.ogg",
+      "duration": 230.39999389648438
+    },
+    {
+      "name": "music_chart_cyclical",
+      "file": "Audio/Original/music_chart_cyclical.ogg",
+      "duration": 140.0
+    },
+    {
+      "name": "music_chart_desparola",
+      "file": "Audio/Original/music_chart_desparola.ogg",
+      "duration": 199.20999145507812
+    },
+    {
+      "name": "music_chart_domain",
+      "file": "Audio/Original/music_chart_domain.ogg",
+      "duration": 161.8300018310547
+    },
+    {
+      "name": "music_chart_doppelganger",
+      "file": "Audio/Original/music_chart_doppelganger.ogg",
+      "duration": 145.67999267578125
+    },
+    {
+      "name": "music_chart_dracula",
+      "file": "Audio/Original/music_chart_dracula.ogg",
+      "duration": 125.5999984741211
+    },
+    {
+      "name": "music_chart_dragon",
+      "file": "Audio/Original/music_chart_dragon.ogg",
+      "duration": 180.88999938964844
+    },
+    {
+      "name": "music_chart_dual",
+      "file": "Audio/Original/music_chart_dual.ogg",
+      "duration": 221.6999969482422
+    },
+    {
+      "name": "music_chart_endless",
+      "file": "Audio/Original/music_chart_endless.ogg",
+      "duration": 146.33999633789062
+    },
+    {
+      "name": "music_chart_endsummer",
+      "file": "Audio/Original/music_chart_endsummer.ogg",
+      "duration": 155.0800018310547
+    },
+    {
+      "name": "music_chart_energy",
+      "file": "Audio/Original/music_chart_energy.ogg",
+      "duration": 141.0
+    },
+    {
+      "name": "music_chart_eo",
+      "file": "Audio/Original/music_chart_eo.ogg",
+      "duration": 295.6400146484375
+    },
+    {
+      "name": "music_chart_ephemeral",
+      "file": "Audio/Original/music_chart_ephemeral.ogg",
+      "duration": 140.5500030517578
+    },
+    {
+      "name": "music_chart_era",
+      "file": "Audio/Original/music_chart_era.ogg",
+      "duration": 281.54998779296875
+    },
+    {
+      "name": "music_chart_esm",
+      "file": "Audio/Original/music_chart_esm.ogg",
+      "duration": 124.5
+    },
+    {
+      "name": "music_chart_eva",
+      "file": "Audio/Original/music_chart_eva.ogg",
+      "duration": 187.5500030517578
+    },
+    {
+      "name": "music_chart_example",
+      "file": "Audio/Original/music_chart_example.ogg",
+      "duration": 14.880000114440918
+    },
+    {
+      "name": "music_chart_execute",
+      "file": "Audio/Original/music_chart_execute.ogg",
+      "duration": 137.4499969482422
+    },
+    {
+      "name": "music_chart_execution",
+      "file": "Audio/Original/music_chart_execution.ogg",
+      "duration": 174.44000244140625
+    },
+    {
+      "name": "music_chart_exterminate",
+      "file": "Audio/Original/music_chart_exterminate.ogg",
+      "duration": 155.29000854492188
+    },
+    {
+      "name": "music_chart_f1055",
+      "file": "Audio/Original/music_chart_f1055.ogg",
+      "duration": 164.49000549316406
+    },
+    {
+      "name": "music_chart_farewell",
+      "file": "Audio/Original/music_chart_farewell.ogg",
+      "duration": 171.4499969482422
+    },
+    {
+      "name": "music_chart_firstbreath",
+      "file": "Audio/Original/music_chart_firstbreath.ogg",
+      "duration": 219.95999145507812
+    },
+    {
+      "name": "music_chart_fixations",
+      "file": "Audio/Original/music_chart_fixations.ogg",
+      "duration": 169.60000610351562
+    },
+    {
+      "name": "music_chart_foolish",
+      "file": "Audio/Original/music_chart_foolish.ogg",
+      "duration": 178.91000366210938
+    },
+    {
+      "name": "music_chart_fuli",
+      "file": "Audio/Original/music_chart_fuli.ogg",
+      "duration": 129.10000610351562
+    },
+    {
+      "name": "music_chart_fulibuster",
+      "file": "Audio/Original/music_chart_fulibuster.ogg",
+      "duration": 120.83000183105469
+    },
+    {
+      "name": "music_chart_gauntlet",
+      "file": "Audio/Original/music_chart_gauntlet.ogg",
+      "duration": 165.3300018310547
+    },
+    {
+      "name": "music_chart_gengaozo",
+      "file": "Audio/Original/music_chart_gengaozo.ogg",
+      "duration": 164.70999145507812
+    },
+    {
+      "name": "music_chart_goodrage",
+      "file": "Audio/Original/music_chart_goodrage.ogg",
+      "duration": 121.08000183105469
+    },
+    {
+      "name": "music_chart_grode",
+      "file": "Audio/Original/music_chart_grode.ogg",
+      "duration": 126.86000061035156
+    },
+    {
+      "name": "music_chart_grodefrums",
+      "file": "Audio/Original/music_chart_grodefrums.ogg",
+      "duration": 130.0
+    },
+    {
+      "name": "music_chart_grodermx",
+      "file": "Audio/Original/music_chart_grodermx.ogg",
+      "duration": 134.6699981689453
+    },
+    {
+      "name": "music_chart_grodescarer",
+      "file": "Audio/Original/music_chart_grodescarer.ogg",
+      "duration": 94.3699951171875
+    },
+    {
+      "name": "music_chart_happygo",
+      "file": "Audio/Original/music_chart_happygo.ogg",
+      "duration": 159.02000427246094
+    },
+    {
+      "name": "music_chart_heptagramme",
+      "file": "Audio/Original/music_chart_heptagramme.ogg",
+      "duration": 172.1999969482422
+    },
+    {
+      "name": "music_chart_hotline",
+      "file": "Audio/Original/music_chart_hotline.ogg",
+      "duration": 201.6699981689453
+    },
+    {
+      "name": "music_chart_https",
+      "file": "Audio/Original/music_chart_https.ogg",
+      "duration": 138.9499969482422
+    },
+    {
+      "name": "music_chart_idealized",
+      "file": "Audio/Original/music_chart_idealized.ogg",
+      "duration": 175.27999877929688
+    },
+    {
+      "name": "music_chart_infiniteenergy",
+      "file": "Audio/Original/music_chart_infiniteenergy.ogg",
+      "duration": 116.0
+    },
+    {
+      "name": "music_chart_ione",
+      "file": "Audio/Original/music_chart_ione.ogg",
+      "duration": 180.32000732421875
+    },
+    {
+      "name": "music_chart_isthisit",
+      "file": "Audio/Original/music_chart_isthisit.ogg",
+      "duration": 167.52000427246094
+    },
+    {
+      "name": "music_chart_lastpage",
+      "file": "Audio/Original/music_chart_lastpage.ogg",
+      "duration": 140.30999755859375
+    },
+    {
+      "name": "music_chart_lastwish",
+      "file": "Audio/Original/music_chart_lastwish.ogg",
+      "duration": 217.25999450683594
+    },
+    {
+      "name": "music_chart_libertia",
+      "file": "Audio/Original/music_chart_libertia.ogg",
+      "duration": 170.5800018310547
+    },
+    {
+      "name": "music_chart_lockedout",
+      "file": "Audio/Original/music_chart_lockedout.ogg",
+      "duration": 120.0
+    },
+    {
+      "name": "music_chart_lostcity",
+      "file": "Audio/Original/music_chart_lostcity.ogg",
+      "duration": 130.38999938964844
+    },
+    {
+      "name": "music_chart_lostconnection",
+      "file": "Audio/Original/music_chart_lostconnection.ogg",
+      "duration": 158.6699981689453
+    },
+    {
+      "name": "music_chart_luminaria",
+      "file": "Audio/Original/music_chart_luminaria.ogg",
+      "duration": 145.05999755859375
+    },
+    {
+      "name": "music_chart_macro",
+      "file": "Audio/Original/music_chart_macro.ogg",
+      "duration": 125.62999725341797
+    },
+    {
+      "name": "music_chart_marenol",
+      "file": "Audio/Original/music_chart_marenol.ogg",
+      "duration": 147.42999267578125
+    },
+    {
+      "name": "music_chart_memories",
+      "file": "Audio/Original/music_chart_memories.ogg",
+      "duration": 159.64999389648438
+    },
+    {
+      "name": "music_chart_minus1",
+      "file": "Audio/Original/music_chart_minus1.ogg",
+      "duration": 147.58999633789062
+    },
+    {
+      "name": "music_chart_moreicarry",
+      "file": "Audio/Original/music_chart_moreicarry.ogg",
+      "duration": 160.0
+    },
+    {
+      "name": "music_chart_multigrode",
+      "file": "Audio/Original/music_chart_multigrode.ogg",
+      "duration": 451.29998779296875
+    },
+    {
+      "name": "music_chart_mysterious",
+      "file": "Audio/Original/music_chart_mysterious.ogg",
+      "duration": 189.47999572753906
+    },
+    {
+      "name": "music_chart_n1",
+      "file": "Audio/Original/music_chart_n1.ogg",
+      "duration": 172.8000030517578
+    },
+    {
+      "name": "music_chart_n2",
+      "file": "Audio/Original/music_chart_n2.ogg",
+      "duration": 180.47000122070312
+    },
+    {
+      "name": "music_chart_n3",
+      "file": "Audio/Original/music_chart_n3.ogg",
+      "duration": 157.1999969482422
+    },
+    {
+      "name": "music_chart_n4",
+      "file": "Audio/Original/music_chart_n4.ogg",
+      "duration": 182.88999938964844
+    },
+    {
+      "name": "music_chart_n6",
+      "file": "Audio/Original/music_chart_n6.ogg",
+      "duration": 190.3800048828125
+    },
+    {
+      "name": "music_chart_n7",
+      "file": "Audio/Original/music_chart_n7.ogg",
+      "duration": 954.75
+    },
+    {
+      "name": "music_chart_nhelv",
+      "file": "Audio/Original/music_chart_nhelv.ogg",
+      "duration": 159.45999145507812
+    },
+    {
+      "name": "music_chart_nightfright",
+      "file": "Audio/Original/music_chart_nightfright.ogg",
+      "duration": 139.27000427246094
+    },
+    {
+      "name": "music_chart_nightshade",
+      "file": "Audio/Original/music_chart_nightshade.ogg",
+      "duration": 189.3000030517578
+    },
+    {
+      "name": "music_chart_nonsense",
+      "file": "Audio/Original/music_chart_nonsense.ogg",
+      "duration": 131.3699951171875
+    },
+    {
+      "name": "music_chart_nulctrl",
+      "file": "Audio/Original/music_chart_nulctrl.ogg",
+      "duration": 148.8000030517578
+    },
+    {
+      "name": "music_chart_nulctrlex",
+      "file": "Audio/Original/music_chart_nulctrlex.ogg",
+      "duration": 244.8000030517578
+    },
+    {
+      "name": "music_chart_nullbreak",
+      "file": "Audio/Original/music_chart_nullbreak.ogg",
+      "duration": 125.26000213623047
+    },
+    {
+      "name": "music_chart_obair",
+      "file": "Audio/Original/music_chart_obair.ogg",
+      "duration": 172.41000366210938
+    },
+    {
+      "name": "music_chart_octava",
+      "file": "Audio/Original/music_chart_octava.ogg",
+      "duration": 142.5500030517578
+    },
+    {
+      "name": "music_chart_opslimone",
+      "file": "Audio/Original/music_chart_opslimone.ogg",
+      "duration": 132.57000732421875
+    },
+    {
+      "name": "music_chart_options",
+      "file": "Audio/Original/music_chart_options.ogg",
+      "duration": 131.02999877929688
+    },
+    {
+      "name": "music_chart_orphen",
+      "file": "Audio/Original/music_chart_orphen.ogg",
+      "duration": 154.8000030517578
+    },
+    {
+      "name": "music_chart_orphenold",
+      "file": "Audio/Original/music_chart_orphenold.ogg",
+      "duration": 154.8000030517578
+    },
+    {
+      "name": "music_chart_party",
+      "file": "Audio/Original/music_chart_party.ogg",
+      "duration": 129.8800048828125
+    },
+    {
+      "name": "music_chart_pictured",
+      "file": "Audio/Original/music_chart_pictured.ogg",
+      "duration": 154.11000061035156
+    },
+    {
+      "name": "music_chart_picturedenc",
+      "file": "Audio/Original/music_chart_picturedenc.ogg",
+      "duration": 357.4700012207031
+    },
+    {
+      "name": "music_chart_plaudite",
+      "file": "Audio/Original/music_chart_plaudite.ogg",
+      "duration": 836.530029296875
+    },
+    {
+      "name": "music_chart_poisongarden",
+      "file": "Audio/Original/music_chart_poisongarden.ogg",
+      "duration": 161.91000366210938
+    },
+    {
+      "name": "music_chart_prime",
+      "file": "Audio/Original/music_chart_prime.ogg",
+      "duration": 145.27000427246094
+    },
+    {
+      "name": "music_chart_prismatic",
+      "file": "Audio/Original/music_chart_prismatic.ogg",
+      "duration": 134.24000549316406
+    },
+    {
+      "name": "music_chart_psy",
+      "file": "Audio/Original/music_chart_psy.ogg",
+      "duration": 154.83999633789062
+    },
+    {
+      "name": "music_chart_pygmalion",
+      "file": "Audio/Original/music_chart_pygmalion.ogg",
+      "duration": 150.86000061035156
+    },
+    {
+      "name": "music_chart_pyromania",
+      "file": "Audio/Original/music_chart_pyromania.ogg",
+      "duration": 171.72999572753906
+    },
+    {
+      "name": "music_chart_quasar",
+      "file": "Audio/Original/music_chart_quasar.ogg",
+      "duration": 125.33000183105469
+    },
+    {
+      "name": "music_chart_ram",
+      "file": "Audio/Original/music_chart_ram.ogg",
+      "duration": 128.77999877929688
+    },
+    {
+      "name": "music_chart_random",
+      "file": "Audio/Original/music_chart_random.ogg",
+      "duration": 132.72999572753906
+    },
+    {
+      "name": "music_chart_reboot",
+      "file": "Audio/Original/music_chart_reboot.ogg",
+      "duration": 194.82000732421875
+    },
+    {
+      "name": "music_chart_refract",
+      "file": "Audio/Original/music_chart_refract.ogg",
+      "duration": 134.7100067138672
+    },
+    {
+      "name": "music_chart_rena",
+      "file": "Audio/Original/music_chart_rena.ogg",
+      "duration": 250.97000122070312
+    },
+    {
+      "name": "music_chart_revelation",
+      "file": "Audio/Original/music_chart_revelation.ogg",
+      "duration": 154.47000122070312
+    },
+    {
+      "name": "music_chart_rise",
+      "file": "Audio/Original/music_chart_rise.ogg",
+      "duration": 144.0
+    },
+    {
+      "name": "music_chart_ruinatedwinds",
+      "file": "Audio/Original/music_chart_ruinatedwinds.ogg",
+      "duration": 166.39999389648438
+    },
+    {
+      "name": "music_chart_rush",
+      "file": "Audio/Original/music_chart_rush.ogg",
+      "duration": 128.74000549316406
+    },
+    {
+      "name": "music_chart_safestate",
+      "file": "Audio/Original/music_chart_safestate.ogg",
+      "duration": 165.0
+    },
+    {
+      "name": "music_chart_scarlet",
+      "file": "Audio/Original/music_chart_scarlet.ogg",
+      "duration": 230.57000732421875
+    },
+    {
+      "name": "music_chart_seeyoumove",
+      "file": "Audio/Original/music_chart_seeyoumove.ogg",
+      "duration": 120.0
+    },
+    {
+      "name": "music_chart_self",
+      "file": "Audio/Original/music_chart_self.ogg",
+      "duration": 190.80999755859375
+    },
+    {
+      "name": "music_chart_sentinel",
+      "file": "Audio/Original/music_chart_sentinel.ogg",
+      "duration": 207.07000732421875
+    },
+    {
+      "name": "music_chart_septima",
+      "file": "Audio/Original/music_chart_septima.ogg",
+      "duration": 166.5
+    },
+    {
+      "name": "music_chart_seraphiel",
+      "file": "Audio/Original/music_chart_seraphiel.ogg",
+      "duration": 168.0
+    },
+    {
+      "name": "music_chart_shatteredsky",
+      "file": "Audio/Original/music_chart_shatteredsky.ogg",
+      "duration": 149.49000549316406
+    },
+    {
+      "name": "music_chart_showdown",
+      "file": "Audio/Original/music_chart_showdown.ogg",
+      "duration": 133.16000366210938
+    },
+    {
+      "name": "music_chart_signals",
+      "file": "Audio/Original/music_chart_signals.ogg",
+      "duration": 142.5
+    },
+    {
+      "name": "music_chart_simulated",
+      "file": "Audio/Original/music_chart_simulated.ogg",
+      "duration": 157.13999938964844
+    },
+    {
+      "name": "music_chart_singularity",
+      "file": "Audio/Original/music_chart_singularity.ogg",
+      "duration": 166.52999877929688
+    },
+    {
+      "name": "music_chart_sky",
+      "file": "Audio/Original/music_chart_sky.ogg",
+      "duration": 160.0
+    },
+    {
+      "name": "music_chart_slic",
+      "file": "Audio/Original/music_chart_slic.ogg",
+      "duration": 124.13999938964844
+    },
+    {
+      "name": "music_chart_smots",
+      "file": "Audio/Original/music_chart_smots.ogg",
+      "duration": 171.69000244140625
+    },
+    {
+      "name": "music_chart_solomon",
+      "file": "Audio/Original/music_chart_solomon.ogg",
+      "duration": 143.63999938964844
+    },
+    {
+      "name": "music_chart_soyoufelt",
+      "file": "Audio/Original/music_chart_soyoufelt.ogg",
+      "duration": 180.3000030517578
+    },
+    {
+      "name": "music_chart_spelldiver",
+      "file": "Audio/Original/music_chart_spelldiver.ogg",
+      "duration": 121.33000183105469
+    },
+    {
+      "name": "music_chart_spincycle",
+      "file": "Audio/Original/music_chart_spincycle.ogg",
+      "duration": 170.1699981689453
+    },
+    {
+      "name": "music_chart_starcrashers",
+      "file": "Audio/Original/music_chart_starcrashers.ogg",
+      "duration": 227.04000854492188
+    },
+    {
+      "name": "music_chart_stardust",
+      "file": "Audio/Original/music_chart_stardust.ogg",
+      "duration": 162.70999145507812
+    },
+    {
+      "name": "music_chart_stargazers",
+      "file": "Audio/Original/music_chart_stargazers.ogg",
+      "duration": 172.8699951171875
+    },
+    {
+      "name": "music_chart_stellaria",
+      "file": "Audio/Original/music_chart_stellaria.ogg",
+      "duration": 140.6199951171875
+    },
+    {
+      "name": "music_chart_sternstunde",
+      "file": "Audio/Original/music_chart_sternstunde.ogg",
+      "duration": 126.12999725341797
+    },
+    {
+      "name": "music_chart_stopmotion",
+      "file": "Audio/Original/music_chart_stopmotion.ogg",
+      "duration": 200.0
+    },
+    {
+      "name": "music_chart_supernova",
+      "file": "Audio/Original/music_chart_supernova.ogg",
+      "duration": 208.10000610351562
+    },
+    {
+      "name": "music_chart_surtr",
+      "file": "Audio/Original/music_chart_surtr.ogg",
+      "duration": 146.55999755859375
+    },
+    {
+      "name": "music_chart_synthesis",
+      "file": "Audio/Original/music_chart_synthesis.ogg",
+      "duration": 192.0
+    },
+    {
+      "name": "music_chart_synthesizerparty",
+      "file": "Audio/Original/music_chart_synthesizerparty.ogg",
+      "duration": 132.9199981689453
+    },
+    {
+      "name": "music_chart_t",
+      "file": "Audio/Original/music_chart_t.ogg",
+      "duration": 140.89999389648438
+    },
+    {
+      "name": "music_chart_taffy",
+      "file": "Audio/Original/music_chart_taffy.ogg",
+      "duration": 155.67999267578125
+    },
+    {
+      "name": "music_chart_takayama",
+      "file": "Audio/Original/music_chart_takayama.ogg",
+      "duration": 228.79000854492188
+    },
+    {
+      "name": "music_chart_tavgha",
+      "file": "Audio/Original/music_chart_tavgha.ogg",
+      "duration": 150.91000366210938
+    },
+    {
+      "name": "music_chart_tenpo",
+      "file": "Audio/Original/music_chart_tenpo.ogg",
+      "duration": 140.57000732421875
+    },
+    {
+      "name": "music_chart_terabyte",
+      "file": "Audio/Original/music_chart_terabyte.ogg",
+      "duration": 188.8699951171875
+    },
+    {
+      "name": "music_chart_terabyteenc",
+      "file": "Audio/Original/music_chart_terabyteenc.ogg",
+      "duration": 170.08999633789062
+    },
+    {
+      "name": "music_chart_terabytefull",
+      "file": "Audio/Original/music_chart_terabytefull.ogg",
+      "duration": 308.8699951171875
+    },
+    {
+      "name": "music_chart_there",
+      "file": "Audio/Original/music_chart_there.ogg",
+      "duration": 120.94000244140625
+    },
+    {
+      "name": "music_chart_tiebreaker1",
+      "file": "Audio/Original/music_chart_tiebreaker1.ogg",
+      "duration": 157.24000549316406
+    },
+    {
+      "name": "music_chart_tormented",
+      "file": "Audio/Original/music_chart_tormented.ogg",
+      "duration": 149.3300018310547
+    },
+    {
+      "name": "music_chart_trail",
+      "file": "Audio/Original/music_chart_trail.ogg",
+      "duration": 167.30999755859375
+    },
+    {
+      "name": "music_chart_tutorial",
+      "file": "Audio/Original/music_chart_tutorial.ogg",
+      "duration": 147.72999572753906
+    },
+    {
+      "name": "music_chart_ua",
+      "file": "Audio/Original/music_chart_ua.ogg",
+      "duration": 189.75999450683594
+    },
+    {
+      "name": "music_chart_ultimatum",
+      "file": "Audio/Original/music_chart_ultimatum.ogg",
+      "duration": 170.5
+    },
+    {
+      "name": "music_chart_unraveling",
+      "file": "Audio/Original/music_chart_unraveling.ogg",
+      "duration": 167.88999938964844
+    },
+    {
+      "name": "music_chart_unsigned",
+      "file": "Audio/Original/music_chart_unsigned.ogg",
+      "duration": 150.42999267578125
+    },
+    {
+      "name": "music_chart_untechnical",
+      "file": "Audio/Original/music_chart_untechnical.ogg",
+      "duration": 175.54000854492188
+    },
+    {
+      "name": "music_chart_utf",
+      "file": "Audio/Original/music_chart_utf.ogg",
+      "duration": 149.19000244140625
+    },
+    {
+      "name": "music_chart_valor",
+      "file": "Audio/Original/music_chart_valor.ogg",
+      "duration": 159.97999572753906
+    },
+    {
+      "name": "music_chart_vol",
+      "file": "Audio/Original/music_chart_vol.ogg",
+      "duration": 155.42999267578125
+    },
+    {
+      "name": "music_chart_voltage",
+      "file": "Audio/Original/music_chart_voltage.ogg",
+      "duration": 151.77999877929688
+    },
+    {
+      "name": "music_chart_wavetapper",
+      "file": "Audio/Original/music_chart_wavetapper.ogg",
+      "duration": 159.63999938964844
+    },
+    {
+      "name": "music_chart_whatyoulove",
+      "file": "Audio/Original/music_chart_whatyoulove.ogg",
+      "duration": 141.55999755859375
+    },
+    {
+      "name": "music_chart_wolv",
+      "file": "Audio/Original/music_chart_wolv.ogg",
+      "duration": 138.61000061035156
+    },
+    {
+      "name": "music_chart_xn",
+      "file": "Audio/Original/music_chart_xn.ogg",
+      "duration": 175.3800048828125
+    },
+    {
+      "name": "music_chart_yamai",
+      "file": "Audio/Original/music_chart_yamai.ogg",
+      "duration": 142.6699981689453
+    },
+    {
+      "name": "music_chart_zylph",
+      "file": "Audio/Original/music_chart_zylph.ogg",
+      "duration": 164.6300048828125
+    }
+  ]
+}

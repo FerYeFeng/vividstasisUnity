@@ -1,0 +1,1050 @@
+[
+  {
+    "file": "00/FINALE.vsb",
+    "notes": 814,
+    "end": 184.333171875,
+    "gimmicks": true,
+    "controller": "obj_00_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "00/MIDDLE.vsb",
+    "notes": 1,
+    "end": 0,
+    "gimmicks": true,
+    "controller": "obj_00_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "00/OPENING.vsb",
+    "notes": 814,
+    "end": 184.333171875,
+    "gimmicks": true,
+    "controller": "obj_00_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "00/SHATTER.vsb",
+    "notes": 804,
+    "end": 184.333171875,
+    "gimmicks": true,
+    "controller": "obj_00_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "00/SLUMPAGE.vsb",
+    "notes": 1014,
+    "end": 184.333171875,
+    "gimmicks": true,
+    "controller": "obj_00_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "accelerondo/OPENING.vsb",
+    "notes": 106,
+    "end": 46.392,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "angelstar/SHATTER.vsb",
+    "notes": 1508,
+    "end": 244.203515625,
+    "gimmicks": true,
+    "controller": "obj_angelstar_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "angelstarplus/SHATTER.vsb",
+    "notes": 2428,
+    "end": 347.28,
+    "gimmicks": true,
+    "controller": "obj_angelstar_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "avalon/SHATTER.vsb",
+    "notes": 1539,
+    "end": 158.938,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "biet/FINALE.vsb",
+    "notes": 1429,
+    "end": 163.411765625,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_battle/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "biet/MIDDLE.vsb",
+    "notes": 939,
+    "end": 163.411765625,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_battle/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "biet/OPENING.vsb",
+    "notes": 604,
+    "end": 163.411765625,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_battle/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "calming/MIDDLE.vsb",
+    "notes": 2236,
+    "end": 169.367,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "cd/SHATTER.vsb",
+    "notes": 2084,
+    "end": 178.551,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "cityride/FINALE.vsb",
+    "notes": 1143,
+    "end": 135.272,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_city/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "cityride/MIDDLE.vsb",
+    "notes": 868,
+    "end": 135.272,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_city/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "cityride/OPENING.vsb",
+    "notes": 647,
+    "end": 135.272,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_city/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "collab_dreams/ENCORE.vsb",
+    "notes": 1517,
+    "end": 149.076921875,
+    "gimmicks": true,
+    "controller": "obj_base_gimmick",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_dreams/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "collab_ign/FINALE - Copy.vsb",
+    "notes": 1368,
+    "end": 157.875,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "convergence/ENCORE_STORY.vsb",
+    "notes": 2042,
+    "end": 192.9,
+    "gimmicks": true,
+    "controller": "obj_convergence_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "convergence/FINALE_STORY.vsb",
+    "notes": 1709,
+    "end": 192.9,
+    "gimmicks": true,
+    "controller": "obj_convergence_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "convergence/MIDDLE_STORY.vsb",
+    "notes": 1129,
+    "end": 192.6,
+    "gimmicks": true,
+    "controller": "obj_convergence_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "convergence/OPENING_STORY.vsb",
+    "notes": 724,
+    "end": 192.6,
+    "gimmicks": true,
+    "controller": "obj_convergence_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "convergence/PRELUDE.vsb",
+    "notes": 449,
+    "end": 192.6,
+    "gimmicks": true,
+    "controller": "obj_convergence_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "cookbook/ENCORE.vsb",
+    "notes": 1,
+    "end": 1.74418994140625,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "cookbook/FINALE.vsb",
+    "notes": 3,
+    "end": 4.198,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "cookbook/MIDDLE.vsb",
+    "notes": 5,
+    "end": 1.976739990234375,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "cookbook/OPENING.vsb",
+    "notes": 2,
+    "end": 1.395,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "cookbook/timing.vsb",
+    "notes": 2,
+    "end": 0.004,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "creation/OPENING2.vsb",
+    "notes": 856,
+    "end": 150.339,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/creation/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "desparola/SHATTER.vsb",
+    "notes": 2190,
+    "end": 197.6785625,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "dracula/EVIL.vsb",
+    "notes": 1034,
+    "end": 123.1454609375,
+    "gimmicks": true,
+    "controller": "obj_dracula_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "dracula/FINALE.vsb",
+    "notes": 1034,
+    "end": 123.1454609375,
+    "gimmicks": true,
+    "controller": "obj_dracula_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "dracula/SHATTER.vsb",
+    "notes": 1034,
+    "end": 123.1454609375,
+    "gimmicks": true,
+    "controller": "obj_dracula_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "dual/FINALE.vsb",
+    "notes": 2060,
+    "end": 218.83478125,
+    "gimmicks": true,
+    "controller": "obj___gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "dual/SHATTER.vsb",
+    "notes": 2060,
+    "end": 218.83478125,
+    "gimmicks": true,
+    "controller": "obj___gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "execute/ENCORE.vsb",
+    "notes": 1634,
+    "end": 136.636,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "execute/FINALE.vsb",
+    "notes": 1235,
+    "end": 136.772,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "execute/MIDDLE.vsb",
+    "notes": 712,
+    "end": 136.363640625,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "execute/OPENING.vsb",
+    "notes": 521,
+    "end": 136.363640625,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "fauxreal/FINALE.vsb",
+    "notes": 888,
+    "end": 137.972,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_real/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "fauxreal/MIDDLE.vsb",
+    "notes": 523,
+    "end": 138.012,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_real/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "fauxreal/OPENING.vsb",
+    "notes": 327,
+    "end": 138.012,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_real/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "firstbreath/ENCORE_STORY.vsb",
+    "notes": 2413,
+    "end": 219.033,
+    "gimmicks": true,
+    "controller": "obj_firstbreath_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "firstbreath/FINALE_STORY.vsb",
+    "notes": 2012,
+    "end": 219.033,
+    "gimmicks": true,
+    "controller": "obj_firstbreath_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "firstbreath/MIDDLE_STORY.vsb",
+    "notes": 1475,
+    "end": 219.033,
+    "gimmicks": true,
+    "controller": "obj_firstbreath_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "firstbreath/OPENING_STORY.vsb",
+    "notes": 1128,
+    "end": 219.033,
+    "gimmicks": true,
+    "controller": "obj_firstbreath_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "grodescarer/SHATTER.vsb",
+    "notes": 918,
+    "end": 83.8835,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "itgo/FINALE.vsb",
+    "notes": 1206,
+    "end": 151.5,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_gormx/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "itgo/MIDDLE.vsb",
+    "notes": 883,
+    "end": 151.5,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_gormx/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "itgo/OPENING.vsb",
+    "notes": 626,
+    "end": 151.5,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_gormx/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "lastwish/PRELUDE.vsb",
+    "notes": 577,
+    "end": 216.261,
+    "gimmicks": true,
+    "controller": "obj_lastwish_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "libertia/ENCORE_STORY.vsb",
+    "notes": 1656,
+    "end": 165.364,
+    "gimmicks": true,
+    "controller": "obj_libertia_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "libertia/FINALE_STORY.vsb",
+    "notes": 1583,
+    "end": 165.886,
+    "gimmicks": true,
+    "controller": "obj_libertia_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "libertia/MIDDLE_STORY.vsb",
+    "notes": 1057,
+    "end": 165.886,
+    "gimmicks": true,
+    "controller": "obj_libertia_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "libertia/OPENING_STORY.vsb",
+    "notes": 665,
+    "end": 165.886,
+    "gimmicks": true,
+    "controller": "obj_libertia_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "libertia/PRELUDE.vsb",
+    "notes": 717,
+    "end": 165.886,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/libertia/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "lockedout/FINALE.vsb",
+    "notes": 2236,
+    "end": 169.367,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "lockedout/MIDDLE.vsb",
+    "notes": 505,
+    "end": 119.5,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "lockedout/VANDALIZED.vsb",
+    "notes": 505,
+    "end": 119.5,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "marenol/FINALE.vsb",
+    "notes": 1157,
+    "end": 145.714296875,
+    "gimmicks": true,
+    "controller": "obj_marenol_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "marenol/MIDDLE.vsb",
+    "notes": 1157,
+    "end": 145.714296875,
+    "gimmicks": true,
+    "controller": "obj_marenol_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "marenol/OPENING.vsb",
+    "notes": 1157,
+    "end": 145.714296875,
+    "gimmicks": true,
+    "controller": "obj_marenol_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "memories/SHATTER.vsb",
+    "notes": 993,
+    "end": 138.633546875,
+    "gimmicks": true,
+    "controller": "obj_memories_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "multigrode/SHATTER.vsb",
+    "notes": 3406,
+    "end": 450.096,
+    "gimmicks": true,
+    "controller": "obj_multigrode_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "n7full/SHATTER.vsb",
+    "notes": 9595,
+    "end": 950.7411875,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "nulctrlex/SHATTER.vsb",
+    "notes": 1129,
+    "end": 240.3,
+    "gimmicks": true,
+    "controller": "obj_base_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "nullbreak/SHATTER.vsb",
+    "notes": 1435,
+    "end": 123.157,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "obair/SHATTER.vsb",
+    "notes": 1899,
+    "end": 169.635,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "pictured/ENCORE.vsb",
+    "notes": 370,
+    "end": 151.578,
+    "gimmicks": true,
+    "controller": "obj_pictured_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "plauditefull/SHATTER.vsb",
+    "notes": 8554,
+    "end": 824.517875,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "properrhythm/ENCORE.vsb",
+    "notes": 828,
+    "end": 147.11009375,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_prp/ENCORE.vsb"
+    ]
+  },
+  {
+    "file": "properrhythm/FINALE.vsb",
+    "notes": 875,
+    "end": 147.11,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_prp/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "properrhythm/MIDDLE.vsb",
+    "notes": 501,
+    "end": 146.972,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_prp/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "properrhythm/OPENING.vsb",
+    "notes": 244,
+    "end": 146.972,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_prp/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "pyromania/PRELUDE.vsb",
+    "notes": 463,
+    "end": 165.333328125,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "rafflesia/FINALE.vsb",
+    "notes": 1903,
+    "end": 195.261,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_garden/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "rafflesia/MIDDLE.vsb",
+    "notes": 1411,
+    "end": 195.261,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_garden/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "rafflesia/OPENING.vsb",
+    "notes": 912,
+    "end": 195.261,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_garden/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "ram/SHATTER.vsb",
+    "notes": 670,
+    "end": 128.4146328125,
+    "gimmicks": true,
+    "controller": "obj_ram_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "septima/MIDDLE (2).vsb",
+    "notes": 810,
+    "end": 163.386,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/septima/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "stardream/FINALE.vsb",
+    "notes": 611,
+    "end": 124.5,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_star/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "stardream/MIDDLE.vsb",
+    "notes": 409,
+    "end": 124.5,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_star/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "stardream/OPENING.vsb",
+    "notes": 228,
+    "end": 124.5,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_star/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "stopmotion/ENCORE2.vsb",
+    "notes": 1733,
+    "end": 195.937,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "stopmotion/PRELUDE.vsb",
+    "notes": 392,
+    "end": 190,
+    "gimmicks": true,
+    "controller": "obj_stopmotion_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "supernova/ENCORE_STORY.vsb",
+    "notes": 2035,
+    "end": 207.31825,
+    "gimmicks": true,
+    "controller": "obj_supernova_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "supernova/FINALE_STORY.vsb",
+    "notes": 1696,
+    "end": 207.32628125,
+    "gimmicks": true,
+    "controller": "obj_supernova_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "supernova/MIDDLE_STORY.vsb",
+    "notes": 1323,
+    "end": 207.324171875,
+    "gimmicks": true,
+    "controller": "obj_supernova_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "supernova/OPENING_STORY.vsb",
+    "notes": 773,
+    "end": 207.317890625,
+    "gimmicks": true,
+    "controller": "obj_supernova_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "supernova/PRELUDE.vsb",
+    "notes": 426,
+    "end": 207.317890625,
+    "gimmicks": true,
+    "controller": "obj_supernova_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "terabyte/SHATTER.vsb",
+    "notes": 2454,
+    "end": 300.521,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "times/ENCORE.vsb",
+    "notes": 703,
+    "end": 154.493,
+    "gimmicks": true,
+    "controller": "obj_times_gimmick",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_time/ENCORE.vsb"
+    ]
+  },
+  {
+    "file": "times/FINALE.vsb",
+    "notes": 596,
+    "end": 154.493,
+    "gimmicks": true,
+    "controller": "obj_times_gimmick",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_time/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "times/MIDDLE.vsb",
+    "notes": 311,
+    "end": 152.7579375,
+    "gimmicks": true,
+    "controller": "obj_times_gimmick",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_time/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "times/OPENING.vsb",
+    "notes": 204,
+    "end": 138.423,
+    "gimmicks": true,
+    "controller": "obj_times_gimmick",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_time/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "tripcoffee/FINALE.vsb",
+    "notes": 1302,
+    "end": 142.657,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_trip/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "tripcoffee/MIDDLE.vsb",
+    "notes": 766,
+    "end": 142.578953125,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_trip/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "tripcoffee/OPENING.vsb",
+    "notes": 515,
+    "end": 142.578953125,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_trip/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "tutorial2/FINALE.vsb",
+    "notes": 40,
+    "end": 146.363,
+    "gimmicks": true,
+    "controller": "obj_tutorial_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "ultimate/ENCORE.vsb",
+    "notes": 1536,
+    "end": 163.832125,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_ult/ENCORE.vsb"
+    ]
+  },
+  {
+    "file": "ultimate/FINALE.vsb",
+    "notes": 1162,
+    "end": 163.832125,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_ult/FINALE.vsb"
+    ]
+  },
+  {
+    "file": "ultimate/MIDDLE.vsb",
+    "notes": 900,
+    "end": 163.832125,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_ult/MIDDLE.vsb"
+    ]
+  },
+  {
+    "file": "ultimate/OPENING.vsb",
+    "notes": 629,
+    "end": 163.832125,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_ult/OPENING.vsb"
+    ]
+  },
+  {
+    "file": "unraveling/PRELUDE.vsb",
+    "notes": 417,
+    "end": 164.663,
+    "gimmicks": true,
+    "controller": "obj_unraveling_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "unsigned/SHATTER.vsb",
+    "notes": 1479,
+    "end": 146.517,
+    "gimmicks": true,
+    "controller": "obj_base_gimmick",
+    "status": "pass",
+    "identical_imports": []
+  },
+  {
+    "file": "untechnical/ENCORE.vsb",
+    "notes": 1531,
+    "end": 165.942,
+    "gimmicks": true,
+    "controller": "obj_base_gimmick",
+    "status": "pass",
+    "identical_imports": [
+      "Charts/collab_body/ENCORE.vsb"
+    ]
+  },
+  {
+    "file": "valor/PRELUDE.vsb",
+    "notes": 384,
+    "end": 156.552,
+    "gimmicks": false,
+    "controller": "",
+    "status": "pass",
+    "identical_imports": []
+  }
+]

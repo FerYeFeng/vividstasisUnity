@@ -1,0 +1,3610 @@
+{
+  "nodes": [
+    {
+      "name": "Worldcross",
+      "parent": "@root",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "active": false
+    },
+    {
+      "name": "Background0",
+      "parent": "Worldcross",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "Background1",
+      "parent": "Worldcross",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "Background2",
+      "parent": "Worldcross",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "Background3",
+      "parent": "Worldcross",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "Background4",
+      "parent": "Worldcross",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "Landing",
+      "parent": "Worldcross",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "Lobby",
+      "parent": "Worldcross",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "active": false
+    },
+    {
+      "name": "Waiting",
+      "parent": "Worldcross",
+      "kind": "image",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "active": false
+    },
+    {
+      "name": "LandingBorder0",
+      "parent": "Landing",
+      "kind": "image",
+      "x": 105,
+      "y": 51,
+      "width": 111,
+      "height": 20
+    },
+    {
+      "name": "LandingButton0",
+      "parent": "LandingBorder0",
+      "kind": "button",
+      "x": 1,
+      "y": 1,
+      "width": 109,
+      "height": 18,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "LandingLabel0",
+      "parent": "LandingBorder0",
+      "kind": "text",
+      "x": 1,
+      "y": 1,
+      "width": 109,
+      "height": 18,
+      "text": "Host Lobby",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "LandingBorder1",
+      "parent": "Landing",
+      "kind": "image",
+      "x": 105,
+      "y": 81,
+      "width": 111,
+      "height": 20
+    },
+    {
+      "name": "LandingButton1",
+      "parent": "LandingBorder1",
+      "kind": "button",
+      "x": 1,
+      "y": 1,
+      "width": 109,
+      "height": 18,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "LandingLabel1",
+      "parent": "LandingBorder1",
+      "kind": "text",
+      "x": 1,
+      "y": 1,
+      "width": 109,
+      "height": 18,
+      "text": "Paste Code",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "LandingBorder2",
+      "parent": "Landing",
+      "kind": "image",
+      "x": 105,
+      "y": 111,
+      "width": 111,
+      "height": 20
+    },
+    {
+      "name": "LandingButton2",
+      "parent": "LandingBorder2",
+      "kind": "button",
+      "x": 1,
+      "y": 1,
+      "width": 109,
+      "height": 18,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "LandingLabel2",
+      "parent": "LandingBorder2",
+      "kind": "text",
+      "x": 1,
+      "y": 1,
+      "width": 109,
+      "height": 18,
+      "text": "Join Lobby",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "CodeBox",
+      "parent": "Landing",
+      "kind": "raw",
+      "x": 135,
+      "y": 135,
+      "width": 50,
+      "height": 11,
+      "texture": "sp_multiplayer_entercode",
+      "frame": 0
+    },
+    {
+      "name": "CodeSubmit",
+      "parent": "CodeBox",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 50,
+      "height": 11,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CodeInput",
+      "parent": "CodeBox",
+      "kind": "text",
+      "x": 0,
+      "y": 1,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "MenuPanel",
+      "parent": "Lobby",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 177,
+      "height": 25,
+      "texture": "sp_wc_newlobby_menu",
+      "frame": 0
+    },
+    {
+      "name": "MenuClip",
+      "parent": "Lobby",
+      "kind": "mask",
+      "x": 0,
+      "y": 0,
+      "width": 177,
+      "height": 25
+    },
+    {
+      "name": "MenuButton0",
+      "parent": "MenuClip",
+      "kind": "button",
+      "x": 54,
+      "y": 2,
+      "width": 70,
+      "height": 19,
+      "color": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "MenuLabel0",
+      "parent": "MenuButton0",
+      "kind": "text",
+      "x": 0,
+      "y": 4,
+      "width": 70,
+      "height": 12,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "MenuButton1",
+      "parent": "MenuClip",
+      "kind": "button",
+      "x": 124,
+      "y": 2,
+      "width": 70,
+      "height": 19,
+      "color": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "MenuLabel1",
+      "parent": "MenuButton1",
+      "kind": "text",
+      "x": 0,
+      "y": 4,
+      "width": 70,
+      "height": 12,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "MenuButton2",
+      "parent": "MenuClip",
+      "kind": "button",
+      "x": 194,
+      "y": 2,
+      "width": 70,
+      "height": 19,
+      "color": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "MenuLabel2",
+      "parent": "MenuButton2",
+      "kind": "text",
+      "x": 0,
+      "y": 4,
+      "width": 70,
+      "height": 12,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "MenuButton3",
+      "parent": "MenuClip",
+      "kind": "button",
+      "x": 264,
+      "y": 2,
+      "width": 70,
+      "height": 19,
+      "color": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "MenuLabel3",
+      "parent": "MenuButton3",
+      "kind": "text",
+      "x": 0,
+      "y": 4,
+      "width": 70,
+      "height": 12,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "MenuButton4",
+      "parent": "MenuClip",
+      "kind": "button",
+      "x": 334,
+      "y": 2,
+      "width": 70,
+      "height": 19,
+      "color": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "MenuLabel4",
+      "parent": "MenuButton4",
+      "kind": "text",
+      "x": 0,
+      "y": 4,
+      "width": 70,
+      "height": 12,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "MemberClip",
+      "parent": "Lobby",
+      "kind": "mask",
+      "x": 0,
+      "y": 25,
+      "width": 177,
+      "height": 145
+    },
+    {
+      "name": "MemberScroll",
+      "parent": "MemberClip",
+      "kind": "node",
+      "x": 0,
+      "y": -25,
+      "width": 177,
+      "height": 305
+    },
+    {
+      "name": "Member0",
+      "parent": "MemberScroll",
+      "kind": "raw",
+      "x": 15,
+      "y": 25,
+      "width": 148,
+      "height": 33,
+      "texture": "sp_wc_player",
+      "frame": 0
+    },
+    {
+      "name": "Avatar0",
+      "parent": "Member0",
+      "kind": "raw",
+      "x": 5,
+      "y": 5,
+      "width": 23,
+      "height": 23,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MemberSticker0",
+      "parent": "Member0",
+      "kind": "raw",
+      "x": 10,
+      "y": 16,
+      "width": 23,
+      "height": 23,
+      "texture": "sp_wc_stickers",
+      "frame": 0,
+      "pivotX": 1,
+      "pivotY": 0.5
+    },
+    {
+      "name": "MemberName0",
+      "parent": "Member0",
+      "kind": "text",
+      "x": 32,
+      "y": 3,
+      "width": 112,
+      "height": 10,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 0
+    },
+    {
+      "name": "MemberClass0",
+      "parent": "Member0",
+      "kind": "text",
+      "x": 32,
+      "y": 12,
+      "width": 75,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberRating0",
+      "parent": "Member0",
+      "kind": "text",
+      "x": 32,
+      "y": 21,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberScore0",
+      "parent": "Member0",
+      "kind": "text",
+      "x": 90,
+      "y": 21,
+      "width": 53,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "MemberFlag0",
+      "parent": "Member0",
+      "kind": "text",
+      "x": 108,
+      "y": 12,
+      "width": 35,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "Member1",
+      "parent": "MemberScroll",
+      "kind": "raw",
+      "x": 15,
+      "y": 60,
+      "width": 148,
+      "height": 33,
+      "texture": "sp_wc_player",
+      "frame": 0
+    },
+    {
+      "name": "Avatar1",
+      "parent": "Member1",
+      "kind": "raw",
+      "x": 5,
+      "y": 5,
+      "width": 23,
+      "height": 23,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MemberSticker1",
+      "parent": "Member1",
+      "kind": "raw",
+      "x": 10,
+      "y": 16,
+      "width": 23,
+      "height": 23,
+      "texture": "sp_wc_stickers",
+      "frame": 0,
+      "pivotX": 1,
+      "pivotY": 0.5
+    },
+    {
+      "name": "MemberName1",
+      "parent": "Member1",
+      "kind": "text",
+      "x": 32,
+      "y": 3,
+      "width": 112,
+      "height": 10,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 0
+    },
+    {
+      "name": "MemberClass1",
+      "parent": "Member1",
+      "kind": "text",
+      "x": 32,
+      "y": 12,
+      "width": 75,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberRating1",
+      "parent": "Member1",
+      "kind": "text",
+      "x": 32,
+      "y": 21,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberScore1",
+      "parent": "Member1",
+      "kind": "text",
+      "x": 90,
+      "y": 21,
+      "width": 53,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "MemberFlag1",
+      "parent": "Member1",
+      "kind": "text",
+      "x": 108,
+      "y": 12,
+      "width": 35,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "Member2",
+      "parent": "MemberScroll",
+      "kind": "raw",
+      "x": 15,
+      "y": 95,
+      "width": 148,
+      "height": 33,
+      "texture": "sp_wc_player",
+      "frame": 0
+    },
+    {
+      "name": "Avatar2",
+      "parent": "Member2",
+      "kind": "raw",
+      "x": 5,
+      "y": 5,
+      "width": 23,
+      "height": 23,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MemberSticker2",
+      "parent": "Member2",
+      "kind": "raw",
+      "x": 10,
+      "y": 16,
+      "width": 23,
+      "height": 23,
+      "texture": "sp_wc_stickers",
+      "frame": 0,
+      "pivotX": 1,
+      "pivotY": 0.5
+    },
+    {
+      "name": "MemberName2",
+      "parent": "Member2",
+      "kind": "text",
+      "x": 32,
+      "y": 3,
+      "width": 112,
+      "height": 10,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 0
+    },
+    {
+      "name": "MemberClass2",
+      "parent": "Member2",
+      "kind": "text",
+      "x": 32,
+      "y": 12,
+      "width": 75,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberRating2",
+      "parent": "Member2",
+      "kind": "text",
+      "x": 32,
+      "y": 21,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberScore2",
+      "parent": "Member2",
+      "kind": "text",
+      "x": 90,
+      "y": 21,
+      "width": 53,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "MemberFlag2",
+      "parent": "Member2",
+      "kind": "text",
+      "x": 108,
+      "y": 12,
+      "width": 35,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "Member3",
+      "parent": "MemberScroll",
+      "kind": "raw",
+      "x": 15,
+      "y": 130,
+      "width": 148,
+      "height": 33,
+      "texture": "sp_wc_player",
+      "frame": 0
+    },
+    {
+      "name": "Avatar3",
+      "parent": "Member3",
+      "kind": "raw",
+      "x": 5,
+      "y": 5,
+      "width": 23,
+      "height": 23,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MemberSticker3",
+      "parent": "Member3",
+      "kind": "raw",
+      "x": 10,
+      "y": 16,
+      "width": 23,
+      "height": 23,
+      "texture": "sp_wc_stickers",
+      "frame": 0,
+      "pivotX": 1,
+      "pivotY": 0.5
+    },
+    {
+      "name": "MemberName3",
+      "parent": "Member3",
+      "kind": "text",
+      "x": 32,
+      "y": 3,
+      "width": 112,
+      "height": 10,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 0
+    },
+    {
+      "name": "MemberClass3",
+      "parent": "Member3",
+      "kind": "text",
+      "x": 32,
+      "y": 12,
+      "width": 75,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberRating3",
+      "parent": "Member3",
+      "kind": "text",
+      "x": 32,
+      "y": 21,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberScore3",
+      "parent": "Member3",
+      "kind": "text",
+      "x": 90,
+      "y": 21,
+      "width": 53,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "MemberFlag3",
+      "parent": "Member3",
+      "kind": "text",
+      "x": 108,
+      "y": 12,
+      "width": 35,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "Member4",
+      "parent": "MemberScroll",
+      "kind": "raw",
+      "x": 15,
+      "y": 165,
+      "width": 148,
+      "height": 33,
+      "texture": "sp_wc_player",
+      "frame": 0
+    },
+    {
+      "name": "Avatar4",
+      "parent": "Member4",
+      "kind": "raw",
+      "x": 5,
+      "y": 5,
+      "width": 23,
+      "height": 23,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MemberSticker4",
+      "parent": "Member4",
+      "kind": "raw",
+      "x": 10,
+      "y": 16,
+      "width": 23,
+      "height": 23,
+      "texture": "sp_wc_stickers",
+      "frame": 0,
+      "pivotX": 1,
+      "pivotY": 0.5
+    },
+    {
+      "name": "MemberName4",
+      "parent": "Member4",
+      "kind": "text",
+      "x": 32,
+      "y": 3,
+      "width": 112,
+      "height": 10,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 0
+    },
+    {
+      "name": "MemberClass4",
+      "parent": "Member4",
+      "kind": "text",
+      "x": 32,
+      "y": 12,
+      "width": 75,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberRating4",
+      "parent": "Member4",
+      "kind": "text",
+      "x": 32,
+      "y": 21,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberScore4",
+      "parent": "Member4",
+      "kind": "text",
+      "x": 90,
+      "y": 21,
+      "width": 53,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "MemberFlag4",
+      "parent": "Member4",
+      "kind": "text",
+      "x": 108,
+      "y": 12,
+      "width": 35,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "Member5",
+      "parent": "MemberScroll",
+      "kind": "raw",
+      "x": 15,
+      "y": 200,
+      "width": 148,
+      "height": 33,
+      "texture": "sp_wc_player",
+      "frame": 0
+    },
+    {
+      "name": "Avatar5",
+      "parent": "Member5",
+      "kind": "raw",
+      "x": 5,
+      "y": 5,
+      "width": 23,
+      "height": 23,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MemberSticker5",
+      "parent": "Member5",
+      "kind": "raw",
+      "x": 10,
+      "y": 16,
+      "width": 23,
+      "height": 23,
+      "texture": "sp_wc_stickers",
+      "frame": 0,
+      "pivotX": 1,
+      "pivotY": 0.5
+    },
+    {
+      "name": "MemberName5",
+      "parent": "Member5",
+      "kind": "text",
+      "x": 32,
+      "y": 3,
+      "width": 112,
+      "height": 10,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 0
+    },
+    {
+      "name": "MemberClass5",
+      "parent": "Member5",
+      "kind": "text",
+      "x": 32,
+      "y": 12,
+      "width": 75,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberRating5",
+      "parent": "Member5",
+      "kind": "text",
+      "x": 32,
+      "y": 21,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberScore5",
+      "parent": "Member5",
+      "kind": "text",
+      "x": 90,
+      "y": 21,
+      "width": 53,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "MemberFlag5",
+      "parent": "Member5",
+      "kind": "text",
+      "x": 108,
+      "y": 12,
+      "width": 35,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "Member6",
+      "parent": "MemberScroll",
+      "kind": "raw",
+      "x": 15,
+      "y": 235,
+      "width": 148,
+      "height": 33,
+      "texture": "sp_wc_player",
+      "frame": 0
+    },
+    {
+      "name": "Avatar6",
+      "parent": "Member6",
+      "kind": "raw",
+      "x": 5,
+      "y": 5,
+      "width": 23,
+      "height": 23,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MemberSticker6",
+      "parent": "Member6",
+      "kind": "raw",
+      "x": 10,
+      "y": 16,
+      "width": 23,
+      "height": 23,
+      "texture": "sp_wc_stickers",
+      "frame": 0,
+      "pivotX": 1,
+      "pivotY": 0.5
+    },
+    {
+      "name": "MemberName6",
+      "parent": "Member6",
+      "kind": "text",
+      "x": 32,
+      "y": 3,
+      "width": 112,
+      "height": 10,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 0
+    },
+    {
+      "name": "MemberClass6",
+      "parent": "Member6",
+      "kind": "text",
+      "x": 32,
+      "y": 12,
+      "width": 75,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberRating6",
+      "parent": "Member6",
+      "kind": "text",
+      "x": 32,
+      "y": 21,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberScore6",
+      "parent": "Member6",
+      "kind": "text",
+      "x": 90,
+      "y": 21,
+      "width": 53,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "MemberFlag6",
+      "parent": "Member6",
+      "kind": "text",
+      "x": 108,
+      "y": 12,
+      "width": 35,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "Member7",
+      "parent": "MemberScroll",
+      "kind": "raw",
+      "x": 15,
+      "y": 270,
+      "width": 148,
+      "height": 33,
+      "texture": "sp_wc_player",
+      "frame": 0
+    },
+    {
+      "name": "Avatar7",
+      "parent": "Member7",
+      "kind": "raw",
+      "x": 5,
+      "y": 5,
+      "width": 23,
+      "height": 23,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MemberSticker7",
+      "parent": "Member7",
+      "kind": "raw",
+      "x": 10,
+      "y": 16,
+      "width": 23,
+      "height": 23,
+      "texture": "sp_wc_stickers",
+      "frame": 0,
+      "pivotX": 1,
+      "pivotY": 0.5
+    },
+    {
+      "name": "MemberName7",
+      "parent": "Member7",
+      "kind": "text",
+      "x": 32,
+      "y": 3,
+      "width": 112,
+      "height": 10,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 0
+    },
+    {
+      "name": "MemberClass7",
+      "parent": "Member7",
+      "kind": "text",
+      "x": 32,
+      "y": 12,
+      "width": 75,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberRating7",
+      "parent": "Member7",
+      "kind": "text",
+      "x": 32,
+      "y": 21,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "MemberScore7",
+      "parent": "Member7",
+      "kind": "text",
+      "x": 90,
+      "y": 21,
+      "width": 53,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "MemberFlag7",
+      "parent": "Member7",
+      "kind": "text",
+      "x": 108,
+      "y": 12,
+      "width": 35,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LobbyFrame",
+      "parent": "Lobby",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 120,
+      "texture": "sp_multiplayer_newlobby",
+      "frame": 0
+    },
+    {
+      "name": "Heading0",
+      "parent": "Lobby",
+      "kind": "text",
+      "x": 188,
+      "y": 3,
+      "width": 124,
+      "height": 10,
+      "text": "Previous Song",
+      "font": "fnt_monacovs",
+      "align": 1
+    },
+    {
+      "name": "Heading1",
+      "parent": "Lobby",
+      "kind": "text",
+      "x": 188,
+      "y": 39,
+      "width": 124,
+      "height": 10,
+      "text": "Next Song",
+      "font": "fnt_monacovs",
+      "align": 1
+    },
+    {
+      "name": "Heading2",
+      "parent": "Lobby",
+      "kind": "text",
+      "x": 188,
+      "y": 75,
+      "width": 124,
+      "height": 10,
+      "text": "Previous Winner",
+      "font": "fnt_monacovs",
+      "align": 1
+    },
+    {
+      "name": "Separator0",
+      "parent": "Lobby",
+      "kind": "raw",
+      "x": 189,
+      "y": 35,
+      "width": 121,
+      "height": 1,
+      "texture": "sp_wc_line",
+      "frame": 0
+    },
+    {
+      "name": "Separator1",
+      "parent": "Lobby",
+      "kind": "raw",
+      "x": 189,
+      "y": 71,
+      "width": 121,
+      "height": 1,
+      "texture": "sp_wc_line",
+      "frame": 0
+    },
+    {
+      "name": "Separator2",
+      "parent": "Lobby",
+      "kind": "raw",
+      "x": 189,
+      "y": 98,
+      "width": 121,
+      "height": 1,
+      "texture": "sp_wc_line",
+      "frame": 0
+    },
+    {
+      "name": "previousTitle",
+      "parent": "Lobby",
+      "kind": "text",
+      "x": 188,
+      "y": 15,
+      "width": 124,
+      "height": 20,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "nextTitle",
+      "parent": "Lobby",
+      "kind": "text",
+      "x": 188,
+      "y": 51,
+      "width": 124,
+      "height": 20,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "winner",
+      "parent": "Lobby",
+      "kind": "text",
+      "x": 188,
+      "y": 86,
+      "width": 124,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "codeLabel",
+      "parent": "Lobby",
+      "kind": "text",
+      "x": 188,
+      "y": 104,
+      "width": 124,
+      "height": 11,
+      "text": "",
+      "font": "fnt_monacovs",
+      "align": 1
+    },
+    {
+      "name": "Countdown",
+      "parent": "Lobby",
+      "kind": "text",
+      "x": 20,
+      "y": 1,
+      "width": 280,
+      "height": 12,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "Stickers",
+      "parent": "Lobby",
+      "kind": "raw",
+      "x": 177,
+      "y": 179,
+      "width": 143,
+      "height": 51,
+      "texture": "sp_wc_sticker_window",
+      "frame": 0
+    },
+    {
+      "name": "StickerCursor",
+      "parent": "Stickers",
+      "kind": "raw",
+      "x": 4,
+      "y": 4,
+      "width": 22,
+      "height": 22,
+      "texture": "sp_wc_stickercursor",
+      "frame": 0
+    },
+    {
+      "name": "StickerButton0",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 5,
+      "y": 5,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage0",
+      "parent": "StickerButton0",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 0
+    },
+    {
+      "name": "StickerButton1",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 28,
+      "y": 5,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage1",
+      "parent": "StickerButton1",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 1
+    },
+    {
+      "name": "StickerButton2",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 51,
+      "y": 5,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage2",
+      "parent": "StickerButton2",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 2
+    },
+    {
+      "name": "StickerButton3",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 74,
+      "y": 5,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage3",
+      "parent": "StickerButton3",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 3
+    },
+    {
+      "name": "StickerButton4",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 97,
+      "y": 5,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage4",
+      "parent": "StickerButton4",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 4
+    },
+    {
+      "name": "StickerButton5",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 120,
+      "y": 5,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage5",
+      "parent": "StickerButton5",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 5
+    },
+    {
+      "name": "StickerButton6",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 5,
+      "y": 28,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage6",
+      "parent": "StickerButton6",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 6
+    },
+    {
+      "name": "StickerButton7",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 28,
+      "y": 28,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage7",
+      "parent": "StickerButton7",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 7
+    },
+    {
+      "name": "StickerButton8",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 51,
+      "y": 28,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage8",
+      "parent": "StickerButton8",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 8
+    },
+    {
+      "name": "StickerButton9",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 74,
+      "y": 28,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage9",
+      "parent": "StickerButton9",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 9
+    },
+    {
+      "name": "StickerButton10",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 97,
+      "y": 28,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage10",
+      "parent": "StickerButton10",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 10
+    },
+    {
+      "name": "StickerButton11",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 120,
+      "y": 28,
+      "width": 20,
+      "height": 20,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerImage11",
+      "parent": "StickerButton11",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 20,
+      "texture": "sp_wc_stickers",
+      "frame": 11
+    },
+    {
+      "name": "EmotesButton",
+      "parent": "Stickers",
+      "kind": "button",
+      "x": 0,
+      "y": -12,
+      "width": 143,
+      "height": 16,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "StickerHint",
+      "parent": "EmotesButton",
+      "kind": "text",
+      "x": 0,
+      "y": 4,
+      "width": 143,
+      "height": 12,
+      "text": "SHIFT: Emotes / Stickers",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "color": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "WaitingText",
+      "parent": "Waiting",
+      "kind": "text",
+      "x": 10,
+      "y": 10,
+      "width": 300,
+      "height": 16,
+      "text": "Waiting for results...",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SteamPrefix",
+      "parent": "Worldcross",
+      "kind": "text",
+      "x": 2,
+      "y": 170,
+      "width": 100,
+      "height": 10,
+      "text": "Steamworks:",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SteamStatus",
+      "parent": "Worldcross",
+      "kind": "text",
+      "x": 64,
+      "y": 170,
+      "width": 175,
+      "height": 10,
+      "text": "Disconnected",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "Error",
+      "parent": "Worldcross",
+      "kind": "text",
+      "x": 2,
+      "y": 154,
+      "width": 316,
+      "height": 14,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        1,
+        0.3,
+        0.3,
+        1
+      ]
+    },
+    {
+      "name": "BackButton",
+      "parent": "Worldcross",
+      "kind": "button",
+      "x": 296,
+      "y": 164,
+      "width": 22,
+      "height": 14,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "BackLabel",
+      "parent": "BackButton",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 22,
+      "height": 14,
+      "text": "<",
+      "font": "fnt_phosphor",
+      "align": 4
+    },
+    {
+      "name": "ReadyOverlay",
+      "parent": "Worldcross",
+      "kind": "group",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "active": false
+    },
+    {
+      "name": "ReadyVeilTop",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 18,
+      "color": [
+        1,
+        1,
+        1,
+        0.6
+      ]
+    },
+    {
+      "name": "ReadyVeilBottom",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 0,
+      "y": 163,
+      "width": 320,
+      "height": 17,
+      "color": [
+        1,
+        1,
+        1,
+        0.6
+      ]
+    },
+    {
+      "name": "ReadyVeilLeft",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 0,
+      "y": 18,
+      "width": 2,
+      "height": 145,
+      "color": [
+        1,
+        1,
+        1,
+        0.6
+      ]
+    },
+    {
+      "name": "ReadyVeilRight",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 316,
+      "y": 18,
+      "width": 4,
+      "height": 145,
+      "color": [
+        1,
+        1,
+        1,
+        0.6
+      ]
+    },
+    {
+      "name": "ReadySongBorder",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 3,
+      "y": 19,
+      "width": 207,
+      "height": 68,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyJacket",
+      "parent": "ReadyOverlay",
+      "kind": "raw",
+      "x": 5,
+      "y": 21,
+      "width": 205,
+      "height": 65
+    },
+    {
+      "name": "ReadySongLineTop",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 4,
+      "y": 20,
+      "width": 205,
+      "height": 1
+    },
+    {
+      "name": "ReadySongLineBottom",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 4,
+      "y": 85,
+      "width": 205,
+      "height": 1
+    },
+    {
+      "name": "ReadySongLineLeft",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 4,
+      "y": 20,
+      "width": 1,
+      "height": 66
+    },
+    {
+      "name": "ReadySongLineRight",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 208,
+      "y": 20,
+      "width": 1,
+      "height": 66
+    },
+    {
+      "name": "ReadyTitleHeading",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 7,
+      "y": 22,
+      "width": 199,
+      "height": 10,
+      "text": "Song",
+      "font": "fnt_phosphor",
+      "align": 0,
+      "color": [
+        1,
+        0.65,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyTitle",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 7,
+      "y": 32,
+      "width": 199,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyArtistHeading",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 7,
+      "y": 42,
+      "width": 199,
+      "height": 10,
+      "text": "Artist",
+      "font": "fnt_phosphor",
+      "align": 0,
+      "color": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "ReadyArtist",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 7,
+      "y": 52,
+      "width": 199,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyDesignerHeading",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 7,
+      "y": 62,
+      "width": 199,
+      "height": 10,
+      "text": "Chart Designer",
+      "font": "fnt_phosphor",
+      "align": 0,
+      "color": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "ReadyDesigner",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 7,
+      "y": 72,
+      "width": 199,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyDifficultyFrame",
+      "parent": "ReadyOverlay",
+      "kind": "raw",
+      "x": 2,
+      "y": 88,
+      "width": 208,
+      "height": 75,
+      "texture": "sp_songselect_newconfirm_difficulties",
+      "frame": 0
+    },
+    {
+      "name": "ReadyDifficulty0",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 8,
+      "y": 99,
+      "width": 62,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyLevel0",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 70,
+      "y": 99,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyScore0",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 133,
+      "y": 99,
+      "width": 72,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ReadyGrade0",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 104,
+      "y": 99,
+      "width": 28,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ReadyDifficulty1",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 8,
+      "y": 117,
+      "width": 62,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyLevel1",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 70,
+      "y": 117,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyScore1",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 133,
+      "y": 117,
+      "width": 72,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ReadyGrade1",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 104,
+      "y": 117,
+      "width": 28,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ReadyDifficulty2",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 8,
+      "y": 135,
+      "width": 62,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyLevel2",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 70,
+      "y": 135,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyScore2",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 133,
+      "y": 135,
+      "width": 72,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ReadyGrade2",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 104,
+      "y": 135,
+      "width": 28,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ReadyDifficulty3",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 8,
+      "y": 153,
+      "width": 62,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyLevel3",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 70,
+      "y": 153,
+      "width": 60,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "ReadyScore3",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 133,
+      "y": 153,
+      "width": 72,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ReadyGrade3",
+      "parent": "ReadyOverlay",
+      "kind": "text",
+      "x": 104,
+      "y": 153,
+      "width": 28,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ReadyOptionsBorder",
+      "parent": "ReadyOverlay",
+      "kind": "image",
+      "x": 210,
+      "y": 18,
+      "width": 106,
+      "height": 145,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyOptionsClip",
+      "parent": "ReadyOptionsBorder",
+      "kind": "mask",
+      "x": 1,
+      "y": 1,
+      "width": 104,
+      "height": 143
+    },
+    {
+      "name": "ReadyContent",
+      "parent": "ReadyOptionsClip",
+      "kind": "image",
+      "x": 0,
+      "y": 0,
+      "width": 106,
+      "height": 183
+    },
+    {
+      "name": "ReadyOption0",
+      "parent": "ReadyContent",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 104,
+      "height": 22,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyValueBar0",
+      "parent": "ReadyOption0",
+      "kind": "image",
+      "x": 0,
+      "y": 11,
+      "width": 104,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyLabel0",
+      "parent": "ReadyOption0",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 104,
+      "height": 10,
+      "text": "Note Sounds",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyValue0",
+      "parent": "ReadyOption0",
+      "kind": "text",
+      "x": 0,
+      "y": 12,
+      "width": 104,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ReadyDecrease0",
+      "parent": "ReadyOption0",
+      "kind": "button",
+      "x": 0,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyIncrease0",
+      "parent": "ReadyOption0",
+      "kind": "button",
+      "x": 92,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyOption1",
+      "parent": "ReadyContent",
+      "kind": "button",
+      "x": 0,
+      "y": 22,
+      "width": 104,
+      "height": 22,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyValueBar1",
+      "parent": "ReadyOption1",
+      "kind": "image",
+      "x": 0,
+      "y": 11,
+      "width": 104,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyLabel1",
+      "parent": "ReadyOption1",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 104,
+      "height": 10,
+      "text": "Top Display",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyValue1",
+      "parent": "ReadyOption1",
+      "kind": "text",
+      "x": 0,
+      "y": 12,
+      "width": 104,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ReadyDecrease1",
+      "parent": "ReadyOption1",
+      "kind": "button",
+      "x": 0,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyIncrease1",
+      "parent": "ReadyOption1",
+      "kind": "button",
+      "x": 92,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyOption2",
+      "parent": "ReadyContent",
+      "kind": "button",
+      "x": 0,
+      "y": 44,
+      "width": 104,
+      "height": 22,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyValueBar2",
+      "parent": "ReadyOption2",
+      "kind": "image",
+      "x": 0,
+      "y": 11,
+      "width": 104,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyLabel2",
+      "parent": "ReadyOption2",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 104,
+      "height": 10,
+      "text": "Scroll Speed",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyValue2",
+      "parent": "ReadyOption2",
+      "kind": "text",
+      "x": 0,
+      "y": 12,
+      "width": 104,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ReadyDecrease2",
+      "parent": "ReadyOption2",
+      "kind": "button",
+      "x": 0,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyIncrease2",
+      "parent": "ReadyOption2",
+      "kind": "button",
+      "x": 92,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyOption3",
+      "parent": "ReadyContent",
+      "kind": "button",
+      "x": 0,
+      "y": 66,
+      "width": 104,
+      "height": 22,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyValueBar3",
+      "parent": "ReadyOption3",
+      "kind": "image",
+      "x": 0,
+      "y": 11,
+      "width": 104,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyLabel3",
+      "parent": "ReadyOption3",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 104,
+      "height": 10,
+      "text": "Mirror Mode",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyValue3",
+      "parent": "ReadyOption3",
+      "kind": "text",
+      "x": 0,
+      "y": 12,
+      "width": 104,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ReadyDecrease3",
+      "parent": "ReadyOption3",
+      "kind": "button",
+      "x": 0,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyIncrease3",
+      "parent": "ReadyOption3",
+      "kind": "button",
+      "x": 92,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyOption4",
+      "parent": "ReadyContent",
+      "kind": "button",
+      "x": 0,
+      "y": 88,
+      "width": 104,
+      "height": 22,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyValueBar4",
+      "parent": "ReadyOption4",
+      "kind": "image",
+      "x": 0,
+      "y": 11,
+      "width": 104,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyLabel4",
+      "parent": "ReadyOption4",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 104,
+      "height": 10,
+      "text": "Boost Type",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyValue4",
+      "parent": "ReadyOption4",
+      "kind": "text",
+      "x": 0,
+      "y": 12,
+      "width": 104,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ReadyDecrease4",
+      "parent": "ReadyOption4",
+      "kind": "button",
+      "x": 0,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyIncrease4",
+      "parent": "ReadyOption4",
+      "kind": "button",
+      "x": 92,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyOption5",
+      "parent": "ReadyContent",
+      "kind": "button",
+      "x": 0,
+      "y": 110,
+      "width": 104,
+      "height": 22,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyValueBar5",
+      "parent": "ReadyOption5",
+      "kind": "image",
+      "x": 0,
+      "y": 11,
+      "width": 104,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyLabel5",
+      "parent": "ReadyOption5",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 104,
+      "height": 10,
+      "text": "Gauge Type",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyValue5",
+      "parent": "ReadyOption5",
+      "kind": "text",
+      "x": 0,
+      "y": 12,
+      "width": 104,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ReadyDecrease5",
+      "parent": "ReadyOption5",
+      "kind": "button",
+      "x": 0,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyIncrease5",
+      "parent": "ReadyOption5",
+      "kind": "button",
+      "x": 92,
+      "y": 11,
+      "width": 12,
+      "height": 10,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyCursor",
+      "parent": "ReadyContent",
+      "kind": "raw",
+      "x": 2,
+      "y": 12,
+      "width": 102,
+      "height": 9,
+      "texture": "sp_songconfirm_arrows",
+      "frame": 0
+    },
+    {
+      "name": "ReadyConfirm",
+      "parent": "ReadyContent",
+      "kind": "button",
+      "x": 0,
+      "y": 132,
+      "width": 104,
+      "height": 15,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyBegin",
+      "parent": "ReadyConfirm",
+      "kind": "text",
+      "x": 0,
+      "y": 1,
+      "width": 104,
+      "height": 12,
+      "text": "BEGIN SONG",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "ReadyCancel",
+      "parent": "ReadyOverlay",
+      "kind": "button",
+      "x": 298,
+      "y": 1,
+      "width": 20,
+      "height": 16,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ReadyCancelLabel",
+      "parent": "ReadyCancel",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 16,
+      "text": "<",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "WorldcrossScoreHud",
+      "parent": "@gameplay",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "active": false
+    },
+    {
+      "name": "LiveName0",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 216,
+      "y": 154,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveScore0",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 266,
+      "y": 154,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveName1",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 216,
+      "y": 144,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveScore1",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 266,
+      "y": 144,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveName2",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 216,
+      "y": 134,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveScore2",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 266,
+      "y": 134,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveName3",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 216,
+      "y": 124,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveScore3",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 266,
+      "y": 124,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveName4",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 216,
+      "y": 114,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveScore4",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 266,
+      "y": 114,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveName5",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 216,
+      "y": 104,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveScore5",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 266,
+      "y": 104,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveName6",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 216,
+      "y": 94,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveScore6",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 266,
+      "y": 94,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveName7",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 216,
+      "y": 84,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "LiveScore7",
+      "parent": "WorldcrossScoreHud",
+      "kind": "text",
+      "x": 266,
+      "y": 84,
+      "width": 50,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "realMusic",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "mutedMusic",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "bindings": [
+    {
+      "field": "view",
+      "names": [
+        "Worldcross"
+      ]
+    },
+    {
+      "field": "landing",
+      "names": [
+        "Landing"
+      ]
+    },
+    {
+      "field": "lobby",
+      "names": [
+        "Lobby"
+      ]
+    },
+    {
+      "field": "waiting",
+      "names": [
+        "Waiting"
+      ]
+    },
+    {
+      "field": "landingButtons",
+      "names": [
+        "LandingButton0",
+        "LandingButton1",
+        "LandingButton2"
+      ]
+    },
+    {
+      "field": "landingFills",
+      "names": [
+        "LandingButton0",
+        "LandingButton1",
+        "LandingButton2"
+      ]
+    },
+    {
+      "field": "landingLabels",
+      "names": [
+        "LandingLabel0",
+        "LandingLabel1",
+        "LandingLabel2"
+      ]
+    },
+    {
+      "field": "codeBox",
+      "names": [
+        "CodeBox"
+      ]
+    },
+    {
+      "field": "codeSubmit",
+      "names": [
+        "CodeSubmit"
+      ]
+    },
+    {
+      "field": "codeInput",
+      "names": [
+        "CodeInput"
+      ]
+    },
+    {
+      "field": "menuButtons",
+      "names": [
+        "MenuButton0",
+        "MenuButton1",
+        "MenuButton2",
+        "MenuButton3",
+        "MenuButton4"
+      ]
+    },
+    {
+      "field": "menuLabels",
+      "names": [
+        "MenuLabel0",
+        "MenuLabel1",
+        "MenuLabel2",
+        "MenuLabel3",
+        "MenuLabel4"
+      ]
+    },
+    {
+      "field": "membersRoot",
+      "names": [
+        "MemberScroll"
+      ]
+    },
+    {
+      "field": "memberRows",
+      "names": [
+        "Member0",
+        "Member1",
+        "Member2",
+        "Member3",
+        "Member4",
+        "Member5",
+        "Member6",
+        "Member7"
+      ]
+    },
+    {
+      "field": "avatars",
+      "names": [
+        "Avatar0",
+        "Avatar1",
+        "Avatar2",
+        "Avatar3",
+        "Avatar4",
+        "Avatar5",
+        "Avatar6",
+        "Avatar7"
+      ]
+    },
+    {
+      "field": "memberStickers",
+      "names": [
+        "MemberSticker0",
+        "MemberSticker1",
+        "MemberSticker2",
+        "MemberSticker3",
+        "MemberSticker4",
+        "MemberSticker5",
+        "MemberSticker6",
+        "MemberSticker7"
+      ]
+    },
+    {
+      "field": "memberNames",
+      "names": [
+        "MemberName0",
+        "MemberName1",
+        "MemberName2",
+        "MemberName3",
+        "MemberName4",
+        "MemberName5",
+        "MemberName6",
+        "MemberName7"
+      ]
+    },
+    {
+      "field": "memberClasses",
+      "names": [
+        "MemberClass0",
+        "MemberClass1",
+        "MemberClass2",
+        "MemberClass3",
+        "MemberClass4",
+        "MemberClass5",
+        "MemberClass6",
+        "MemberClass7"
+      ]
+    },
+    {
+      "field": "memberRatings",
+      "names": [
+        "MemberRating0",
+        "MemberRating1",
+        "MemberRating2",
+        "MemberRating3",
+        "MemberRating4",
+        "MemberRating5",
+        "MemberRating6",
+        "MemberRating7"
+      ]
+    },
+    {
+      "field": "memberScores",
+      "names": [
+        "MemberScore0",
+        "MemberScore1",
+        "MemberScore2",
+        "MemberScore3",
+        "MemberScore4",
+        "MemberScore5",
+        "MemberScore6",
+        "MemberScore7"
+      ]
+    },
+    {
+      "field": "memberFlags",
+      "names": [
+        "MemberFlag0",
+        "MemberFlag1",
+        "MemberFlag2",
+        "MemberFlag3",
+        "MemberFlag4",
+        "MemberFlag5",
+        "MemberFlag6",
+        "MemberFlag7"
+      ]
+    },
+    {
+      "field": "previousTitle",
+      "names": [
+        "previousTitle"
+      ]
+    },
+    {
+      "field": "nextTitle",
+      "names": [
+        "nextTitle"
+      ]
+    },
+    {
+      "field": "winner",
+      "names": [
+        "winner"
+      ]
+    },
+    {
+      "field": "codeLabel",
+      "names": [
+        "codeLabel"
+      ]
+    },
+    {
+      "field": "countdown",
+      "names": [
+        "Countdown"
+      ]
+    },
+    {
+      "field": "stickers",
+      "names": [
+        "Stickers"
+      ]
+    },
+    {
+      "field": "stickerCursor",
+      "names": [
+        "StickerCursor"
+      ]
+    },
+    {
+      "field": "stickerButtons",
+      "names": [
+        "StickerButton0",
+        "StickerButton1",
+        "StickerButton2",
+        "StickerButton3",
+        "StickerButton4",
+        "StickerButton5",
+        "StickerButton6",
+        "StickerButton7",
+        "StickerButton8",
+        "StickerButton9",
+        "StickerButton10",
+        "StickerButton11"
+      ]
+    },
+    {
+      "field": "emotes",
+      "names": [
+        "EmotesButton"
+      ]
+    },
+    {
+      "field": "stickerHint",
+      "names": [
+        "StickerHint"
+      ]
+    },
+    {
+      "field": "waitingText",
+      "names": [
+        "WaitingText"
+      ]
+    },
+    {
+      "field": "steamPrefix",
+      "names": [
+        "SteamPrefix"
+      ]
+    },
+    {
+      "field": "steamStatus",
+      "names": [
+        "SteamStatus"
+      ]
+    },
+    {
+      "field": "error",
+      "names": [
+        "Error"
+      ]
+    },
+    {
+      "field": "back",
+      "names": [
+        "BackButton"
+      ]
+    },
+    {
+      "field": "readyOverlay",
+      "names": [
+        "ReadyOverlay"
+      ]
+    },
+    {
+      "field": "readyOpacity",
+      "names": [
+        "ReadyOverlay"
+      ]
+    },
+    {
+      "field": "readyJacket",
+      "names": [
+        "ReadyJacket"
+      ]
+    },
+    {
+      "field": "readyTitle",
+      "names": [
+        "ReadyTitle"
+      ]
+    },
+    {
+      "field": "readyArtist",
+      "names": [
+        "ReadyArtist"
+      ]
+    },
+    {
+      "field": "readyDesigner",
+      "names": [
+        "ReadyDesigner"
+      ]
+    },
+    {
+      "field": "readyDifficultyFrame",
+      "names": [
+        "ReadyDifficultyFrame"
+      ]
+    },
+    {
+      "field": "readyDifficulties",
+      "names": [
+        "ReadyDifficulty0",
+        "ReadyDifficulty1",
+        "ReadyDifficulty2",
+        "ReadyDifficulty3"
+      ]
+    },
+    {
+      "field": "readyLevels",
+      "names": [
+        "ReadyLevel0",
+        "ReadyLevel1",
+        "ReadyLevel2",
+        "ReadyLevel3"
+      ]
+    },
+    {
+      "field": "readyScores",
+      "names": [
+        "ReadyScore0",
+        "ReadyScore1",
+        "ReadyScore2",
+        "ReadyScore3"
+      ]
+    },
+    {
+      "field": "readyGrades",
+      "names": [
+        "ReadyGrade0",
+        "ReadyGrade1",
+        "ReadyGrade2",
+        "ReadyGrade3"
+      ]
+    },
+    {
+      "field": "readyContent",
+      "names": [
+        "ReadyContent"
+      ]
+    },
+    {
+      "field": "readyLabels",
+      "names": [
+        "ReadyLabel0",
+        "ReadyLabel1",
+        "ReadyLabel2",
+        "ReadyLabel3",
+        "ReadyLabel4",
+        "ReadyLabel5"
+      ]
+    },
+    {
+      "field": "readyValues",
+      "names": [
+        "ReadyValue0",
+        "ReadyValue1",
+        "ReadyValue2",
+        "ReadyValue3",
+        "ReadyValue4",
+        "ReadyValue5"
+      ]
+    },
+    {
+      "field": "readyButtons",
+      "names": [
+        "ReadyOption0",
+        "ReadyOption1",
+        "ReadyOption2",
+        "ReadyOption3",
+        "ReadyOption4",
+        "ReadyOption5"
+      ]
+    },
+    {
+      "field": "readyDecrease",
+      "names": [
+        "ReadyDecrease0",
+        "ReadyDecrease1",
+        "ReadyDecrease2",
+        "ReadyDecrease3",
+        "ReadyDecrease4",
+        "ReadyDecrease5"
+      ]
+    },
+    {
+      "field": "readyIncrease",
+      "names": [
+        "ReadyIncrease0",
+        "ReadyIncrease1",
+        "ReadyIncrease2",
+        "ReadyIncrease3",
+        "ReadyIncrease4",
+        "ReadyIncrease5"
+      ]
+    },
+    {
+      "field": "readyCursor",
+      "names": [
+        "ReadyCursor"
+      ]
+    },
+    {
+      "field": "readyBegin",
+      "names": [
+        "ReadyBegin"
+      ]
+    },
+    {
+      "field": "readyConfirm",
+      "names": [
+        "ReadyConfirm"
+      ]
+    },
+    {
+      "field": "readyCancel",
+      "names": [
+        "ReadyCancel"
+      ]
+    },
+    {
+      "field": "scoreHud",
+      "names": [
+        "WorldcrossScoreHud"
+      ]
+    },
+    {
+      "field": "liveNames",
+      "names": [
+        "LiveName0",
+        "LiveName1",
+        "LiveName2",
+        "LiveName3",
+        "LiveName4",
+        "LiveName5",
+        "LiveName6",
+        "LiveName7"
+      ]
+    },
+    {
+      "field": "liveScores",
+      "names": [
+        "LiveScore0",
+        "LiveScore1",
+        "LiveScore2",
+        "LiveScore3",
+        "LiveScore4",
+        "LiveScore5",
+        "LiveScore6",
+        "LiveScore7"
+      ]
+    },
+    {
+      "field": "realMusic",
+      "names": [
+        "realMusic"
+      ]
+    },
+    {
+      "field": "mutedMusic",
+      "names": [
+        "mutedMusic"
+      ]
+    }
+  ]
+}

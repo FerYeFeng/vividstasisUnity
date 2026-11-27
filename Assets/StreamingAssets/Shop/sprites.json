@@ -1,0 +1,340 @@
+{
+  "sprites": [
+    {
+      "name": "pt_dollar",
+      "width": 9,
+      "height": 9,
+      "x": 4,
+      "y": 4,
+      "count": 6
+    },
+    {
+      "name": "sp_alreadyown",
+      "width": 164,
+      "height": 19,
+      "x": 82,
+      "y": 9,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_akina",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_allida24",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_allifull",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_alliguard",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_alliport",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_borders",
+      "width": 120,
+      "height": 25,
+      "x": 0,
+      "y": 0,
+      "count": 13
+    },
+    {
+      "name": "sp_cs_chiyoport",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_dawnfull",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_dawnport",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_dawnsummer",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_erichiyoea",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_eriport",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_eriwitch",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_kanshiaoiea",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_kotfull",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_kotport",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_satalliea",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_satda24",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_satfull",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_satfuture",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_satport",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_satshiro",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_storytellerport",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_tsukidawnea",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_tsukifull",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_tsukiport",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_cs_tsukisummer",
+      "width": 1920,
+      "height": 1080,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_newstore_checker",
+      "width": 64,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_newstore_difflabel",
+      "width": 75,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_newstore_gradient",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_newstore_gradient2",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_newstore_jacketbg",
+      "width": 114,
+      "height": 114,
+      "x": 57,
+      "y": 57,
+      "count": 1
+    },
+    {
+      "name": "sp_newstore_object",
+      "width": 150,
+      "height": 53,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_newstore_sotd",
+      "width": 112,
+      "height": 104,
+      "x": 8,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_newstore_topwindow",
+      "width": 184,
+      "height": 31,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_tc_bar",
+      "width": 116,
+      "height": 5,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_tc_cursor",
+      "width": 5,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_tc_ui",
+      "width": 134,
+      "height": 110,
+      "x": 0,
+      "y": 0,
+      "count": 4
+    },
+    {
+      "name": "sp_tori_angy",
+      "width": 3072,
+      "height": 4096,
+      "x": 1622,
+      "y": 3174,
+      "count": 1
+    },
+    {
+      "name": "sp_tori",
+      "width": 3072,
+      "height": 4096,
+      "x": 1622,
+      "y": 3174,
+      "count": 1
+    }
+  ]
+}

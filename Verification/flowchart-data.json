@@ -1,0 +1,20 @@
+{
+  "nodes": 276,
+  "rows": 283,
+  "variantIds": [
+    169,
+    177,
+    184,
+    190,
+    219,
+    220,
+    230
+  ],
+  "storyDescriptions": 78,
+  "spriteSets": 27,
+  "verifiedFrames": 73,
+  "originalTableHashVerified": true,
+  "roomMetadataPreserved": true,
+  "scope": "original data and exported art",
+  "launchedGame": false
+}

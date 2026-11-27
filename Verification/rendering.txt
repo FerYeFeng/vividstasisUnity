@@ -1,0 +1,1 @@
+PASS: four original blend modes, shader compilation and GPU screen-blend pixels.

@@ -1,0 +1,1289 @@
+{
+  "categories": [
+    {
+      "title": "Video / Performance",
+      "options": [
+        0,
+        1,
+        52,
+        2,
+        54,
+        8,
+        9,
+        23,
+        49,
+        38
+      ]
+    },
+    {
+      "title": "Audio",
+      "options": [
+        5,
+        6,
+        7,
+        18,
+        19,
+        20,
+        27,
+        57
+      ]
+    },
+    {
+      "title": "Gameplay",
+      "options": [
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        56,
+        55,
+        16,
+        21,
+        53,
+        24,
+        25,
+        26,
+        39,
+        22,
+        40,
+        28,
+        29
+      ]
+    },
+    {
+      "title": "Accessibility",
+      "options": [
+        31,
+        47,
+        35,
+        48,
+        36,
+        32,
+        33,
+        34,
+        37,
+        49
+      ]
+    },
+    {
+      "title": "Save Data / Other",
+      "options": [
+        41,
+        50,
+        51,
+        42
+      ]
+    }
+  ],
+  "options": [
+    {
+      "id": 0,
+      "name": "Game Resolution",
+      "type": 0,
+      "description": "Adjusts the window size of the game.",
+      "values": [
+        "320x180",
+        "640x360",
+        "960x540",
+        "1280x720",
+        "1600x900",
+        "1920x1080",
+        "2560x1440",
+        "3840x2160"
+      ],
+      "key": "windowsize",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 3.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 1,
+      "name": "Fullscreen Display",
+      "type": 0,
+      "description": "Toggles fullscreen.",
+      "values": [
+        "Windowed",
+        "Fullscreen"
+      ],
+      "key": "fullscreen",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 2,
+      "name": "FPS Target",
+      "type": 0,
+      "description": "Changes the target framerate in song gameplay.",
+      "values": [
+        "30",
+        "60",
+        "75",
+        "90",
+        "120",
+        "144",
+        "165",
+        "240",
+        "500",
+        "1000"
+      ],
+      "key": "fpscap",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 4.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 3,
+      "name": "Gameplay Scale Mode",
+      "type": 0,
+      "description": "Toggles what scale the gameplay renders at. Resource intensive.",
+      "values": [
+        "Game Scale",
+        "Double Game Scale",
+        "Window Scale"
+      ],
+      "key": "fullscale",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 4,
+      "name": "Note Scroll Speed",
+      "type": 1.0,
+      "description": "Changes how fast notes move towards the judgement line.",
+      "values": [],
+      "key": "note_speed",
+      "scene": "",
+      "minimum": 1.0,
+      "maximum": 20.0,
+      "defaultValue": 5.0,
+      "increments": [
+        0.1,
+        1.0
+      ],
+      "decimals": 1.0,
+      "enforceRange": true
+    },
+    {
+      "id": 5,
+      "name": "Music Volume",
+      "type": 1.0,
+      "description": "Adjust the volume for songs in gameplay.",
+      "values": [],
+      "key": "music_volume",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 100.0,
+      "defaultValue": 100.0,
+      "increments": [
+        1.0,
+        5.0
+      ],
+      "decimals": 0,
+      "enforceRange": true
+    },
+    {
+      "id": 6,
+      "name": "BGM Volume",
+      "type": 1.0,
+      "description": "Adjust the volume for background music.",
+      "values": [],
+      "key": "bgm_volume",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 100.0,
+      "defaultValue": 100.0,
+      "increments": [
+        1.0,
+        5.0
+      ],
+      "decimals": 0,
+      "enforceRange": true
+    },
+    {
+      "id": 7,
+      "name": "Sound Effect Volume",
+      "type": 1.0,
+      "description": "Adjust the volume for sound effects.",
+      "values": [],
+      "key": "se_volume",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 100.0,
+      "defaultValue": 100.0,
+      "increments": [
+        1.0,
+        5.0
+      ],
+      "decimals": 0,
+      "enforceRange": true
+    },
+    {
+      "id": 8,
+      "name": "Background Particles",
+      "type": 0,
+      "description": "Toggles the intensity of particles in different menus.",
+      "values": [
+        "None",
+        "High (Default)",
+        "Moderate",
+        "Minimal"
+      ],
+      "key": "bgparticles",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 9,
+      "name": "Gameplay Glow Effect",
+      "type": 0,
+      "description": "During gameplay, particles in the background will have a glow.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "gameplay_glow",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 10,
+      "name": "Timing Calibration",
+      "type": 2.0,
+      "description": "Calibrate timing offsets. Only recommended for low-end setups.",
+      "values": [],
+      "key": "option_10",
+      "scene": "scene_calibration",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 11,
+      "name": "Timing Offset",
+      "type": 1.0,
+      "description": "Turn down if you're hitting too early, and up if too late.",
+      "values": [],
+      "key": "judge_offset",
+      "scene": "",
+      "minimum": -300.0,
+      "maximum": 300.0,
+      "defaultValue": 0,
+      "increments": [
+        1.0,
+        5.0
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 12,
+      "name": "Visual Offset",
+      "type": 1.0,
+      "description": "Adjusts the visual position of notes separate from their timing.",
+      "values": [],
+      "key": "visual_offset",
+      "scene": "",
+      "minimum": -300.0,
+      "maximum": 300.0,
+      "defaultValue": 0,
+      "increments": [
+        1.0,
+        5.0
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 13,
+      "name": "Gimmick Offset",
+      "type": 1.0,
+      "description": "Adjusts the timing of modifiers/gimmicks that appear.",
+      "values": [],
+      "key": "gimmick_offset",
+      "scene": "",
+      "minimum": -300.0,
+      "maximum": 300.0,
+      "defaultValue": 0,
+      "increments": [
+        1.0,
+        5.0
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 14,
+      "name": "Quick Restart",
+      "type": 0,
+      "description": "When enabled, pressing R restarts the song immediately.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "quick_restart",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 15,
+      "name": "Pause on Unfocus",
+      "type": 0,
+      "description": "During gameplay, the game will pause if the window loses focus.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "pause_unfocus",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 16,
+      "name": "Lane Beam Opacity",
+      "type": 1.0,
+      "description": "Changes the opacity of beams that appear in gameplay when pressing.",
+      "values": [],
+      "key": "lanebeamopacity",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 100.0,
+      "defaultValue": 50.0,
+      "increments": [
+        1.0,
+        25.0
+      ],
+      "decimals": 0,
+      "enforceRange": true
+    },
+    {
+      "id": 17,
+      "name": "Rating Display Type",
+      "type": 0,
+      "description": "Changes the way your rating number is displayed.",
+      "values": [
+        "Default",
+        "Legacy"
+      ],
+      "key": "ratingdisplaytype",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 18,
+      "name": "Note Sounds",
+      "type": 0,
+      "description": "Toggle different types of note sounds.",
+      "values": [
+        "No Sound",
+        "Type 1",
+        "Type 2",
+        "Type 3",
+        "Type 4"
+      ],
+      "key": "note_sounds",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 19,
+      "name": "Note Sound Volume",
+      "type": 1.0,
+      "description": "Adjust the volume for note sounds.",
+      "values": [],
+      "key": "hitsound_volume",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 100.0,
+      "defaultValue": 100.0,
+      "increments": [
+        1.0,
+        5.0
+      ],
+      "decimals": 0,
+      "enforceRange": true
+    },
+    {
+      "id": 20,
+      "name": "Note Sound on Hold Ticks",
+      "type": 0,
+      "description": "Toggle if note sounds should play on mid-hold combo gain.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "hitsound_ticks",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 21,
+      "name": "Top Number Display",
+      "type": 0,
+      "description": "Controls which value the combo counter displays.",
+      "values": [
+        "No Display",
+        "Combo",
+        "EX Score",
+        "Acc. Score",
+        "Max Score",
+        "Accuracy",
+        "X-Accuracy"
+      ],
+      "key": "minusscore",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 22,
+      "name": "Judgement Counter",
+      "type": 0,
+      "description": "Shows a count for each judgement during gameplay.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "judgement_counter",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 23,
+      "name": "Reduced Particles",
+      "type": 0,
+      "description": "Reduces note particles to improve performance.",
+      "values": [
+        "Normal",
+        "Reduced"
+      ],
+      "key": "particles",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 24,
+      "name": "FC/AC Indicator",
+      "type": 0,
+      "description": "Shows a symbol when a Full Combo or All Critical is being held.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "fcacindicator",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 25,
+      "name": "Early/Late Display",
+      "type": 0,
+      "description": "Shows text indicated if notes were hit early or late.",
+      "values": [
+        "Disabled",
+        "CRIT or Below",
+        "GREAT or Below"
+      ],
+      "key": "mod_earlyplus",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 2.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 26,
+      "name": "Judgement Display",
+      "type": 0,
+      "description": "Shows text or a graph indicating the last note judgement hit.",
+      "values": [
+        "None",
+        "Modern",
+        "Classic",
+        "Graph"
+      ],
+      "key": "mod_judgement",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 27,
+      "name": "Text Sound",
+      "type": 0,
+      "description": "Enables or disables the text sound in the story.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "textsfx",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 28,
+      "name": "Discord Rich Presence",
+      "type": 0,
+      "description": "Enables detailed play info on Discord profiles.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "richpresence",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 29,
+      "name": "Keyboard Configuration",
+      "type": 2.0,
+      "description": "Select to rebind keyboard control settings.",
+      "values": [],
+      "key": "option_29",
+      "scene": "scene_controlrebinding",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 30,
+      "name": "User Manual",
+      "type": 3.0,
+      "description": "Select to open the User Manual.",
+      "values": [],
+      "key": "option_30",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 31,
+      "name": "Autoplay",
+      "type": 0,
+      "description": "The song will play itself. Scores will not be saved.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "autoplay",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 32,
+      "name": "Content Warnings",
+      "type": 0,
+      "description": "Content warnings will appear in the story for potentially sensitive scenes.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "access_contentwarnings",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 33,
+      "name": "Currency Multiplier",
+      "type": 0,
+      "description": "Points/Battery gain will be increased to lower possible grinding.",
+      "values": [
+        "Disabled",
+        "2x",
+        "4x",
+        "8x"
+      ],
+      "key": "access_currencymultiplier",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 34,
+      "name": "Unlock All Modes",
+      "type": 0,
+      "description": "Menu options locked behind story completion will be force-unlocked.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "access_unlockallmodes",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 35,
+      "name": "Unlock Conditions",
+      "type": 0,
+      "description": "Unlock conditions for story progression will be reduced/disabled.",
+      "values": [
+        "Default",
+        "Easier",
+        "Bypass"
+      ],
+      "key": "access_unlockconditions",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 36,
+      "name": "Puzzle Hints",
+      "type": 0,
+      "description": "Enables the hint system for story puzzles.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "access_puzzlehints",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 37,
+      "name": "Unlock All Songs",
+      "type": 0,
+      "description": "Songs that have been out for some time will be auto-unlocked.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "access_unlockallsongs",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 38,
+      "name": "Change Title Screen",
+      "type": 0,
+      "description": "Changes the title screen.",
+      "values": [
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "End",
+        "Encore"
+      ],
+      "key": "titlescreen",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 6,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 39,
+      "name": "Legacy Judgements",
+      "type": 0,
+      "description": "Shows text indicating the last judgement at the bottom of the screen.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "text_judgements",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 40,
+      "name": "Score Pace Display",
+      "type": 0,
+      "description": "Shows text indicating the current accuracy rank.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "pacemaker",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 41,
+      "name": "Manage Save Backups",
+      "type": 3.0,
+      "description": "Load from/delete backups of your save file. ONLY USE THIS IF YOU ARE STUCK!",
+      "values": [],
+      "key": "option_41",
+      "scene": "scene_restore_menu",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 42,
+      "name": "Manage Achievements",
+      "type": 3.0,
+      "description": "Restore local achievements or revoke them.",
+      "values": [],
+      "key": "option_42",
+      "scene": "scene_manage_achievements",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 43,
+      "name": "Separate Dev Highscores",
+      "type": 0,
+      "description": "Uses a separate highscore table.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "separate_highscores",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 44,
+      "name": "Unlock Steam Achievements",
+      "type": 0,
+      "description": "Enables achievements to be unlocked on debug builds",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "unlock_achievements",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 45,
+      "name": "Steam Achievement Popup",
+      "type": 0,
+      "description": "Shows any achievements that have had their unlocks recently triggered.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "debug_achievements",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 46,
+      "name": "Note Spawning Threshold",
+      "type": 0,
+      "description": "Changes note spawn method. Higher will affect performance.",
+      "values": [
+        "Default",
+        "High",
+        "Low"
+      ],
+      "key": "legacy_pooling",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 47,
+      "name": "Flowchart Unlocks",
+      "type": 0,
+      "description": "On Story Mode, story nodes don't cost any Batteries.",
+      "values": [
+        "Normal",
+        "Story"
+      ],
+      "key": "flowchart_unlocks",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 48,
+      "name": "Assist Mode",
+      "type": 0,
+      "description": "Remove the challenge gauge from all boss song unlocks",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "assist_mode",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 49,
+      "name": "Text Font",
+      "type": 0,
+      "description": "Changes the font used to display text.",
+      "values": [
+        "Default",
+        "Monaco",
+        "Alternate"
+      ],
+      "key": "legacy_font",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 50,
+      "name": "Reset Story Progress",
+      "type": 3.0,
+      "description": "Reset your save file. Highscores will not be reset.",
+      "values": [],
+      "key": "option_50",
+      "scene": "scene_v5_savenotif_1",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 51,
+      "name": "Code Entry Screen",
+      "type": 3.0,
+      "description": "Enter a code here if you come across one.",
+      "values": [],
+      "key": "option_51",
+      "scene": "scene_codeentry",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 52,
+      "name": "Vertical Sync",
+      "type": 0,
+      "description": "Enables v-sync. May fix screen tearing.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "vsync",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 53,
+      "name": "Mirror Mode",
+      "type": 0,
+      "description": "Flips every note to its opposite lane.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "mirror",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 54,
+      "name": "Lagback Threshold",
+      "type": 1.0,
+      "description": "Adjusts how long a frame has to take for it to be considered a lagspike.",
+      "values": [],
+      "key": "lagback_threshold",
+      "scene": "",
+      "minimum": 34.0,
+      "maximum": 1000000,
+      "defaultValue": 100.0,
+      "increments": [
+        1.0,
+        5.0
+      ],
+      "decimals": 0,
+      "enforceRange": true
+    },
+    {
+      "id": 55,
+      "name": "Note Alignment",
+      "type": 0,
+      "description": "Changes which part of a note touches the judgement line on a perfect hit.",
+      "values": [
+        "Top",
+        "Bottom"
+      ],
+      "key": "note_alignment",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 56,
+      "name": "Hide Cursor",
+      "type": 0,
+      "description": "Hides the cursor during gameplay.",
+      "values": [
+        "Disabled",
+        "Enabled"
+      ],
+      "key": "hide_cursor",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 1.0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    },
+    {
+      "id": 57,
+      "name": "Audio Engine",
+      "type": 0,
+      "description": "Changes which audio engine is used during gameplay.",
+      "values": [
+        "Custom",
+        "Gamemaker"
+      ],
+      "key": "use_gamemaker_audio",
+      "scene": "",
+      "minimum": 0,
+      "maximum": 0,
+      "defaultValue": 0,
+      "increments": [
+        1,
+        5
+      ],
+      "decimals": 0,
+      "enforceRange": false
+    }
+  ]
+}

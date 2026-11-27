@@ -1,0 +1,110 @@
+{
+  "required": [
+    "Powerup24",
+    "_2024mainmenu",
+    "_2024results",
+    "_2024resultsleadin",
+    "arcade_results_loop",
+    "bgm_store_350",
+    "buzzer",
+    "music_credits_medley",
+    "notesnd_1",
+    "notesnd_2",
+    "notesnd_3",
+    "select",
+    "sfx_count1",
+    "sfx_count2",
+    "sfx_count3",
+    "sfx_failsong",
+    "sfx_note_hit",
+    "sfx_songsel_beginsong",
+    "sfx_songsel_cursor",
+    "sfx_songsel_cursorOLD",
+    "sfx_songsel_diff",
+    "sfx_songsel_keys",
+    "sfx_songsel_select",
+    "sfx_songsel_selectOLD",
+    "sfx_songsel_sweep",
+    "sfx_startsong_2024",
+    "sfx_view_log",
+    "sfx_wc_ready",
+    "sfx_wc_unready",
+    "sysmusic_cyberpunks_login",
+    "sysmusic_green_menu",
+    "weh1",
+    "weh2",
+    "weh3",
+    "weh4",
+    "worldcrosshalfpipe_muted",
+    "worldcrosshalfpipe_real"
+  ],
+  "callSites": {
+    "OriginalCharacters.cs": [
+      "select",
+      "sfx_songsel_cursor"
+    ],
+    "OriginalCourses.cs": [
+      "_2024results",
+      "_2024resultsleadin",
+      "sfx_failsong",
+      "sfx_songsel_beginsong",
+      "sfx_songsel_cursor",
+      "sfx_songsel_select"
+    ],
+    "OriginalMainMenu.cs": [
+      "select"
+    ],
+    "OriginalProfile.cs": [
+      "select",
+      "sfx_songsel_cursor"
+    ],
+    "OriginalResults.cs": [
+      "_2024resultsleadin",
+      "sfx_songsel_beginsong"
+    ],
+    "OriginalShop.cs": [
+      "Powerup24",
+      "bgm_store_350",
+      "buzzer",
+      "sfx_songsel_cursor",
+      "sfx_songsel_select",
+      "sfx_songsel_sweep",
+      "sfx_view_log",
+      "weh1",
+      "weh2",
+      "weh3",
+      "weh4"
+    ],
+    "OriginalSoundscan.cs": [
+      "sysmusic_cyberpunks_login"
+    ],
+    "OriginalWorldcross.cs": [
+      "sfx_songsel_cursor",
+      "sfx_songsel_diff",
+      "sfx_songsel_select",
+      "sfx_wc_ready",
+      "sfx_wc_unready",
+      "worldcrosshalfpipe_muted",
+      "worldcrosshalfpipe_real"
+    ]
+  },
+  "serializedClips": [
+    "_2024mainmenu",
+    "buzzer",
+    "music_credits_medley",
+    "notesnd_1",
+    "notesnd_2",
+    "notesnd_3",
+    "sfx_note_hit",
+    "sfx_songsel_beginsong",
+    "sfx_songsel_cursor",
+    "sfx_songsel_cursorOLD",
+    "sfx_songsel_keys",
+    "sfx_songsel_selectOLD",
+    "sfx_startsong_2024",
+    "sysmusic_green_menu"
+  ],
+  "installed": 167,
+  "missing": [],
+  "launchedGame": false
+}

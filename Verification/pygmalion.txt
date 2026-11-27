@@ -1,0 +1,1 @@
+PASS: four difficulties, full autoplay scoring, effects, seven lanes in both scrolling directions.

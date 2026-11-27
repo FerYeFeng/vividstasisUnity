@@ -1,0 +1,84 @@
+{
+  "sprites": [
+    {
+      "name": "sp_2023res_coursesummarywindow",
+      "width": 104,
+      "height": 127,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_challengegauge_inner",
+      "width": 12,
+      "height": 100,
+      "x": 0,
+      "y": 100,
+      "count": 6
+    },
+    {
+      "name": "sp_challengegauge_outer",
+      "width": 16,
+      "height": 104,
+      "x": 0,
+      "y": 0,
+      "count": 6
+    },
+    {
+      "name": "sp_challengegauge_types",
+      "width": 9,
+      "height": 65,
+      "x": 1,
+      "y": 4,
+      "count": 20
+    },
+    {
+      "name": "sp_courseselect_course_locked",
+      "width": 200,
+      "height": 47,
+      "x": 0,
+      "y": 0,
+      "count": 2
+    },
+    {
+      "name": "sp_courseselect_course",
+      "width": 200,
+      "height": 47,
+      "x": 0,
+      "y": 0,
+      "count": 2
+    },
+    {
+      "name": "sp_courseselect_top",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_lifedepleted_tint",
+      "width": 320,
+      "height": 180,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_lifedepleted",
+      "width": 171,
+      "height": 18,
+      "x": 85,
+      "y": 9,
+      "count": 1
+    },
+    {
+      "name": "sp_raingrad",
+      "width": 3024,
+      "height": 144,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    }
+  ]
+}

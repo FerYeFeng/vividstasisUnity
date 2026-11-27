@@ -1,0 +1,14 @@
+[
+  {
+    "name": "o_achievement",
+    "sprite": null
+  },
+  {
+    "name": "o_statprofile",
+    "sprite": "sp_statprofile"
+  },
+  {
+    "name": "o_title",
+    "sprite": "sp_title"
+  }
+]

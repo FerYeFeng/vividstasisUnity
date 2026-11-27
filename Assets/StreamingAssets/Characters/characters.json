@@ -1,0 +1,213 @@
+{
+  "portraits": [
+    {
+      "name": "Saturday",
+      "subtype": "Fullbody",
+      "border": 0,
+      "description": "The protagonist. She lives on Tanegashima with her friends Allison and Kotomi, and spends her time watching anime and listening to really fast music.",
+      "sprite": "satfull",
+      "key": "satfull"
+    },
+    {
+      "name": "Saturday",
+      "subtype": "Portrait",
+      "border": 0,
+      "description": "Saturday's usual outfit as she appears in the story. With a very light dress and a comfy overcoat, she can switch depending on the temperature at the drop of a hat.",
+      "sprite": "satport",
+      "key": "satport"
+    },
+    {
+      "name": "Saturday",
+      "subtype": "Future",
+      "border": 0,
+      "description": "Saturday's redux outfit after Chapter 4. A little more whole now, she's well-equipped for the winter climate and ready to end the story once and for all.",
+      "sprite": "satfuture",
+      "key": "satfuture"
+    },
+    {
+      "name": "Saturday",
+      "subtype": "Dualized",
+      "border": 0,
+      "description": "A custom outfit for DUALIZED ASCENSIA '24, a vivid/stasis tournament. Boasting a frilly skirt and her signature goggles, she's ready to bring the energy!",
+      "sprite": "satda24",
+      "key": "satda24"
+    },
+    {
+      "name": "Saturday",
+      "subtype": "NEODITRONIX",
+      "border": 0,
+      "description": "",
+      "sprite": "satshiro",
+      "key": "satshiro"
+    },
+    {
+      "name": "Allison",
+      "subtype": "Fullbody",
+      "border": 1,
+      "description": "The best friend. She has a very (un-)subtle crush on Saturday, and spends most of her time keeping Saturday from getting herself hurt with her recklessness.",
+      "sprite": "allifull",
+      "key": "allifull"
+    },
+    {
+      "name": "Allison",
+      "subtype": "Portrait",
+      "border": 1,
+      "description": "Allison's usual outfit as she appears in the story. Despite growing up in Canada, she's well-adjusted to the humid climate of Japan, so she wears a hoodie all year.",
+      "sprite": "alliport",
+      "key": "alliport"
+    },
+    {
+      "name": "Allison",
+      "subtype": "Dualized",
+      "border": 1,
+      "description": "A custom outfit for DA'24. Throwing her more reserved personality aside briefly, she embraces a cat-like appearance to support Saturday's energy.",
+      "sprite": "allida24",
+      "key": "allida24"
+    },
+    {
+      "name": "Allison",
+      "subtype": "Guardian",
+      "border": 1,
+      "description": "A protector reborn, Allison embraces that her boundaries and her love are a part of her, and will put everything on the line to protect that which she holds dear.",
+      "sprite": "alliguard",
+      "key": "alliguard"
+    },
+    {
+      "name": "Kotomi",
+      "subtype": "Fullbody",
+      "border": 2,
+      "description": "The third wheel. Kotomi has known Saturday and Allison for years and often times acts as the middle-ground between Saturday and Allison's energies.",
+      "sprite": "kotfull",
+      "key": "kotfull"
+    },
+    {
+      "name": "Kotomi",
+      "subtype": "Portrait",
+      "border": 2,
+      "description": "Kotomi's usual outfit. Being the most athletic of the main three friends, she often times rocks a sports jacket and athletic top and pants.",
+      "sprite": "kotport",
+      "key": "kotport"
+    },
+    {
+      "name": "Eri",
+      "subtype": "Portrait",
+      "border": 3,
+      "description": "Kotomi's sister. Despite her young age, she somehow ended up as a detective intern. She often times sees Saturday as immature and overly emotive.",
+      "sprite": "eriport",
+      "key": "eriport"
+    },
+    {
+      "name": "Eri",
+      "subtype": "Witch",
+      "border": 3,
+      "description": "",
+      "sprite": "eriwitch",
+      "key": "eriwitch"
+    },
+    {
+      "name": "Chiyo",
+      "subtype": "Portrait",
+      "border": 4,
+      "description": "A long-time friend of the Tasogares. Chiyo often sports the same outfit during the cold of winter. Her skirt and light top make her appear younger than she is.",
+      "sprite": "chiyoport",
+      "key": "chiyoport"
+    },
+    {
+      "name": "Dawn",
+      "subtype": "Fullbody",
+      "border": 5,
+      "description": "The Liberator. She battles with Tsuki over thousands of cycles to try to show Saturday that she needs to overcome her trauma to escape the Duskbreaker.",
+      "sprite": "dawnfull",
+      "key": "dawnfull"
+    },
+    {
+      "name": "Dawn",
+      "subtype": "Portrait",
+      "border": 5,
+      "description": "Dawn's outfit. Being so goal-focused, she doesn't feel the need to wear anything fancy, so she chose something practical for all kinds of weather.",
+      "sprite": "dawnport",
+      "key": "dawnport"
+    },
+    {
+      "name": "Dawn",
+      "subtype": "Summer",
+      "border": 5,
+      "description": "A summer outfit for Dawn. In another world, she might have been able to enjoy her time in Layer 0 more. This is a peek into what that might have looked like.",
+      "sprite": "dawnsummer",
+      "key": "dawnsummer"
+    },
+    {
+      "name": "Tsuki",
+      "subtype": "Fullbody",
+      "border": 6,
+      "description": "The Worldkeeper. She battles with Dawn over thousands of cycles to try to keep Saturday happy in the simulation created by the Duskbreaker.",
+      "sprite": "tsukifull",
+      "key": "tsukifull"
+    },
+    {
+      "name": "Tsuki",
+      "subtype": "Portrait",
+      "border": 6,
+      "description": "Tsuki's outfit. When forming, she chose an outfit that combines what the real Tsuki might have looked like at 23, and Saturday's own fashion sense.",
+      "sprite": "tsukiport",
+      "key": "tsukiport"
+    },
+    {
+      "name": "Tsuki",
+      "subtype": "Summer",
+      "border": 6,
+      "description": "A summer outfit for Tsuki. In contrast to her complicated normal outfit, she dons a lighter dress to allow her to enjoy some sun more easily.",
+      "sprite": "tsukisummer",
+      "key": "tsukisummer"
+    },
+    {
+      "name": "Storyteller",
+      "subtype": "Portrait",
+      "border": 7,
+      "description": "The storyteller. When originally formed, she appeared more colorful, but lost her color over time as she spent years waiting in Betweenspace Layer 2.",
+      "sprite": "storytellerport",
+      "key": "storytellerport"
+    },
+    {
+      "name": "Sat / Alli",
+      "subtype": "Trading Card",
+      "border": 8,
+      "description": "A trading card depicting a young woman and her partner. They seem to have been through a lot, but are happy to have made it out the other end.",
+      "sprite": "satalliea",
+      "key": "satalliea"
+    },
+    {
+      "name": "Eri / Chiyo",
+      "subtype": "Trading Card",
+      "border": 9,
+      "description": "A trading card depicting a dynamic duo of a detective and an engineer. They seem like good friends, but who knows what happens when the lights go out...?",
+      "sprite": "erichiyoea",
+      "key": "erichiyoea"
+    },
+    {
+      "name": "Tsuki / Dawn",
+      "subtype": "Trading Card",
+      "border": 10,
+      "description": "A trading card depicting fight and flight personified. A great duel now over, they reluctantly support each other in helping make life a little easier.",
+      "sprite": "tsukidawnea",
+      "key": "tsukidawnea"
+    },
+    {
+      "name": "Kanshi / Aoi",
+      "subtype": "Trading Card",
+      "border": 11,
+      "description": "A trading card depicting an amnesiac girl and her rescuer. They're trying to find out the girl's past, but a series of events might throw a wrench into that soon...",
+      "sprite": "kanshiaoiea",
+      "key": "kanshiaoiea"
+    },
+    {
+      "name": "Akina Choraku",
+      "subtype": "Fullbody",
+      "border": 12,
+      "description": "",
+      "sprite": "akina",
+      "key": "akina"
+    }
+  ],
+  "source": "menuports.vsd"
+}

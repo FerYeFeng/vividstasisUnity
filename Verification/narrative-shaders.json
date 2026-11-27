@@ -1,0 +1,17 @@
+[
+  "_filter_colourise_shader",
+  "_filter_contrast_shader",
+  "_filter_edgedetect_shader",
+  "_filter_heathaze_shader",
+  "sh_OLDTVFilter_Bleeding",
+  "sh_OLDTVFilter_Chromatic",
+  "sh_OLDTVFilter_Composite",
+  "sh_OLDTVFilter_Noise",
+  "sh_OLDTVFilter_Scanline",
+  "sh_OLDTVFilter_Television",
+  "sh_OLDTVFilter_Tube",
+  "shader_00_sine",
+  "shader_optimized_glow",
+  "shader_supernova_main",
+  "shader_unraveling_main"
+]

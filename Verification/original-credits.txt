@@ -1,0 +1,3 @@
+PASS: original make_credits and get_ver_num scripts,
+592 expanded source entries, height 14561, no missing calls/assets.
+Credits length derives from original music; narrative ending variants remain unported.

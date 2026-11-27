@@ -1,0 +1,35 @@
+{
+  "name": "scene_newstore",
+  "layers": [
+    {
+      "name": "Instances",
+      "depth": 0,
+      "x": 0.0,
+      "y": 0.0,
+      "hspeed": 0.0,
+      "vspeed": 0.0,
+      "sprite": null,
+      "color": null
+    },
+    {
+      "name": "Backgrounds_1",
+      "depth": 100,
+      "x": 0.0,
+      "y": 0.0,
+      "hspeed": 0.0,
+      "vspeed": -1.0,
+      "sprite": "sp_newstore_checker",
+      "color": 4294967295
+    },
+    {
+      "name": "Background",
+      "depth": 200,
+      "x": 0.0,
+      "y": 0.0,
+      "hspeed": 0.0,
+      "vspeed": 0.0,
+      "sprite": "sp_newstore_gradient2",
+      "color": 4294933248
+    }
+  ]
+}

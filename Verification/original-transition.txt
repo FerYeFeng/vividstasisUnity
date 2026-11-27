@@ -1,0 +1,3 @@
+PASS: serialized assets, 8 drapes, source tween chain and positions, 10 keyframe renders.
+Authority: o_transitionsong Create/Alarm_0, o_transitionletter Draw_64, o_transitionjacket Draw_64.
+Does not prove pixel equivalence. Special drapes, obscured jackets, course and level reveal remain unported.

@@ -1,0 +1,48 @@
+{
+  "songs": 55,
+  "outfits": 25,
+  "spriteSets": 42,
+  "scenes": [
+    {
+      "scene": "Courses.unity",
+      "objects": 2587,
+      "bindingsAssigned": true
+    },
+    {
+      "scene": "Credits.unity",
+      "objects": 2587,
+      "bindingsAssigned": true
+    },
+    {
+      "scene": "Gameplay.unity",
+      "objects": 2587,
+      "bindingsAssigned": true
+    },
+    {
+      "scene": "Main.unity",
+      "objects": 2587,
+      "bindingsAssigned": true
+    },
+    {
+      "scene": "MainMenu.unity",
+      "objects": 2587,
+      "bindingsAssigned": true
+    },
+    {
+      "scene": "SongSelect.unity",
+      "objects": 2587,
+      "bindingsAssigned": true
+    },
+    {
+      "scene": "SongShop.unity",
+      "objects": 2587,
+      "bindingsAssigned": true
+    },
+    {
+      "scene": "Worldcross.unity",
+      "objects": 2587,
+      "bindingsAssigned": true
+    }
+  ],
+  "launchedGame": false
+}

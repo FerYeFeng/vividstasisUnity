@@ -1,0 +1,1 @@
+PASS: 58 Chinese/Japanese option names and descriptions covered by immutable 10px bitmap fonts; binary glyph pixels; 36 source solid background layers restored; standard gameplay background is opaque black at original depth 1000. No game or Unity instance was started. Runtime rendering after these changes has not been tested.

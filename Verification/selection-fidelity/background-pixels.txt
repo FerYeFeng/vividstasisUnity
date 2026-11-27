@@ -1,0 +1,1 @@
+Mean source/filter pixel difference: 17.424068287037

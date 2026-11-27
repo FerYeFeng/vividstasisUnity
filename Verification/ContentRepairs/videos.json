@@ -1,0 +1,319 @@
+{
+    "results": [
+        {
+            "file": "150_TITLES.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1920,
+            "height": 1080,
+            "duration": 10.026683807373047,
+            "decodedFrame": 300
+        },
+        {
+            "file": "200_CH2END.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 21.521499633789064,
+            "decodedFrame": 322
+        },
+        {
+            "file": "200_CH2TITLE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 29.52950096130371,
+            "decodedFrame": 442
+        },
+        {
+            "file": "200_TITLEBGLOOP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 53.186466217041019,
+            "decodedFrame": 797
+        },
+        {
+            "file": "220_CH3TITLE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 18.21820068359375,
+            "decodedFrame": 273
+        },
+        {
+            "file": "300_CH3OPN.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 38.33829879760742,
+            "decodedFrame": 574
+        },
+        {
+            "file": "300_CH4TITLE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 24.524499893188478,
+            "decodedFrame": 367
+        },
+        {
+            "file": "330_CH5TITLE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 41.1411018371582,
+            "decodedFrame": 616
+        },
+        {
+            "file": "430_ENDTITLE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 34.400001525878909,
+            "decodedFrame": 516
+        },
+        {
+            "file": "433_ENCORETITLE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1920,
+            "height": 1080,
+            "duration": 17.299999237060548,
+            "decodedFrame": 259
+        },
+        {
+            "file": "C1B_PY_LOOP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 640,
+            "height": 360,
+            "duration": 12.212200164794922,
+            "decodedFrame": 183
+        },
+        {
+            "file": "C1B_PY_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 20.653966903686525,
+            "decodedFrame": 309
+        },
+        {
+            "file": "C2B_US_MIDSONG.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 320,
+            "height": 180,
+            "duration": 10.0,
+            "decodedFrame": 120
+        },
+        {
+            "file": "C2B_US_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 25.8257999420166,
+            "decodedFrame": 387
+        },
+        {
+            "file": "C2B_VS_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 45.278568267822269,
+            "decodedFrame": 678
+        },
+        {
+            "file": "C3B_LW_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 26.726699829101564,
+            "decodedFrame": 400
+        },
+        {
+            "file": "C3B_SN_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 64.26419830322266,
+            "decodedFrame": 963
+        },
+        {
+            "file": "C4B_LB_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 32.832801818847659,
+            "decodedFrame": 492
+        },
+        {
+            "file": "C5B_BT_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 30.030000686645509,
+            "decodedFrame": 450
+        },
+        {
+            "file": "C5B_FB_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1920,
+            "height": 1080,
+            "duration": 33.66666793823242,
+            "decodedFrame": 1010
+        },
+        {
+            "file": "C5B_FB_OP2.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 93.99390411376953,
+            "decodedFrame": 1408
+        },
+        {
+            "file": "C5B_TP_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 33.066368103027347,
+            "decodedFrame": 495
+        },
+        {
+            "file": "C5B_UA_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 38.733333587646487,
+            "decodedFrame": 1162
+        },
+        {
+            "file": "CA_EV_OP.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1920,
+            "height": 1080,
+            "duration": 32.46666717529297,
+            "decodedFrame": 974
+        },
+        {
+            "file": "FTARC_INTRO.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 26.62660026550293,
+            "decodedFrame": 399
+        },
+        {
+            "file": "MY_ACE_MOVIE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 320,
+            "height": 180,
+            "duration": 40.29999923706055,
+            "decodedFrame": 1209
+        },
+        {
+            "file": "MY_GAY_MOVIE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 320,
+            "height": 180,
+            "duration": 32.9996337890625,
+            "decodedFrame": 989
+        },
+        {
+            "file": "MY_TRANS_MOVIE.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 320,
+            "height": 180,
+            "duration": 23.45676612854004,
+            "decodedFrame": 351
+        },
+        {
+            "file": "hajititles20.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1920,
+            "height": 1080,
+            "duration": 11.611599922180176,
+            "decodedFrame": 348
+        },
+        {
+            "file": "hajititles23.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1920,
+            "height": 1080,
+            "duration": 10.043366432189942,
+            "decodedFrame": 301
+        },
+        {
+            "file": "secondreport.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 52.052001953125,
+            "decodedFrame": 1560
+        },
+        {
+            "file": "storylock.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 640,
+            "height": 360,
+            "duration": 8.208200454711914,
+            "decodedFrame": 123
+        },
+        {
+            "file": "testvideo-24.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 34.968265533447269,
+            "decodedFrame": 524
+        },
+        {
+            "file": "testvideo-264.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 5.0,
+            "decodedFrame": 60
+        },
+        {
+            "file": "testvideo.mp4",
+            "status": "pass",
+            "error": "",
+            "width": 1280,
+            "height": 720,
+            "duration": 5.0,
+            "decodedFrame": 60
+        }
+    ]
+}

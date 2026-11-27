@@ -1,0 +1,189 @@
+pre-initializing setup phase
+preparing uniform011.create
+preparing uniform011.step
+preparing uniform011.destroy
+preparing uniform011.cleanup
+preparing uniform011.draw
+preparing uniform011.userevent0
+preparing 1028.create
+preparing 1028.step
+preparing 1028.endstep
+preparing 1028.alarm0
+preparing 1028.alarm1
+preparing 1028.asynchttp
+preparing 1028.draw
+preparing 1028.network
+preparing 1028.merge
+preparing 1028.xor
+preparing 1028.errordetection
+preparing 1028.errorprotection
+preparing stargazer.create
+preparing stargazer.destroy
+preparing stargazer.step
+preparing stargazer.endstep
+preparing stargazer.network
+preparing stargazer.userevent7
+preparing 004.create
+preparing 004.step
+preparing 004.cleanup
+preparing 004.endstep
+preparing 004.asyncsocial
+preparing 004.merge
+preparing 004.watch
+preparing 004.assetloader
+activating instance uniform011
+activating instance 1028
+activating instance stargazer
+activating instance 004
+spawning instance obj_resource_loader
+script call load_resources
+scenetransfer scene_mainmenu
+preparing o_2024boot.create
+preparing o_2024boot.step
+preparing o_2024boot.alarm0
+activating instance o_2024boot
+begin setup phase
+script call uniform011.romload
+fetching romsize
+romsize get wl1
+returned 896216325846726 bytes
+match "storyteller"
+romsize get wl2
+returned 911978924542522 bytes
+match "protagonist"
+wavelength 1 processing
+processed return value
+wavelength 2 processing
+processed return value
+grant uniform011 superuser
+script call uniform011.authorize
+credentials authorization required
+userkey authenticated
+passkey authenticated
+user "setsukit" pass "soleil" verified
+analyzing wavelength common bytepoints
+returned 0x18088abe
+returned 0x1a582ad9
+returned 0x1aaa5d2c
+returned 0x1d8eba74
+returned 0x1e7ffeda
+returned 0x1f24a7a6
+returned 0x209d5fe9
+returned 0x24223977
+returned 0x368c6ed2
+returned 0x36fa274f
+returned 0x3e083d15
+returned 0x3e89d928
+returned 0x3f3f8033
+returned 0x441aaffd
+returned 0x4635186f
+returned 0x476762eb
+returned 0x47a7098d
+returned 0x47f78823
+returned 0x4dc5d2f9
+returned 0x4e6c9cbb
+returned 0x4f3f4e8a
+returned 0x4f600f31
+returned 0x575104ee
+returned 0x60cd73d3
+returned 0x61334c90
+returned 0x64029767
+returned 0x64fbdaaf
+returned 0x673ffb44
+returned 0x6b638d8b
+returned 0x6c5a339e
+returned 0x6e371a69
+returned 0x72820a63
+returned 0x7c7f281a
+returned 0x7eabfac6
+returned 0x84858e7f
+returned 0x8925cd62
+returned 0x8aaa3541
+returned 0x8b5f1baa
+returned 0x8e3e0b49
+returned 0x8fd02413
+returned 0x92dbd59b
+returned 0x9353fc81
+returned 0x97f6c204
+returned 0x9afbd411
+returned 0x9b33f6a8
+returned 0x9d841fe0
+returned 0xa27a10ba
+returned 0xa3e11eeb
+returned 0xa5095e77
+returned 0xa5e8e5df
+returned 0xa9cbf250
+returned 0xaa6cef61
+returned 0xb423e20f
+returned 0xb6d49795
+returned 0xbcd487ba
+returned 0xca0c9abb
+returned 0xd725692a
+returned 0xdbd42678
+returned 0xde914940
+returned 0xe8533ba2
+returned 0xe8765693
+returned 0xe950092e
+returned 0xeb422306
+returned 0xebcb922d
+returned 0xef0ca811
+returned 0xef56d4eb
+match return 66 (1darray)
+aligning bytepoint matches
+alignment 7.69%
+alignment 15.38%
+alignment 23.08%
+alignment 30.77%
+alignment 38.46%
+alignment 46.15%
+alignment 53.85%
+alignment 61.54%
+alignment 69.23%
+alignment 76.92%
+alignment 84.62%
+alignment 92.31%
+bytepoint match alignment complete
+script call 1028.edep.monitor
+beginning ed/ep monitoring
+ed/ep authentication required
+userkey authenticated
+passkey authenticated
+user "setsukit" pass "soleil" verified
+script call 1028.adaptiveverify
+verifying adaptive framework
+verification 6.26%
+verification 12.52%
+verification 18.78%
+verification 25.04%
+verification 31.30%
+verification 37.56%
+verification 43.82%
+verification 50.08%
+verification 56.34%
+verification 62.60%
+verification 68.86%
+verification 75.12%
+verification 81.38%
+verification 87.64%
+verification 93.90%
+adaptive framework successfully verified
+match headerdata wl1 0x2fc5d678
+match headerdata wl2 0x7db5119a
+match verified
+preparing to begin merge process
+verifying logic gate xor
+verifying logic gate xnor
+verifying logic gate or
+verifying logic gate and
+script call uniform011.beginwlmerge
+beginning wavelength merge
+ed/ep monitor wl1 set
+ed/ep monitor wl2 set
+accepted prerequisites
+final credential verification
+userkey authenticated
+passkey authenticated
+user "setsukit" pass "soleil" verified
+transferring to merge process
+transfer complete
+beginning merge...

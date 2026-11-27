@@ -1,0 +1,3704 @@
+{
+  "nodes": [
+    {
+      "name": "Soundscan",
+      "parent": "@root",
+      "kind": "mask",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "pivotX": 0,
+      "pivotY": 1,
+      "active": false
+    },
+    {
+      "name": "SoundscanBackground",
+      "parent": "Soundscan",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMaps",
+      "parent": "Soundscan",
+      "kind": "group",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapContent",
+      "parent": "SoundscanMaps",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMap0",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 75,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage0",
+      "parent": "SoundscanMap0",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName0",
+      "parent": "SoundscanMap0",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress0",
+      "parent": "SoundscanMap0",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton0",
+      "parent": "SoundscanMap0",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap1",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 105,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage1",
+      "parent": "SoundscanMap1",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName1",
+      "parent": "SoundscanMap1",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress1",
+      "parent": "SoundscanMap1",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton1",
+      "parent": "SoundscanMap1",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap2",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 135,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage2",
+      "parent": "SoundscanMap2",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName2",
+      "parent": "SoundscanMap2",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress2",
+      "parent": "SoundscanMap2",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton2",
+      "parent": "SoundscanMap2",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap3",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 165,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage3",
+      "parent": "SoundscanMap3",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName3",
+      "parent": "SoundscanMap3",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress3",
+      "parent": "SoundscanMap3",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton3",
+      "parent": "SoundscanMap3",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap4",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 195,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage4",
+      "parent": "SoundscanMap4",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName4",
+      "parent": "SoundscanMap4",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress4",
+      "parent": "SoundscanMap4",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton4",
+      "parent": "SoundscanMap4",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap5",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 225,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage5",
+      "parent": "SoundscanMap5",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName5",
+      "parent": "SoundscanMap5",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress5",
+      "parent": "SoundscanMap5",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton5",
+      "parent": "SoundscanMap5",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap6",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 255,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage6",
+      "parent": "SoundscanMap6",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName6",
+      "parent": "SoundscanMap6",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress6",
+      "parent": "SoundscanMap6",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton6",
+      "parent": "SoundscanMap6",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap7",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 285,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage7",
+      "parent": "SoundscanMap7",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName7",
+      "parent": "SoundscanMap7",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress7",
+      "parent": "SoundscanMap7",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton7",
+      "parent": "SoundscanMap7",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap8",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 315,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage8",
+      "parent": "SoundscanMap8",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName8",
+      "parent": "SoundscanMap8",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress8",
+      "parent": "SoundscanMap8",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton8",
+      "parent": "SoundscanMap8",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap9",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 345,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage9",
+      "parent": "SoundscanMap9",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName9",
+      "parent": "SoundscanMap9",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress9",
+      "parent": "SoundscanMap9",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton9",
+      "parent": "SoundscanMap9",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap10",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 375,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage10",
+      "parent": "SoundscanMap10",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName10",
+      "parent": "SoundscanMap10",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress10",
+      "parent": "SoundscanMap10",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton10",
+      "parent": "SoundscanMap10",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap11",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 405,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage11",
+      "parent": "SoundscanMap11",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName11",
+      "parent": "SoundscanMap11",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress11",
+      "parent": "SoundscanMap11",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton11",
+      "parent": "SoundscanMap11",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap12",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 435,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage12",
+      "parent": "SoundscanMap12",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName12",
+      "parent": "SoundscanMap12",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress12",
+      "parent": "SoundscanMap12",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton12",
+      "parent": "SoundscanMap12",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap13",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 465,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage13",
+      "parent": "SoundscanMap13",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName13",
+      "parent": "SoundscanMap13",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress13",
+      "parent": "SoundscanMap13",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton13",
+      "parent": "SoundscanMap13",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap14",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 495,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage14",
+      "parent": "SoundscanMap14",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName14",
+      "parent": "SoundscanMap14",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress14",
+      "parent": "SoundscanMap14",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton14",
+      "parent": "SoundscanMap14",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap15",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 525,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage15",
+      "parent": "SoundscanMap15",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName15",
+      "parent": "SoundscanMap15",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress15",
+      "parent": "SoundscanMap15",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton15",
+      "parent": "SoundscanMap15",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap16",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 555,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage16",
+      "parent": "SoundscanMap16",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName16",
+      "parent": "SoundscanMap16",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress16",
+      "parent": "SoundscanMap16",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton16",
+      "parent": "SoundscanMap16",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap17",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 585,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage17",
+      "parent": "SoundscanMap17",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_map",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapName17",
+      "parent": "SoundscanMap17",
+      "kind": "text",
+      "x": 4,
+      "y": 4,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMapProgress17",
+      "parent": "SoundscanMap17",
+      "kind": "text",
+      "x": 4,
+      "y": 17,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 0
+    },
+    {
+      "name": "SoundscanMapButton17",
+      "parent": "SoundscanMap17",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap18",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 615,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage18",
+      "parent": "SoundscanMap18",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_fakemap",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanMapProgress18",
+      "parent": "SoundscanMap18",
+      "kind": "text",
+      "x": 4,
+      "y": 16,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "SoundscanMapButton18",
+      "parent": "SoundscanMap18",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap19",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 645,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage19",
+      "parent": "SoundscanMap19",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_fakemap",
+      "frame": 1
+    },
+    {
+      "name": "SoundscanMapProgress19",
+      "parent": "SoundscanMap19",
+      "kind": "text",
+      "x": 4,
+      "y": 16,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "SoundscanMapButton19",
+      "parent": "SoundscanMap19",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap20",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 675,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage20",
+      "parent": "SoundscanMap20",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_fakemap",
+      "frame": 2
+    },
+    {
+      "name": "SoundscanMapProgress20",
+      "parent": "SoundscanMap20",
+      "kind": "text",
+      "x": 4,
+      "y": 16,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "SoundscanMapButton20",
+      "parent": "SoundscanMap20",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMap21",
+      "parent": "SoundscanMapContent",
+      "kind": "node",
+      "x": 5,
+      "y": 705,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanMapImage21",
+      "parent": "SoundscanMap21",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_fakemap",
+      "frame": 3
+    },
+    {
+      "name": "SoundscanMapProgress21",
+      "parent": "SoundscanMap21",
+      "kind": "text",
+      "x": 4,
+      "y": 16,
+      "width": 154,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "SoundscanMapButton21",
+      "parent": "SoundscanMap21",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 162,
+      "height": 29,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanInfo",
+      "parent": "SoundscanMaps",
+      "kind": "node",
+      "x": 172,
+      "y": 5,
+      "width": 143,
+      "height": 170,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanInfoPanel",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 143,
+      "height": 170,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_infopanel",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanInfoTitle",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 3,
+      "y": 8,
+      "width": 137,
+      "height": 16,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanInfoDescription",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 3,
+      "y": 29,
+      "width": 137,
+      "height": 92,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "SoundscanRewardIcon0",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 43,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName0",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 43,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount0",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 43,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon1",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 53,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName1",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 53,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount1",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 53,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon2",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 63,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName2",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 63,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount2",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 63,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon3",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 73,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName3",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 73,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount3",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 73,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon4",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 83,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName4",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 83,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount4",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 83,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon5",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 93,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName5",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 93,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount5",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 93,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon6",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 103,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName6",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 103,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount6",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 103,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon7",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 113,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName7",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 113,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount7",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 113,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon8",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 123,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName8",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 123,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount8",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 123,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRewardIcon9",
+      "parent": "SoundscanInfo",
+      "kind": "raw",
+      "x": 7,
+      "y": 133,
+      "width": 7,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_type_icons",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRewardName9",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 18,
+      "y": 133,
+      "width": 94,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRewardCount9",
+      "parent": "SoundscanInfo",
+      "kind": "text",
+      "x": 111,
+      "y": 133,
+      "width": 25,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "SoundscanRoutes",
+      "parent": "Soundscan",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "pivotX": 0,
+      "pivotY": 1,
+      "active": false
+    },
+    {
+      "name": "SoundscanRouteContent",
+      "parent": "SoundscanRoutes",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanRouteDifficulty",
+      "parent": "SoundscanRouteContent",
+      "kind": "raw",
+      "x": 66,
+      "y": 3,
+      "width": 68,
+      "height": 23,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_pyro_difficultysel",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanPreviousDifficulty",
+      "parent": "SoundscanRouteContent",
+      "kind": "button",
+      "x": 66,
+      "y": 3,
+      "width": 14,
+      "height": 23,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanNextDifficulty",
+      "parent": "SoundscanRouteContent",
+      "kind": "button",
+      "x": 120,
+      "y": 3,
+      "width": 14,
+      "height": 23,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanReroll",
+      "parent": "SoundscanRouteContent",
+      "kind": "button",
+      "x": 135,
+      "y": 8,
+      "width": 176,
+      "height": 12,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanTickets",
+      "parent": "SoundscanReroll",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 176,
+      "height": 12,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "SoundscanRoute0",
+      "parent": "SoundscanRouteContent",
+      "kind": "button",
+      "x": 23,
+      "y": 29,
+      "width": 90,
+      "height": 120,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanRouteJacket0",
+      "parent": "SoundscanRoute0",
+      "kind": "raw",
+      "x": 2,
+      "y": 2,
+      "width": 86,
+      "height": 116,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanRouteHeader0",
+      "parent": "SoundscanRoute0",
+      "kind": "raw",
+      "x": 1,
+      "y": 1,
+      "width": 88,
+      "height": 15,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_paths",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRouteTitle0",
+      "parent": "SoundscanRoute0",
+      "kind": "text",
+      "x": 3,
+      "y": 24,
+      "width": 84,
+      "height": 28,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteLevel0",
+      "parent": "SoundscanRoute0",
+      "kind": "text",
+      "x": 3,
+      "y": 55,
+      "width": 84,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteDescription0",
+      "parent": "SoundscanRoute0",
+      "kind": "text",
+      "x": 3,
+      "y": 78,
+      "width": 84,
+      "height": 28,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteMultiplier0",
+      "parent": "SoundscanRoute0",
+      "kind": "text",
+      "x": 3,
+      "y": 109,
+      "width": 84,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRoute1",
+      "parent": "SoundscanRouteContent",
+      "kind": "button",
+      "x": 115,
+      "y": 29,
+      "width": 90,
+      "height": 120,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanRouteJacket1",
+      "parent": "SoundscanRoute1",
+      "kind": "raw",
+      "x": 2,
+      "y": 2,
+      "width": 86,
+      "height": 116,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanRouteHeader1",
+      "parent": "SoundscanRoute1",
+      "kind": "raw",
+      "x": 1,
+      "y": 1,
+      "width": 88,
+      "height": 15,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_paths",
+      "frame": 1
+    },
+    {
+      "name": "SoundscanRouteTitle1",
+      "parent": "SoundscanRoute1",
+      "kind": "text",
+      "x": 3,
+      "y": 24,
+      "width": 84,
+      "height": 28,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteLevel1",
+      "parent": "SoundscanRoute1",
+      "kind": "text",
+      "x": 3,
+      "y": 55,
+      "width": 84,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteDescription1",
+      "parent": "SoundscanRoute1",
+      "kind": "text",
+      "x": 3,
+      "y": 78,
+      "width": 84,
+      "height": 28,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteMultiplier1",
+      "parent": "SoundscanRoute1",
+      "kind": "text",
+      "x": 3,
+      "y": 109,
+      "width": 84,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRoute2",
+      "parent": "SoundscanRouteContent",
+      "kind": "button",
+      "x": 207,
+      "y": 29,
+      "width": 90,
+      "height": 120,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanRouteJacket2",
+      "parent": "SoundscanRoute2",
+      "kind": "raw",
+      "x": 2,
+      "y": 2,
+      "width": 86,
+      "height": 116,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanRouteHeader2",
+      "parent": "SoundscanRoute2",
+      "kind": "raw",
+      "x": 1,
+      "y": 1,
+      "width": 88,
+      "height": 15,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_paths",
+      "frame": 2
+    },
+    {
+      "name": "SoundscanRouteTitle2",
+      "parent": "SoundscanRoute2",
+      "kind": "text",
+      "x": 3,
+      "y": 24,
+      "width": 84,
+      "height": 28,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteLevel2",
+      "parent": "SoundscanRoute2",
+      "kind": "text",
+      "x": 3,
+      "y": 55,
+      "width": 84,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        0.5,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteDescription2",
+      "parent": "SoundscanRoute2",
+      "kind": "text",
+      "x": 3,
+      "y": 78,
+      "width": 84,
+      "height": 28,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 4,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteMultiplier2",
+      "parent": "SoundscanRoute2",
+      "kind": "text",
+      "x": 3,
+      "y": 109,
+      "width": 84,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanRouteDetails",
+      "parent": "SoundscanRouteContent",
+      "kind": "raw",
+      "x": 0,
+      "y": 153,
+      "width": 320,
+      "height": 27,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_mapdetails",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanRouteProgress",
+      "parent": "SoundscanRouteContent",
+      "kind": "text",
+      "x": 3,
+      "y": 160,
+      "width": 314,
+      "height": 12,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "SoundscanRouteBack",
+      "parent": "SoundscanRouteContent",
+      "kind": "button",
+      "x": 2,
+      "y": 2,
+      "width": 24,
+      "height": 18,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanRouteBackLabel",
+      "parent": "SoundscanRouteBack",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 18,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "<",
+      "font": "fnt_phosphor",
+      "align": 4
+    },
+    {
+      "name": "SoundscanExchange",
+      "parent": "Soundscan",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "pivotX": 0,
+      "pivotY": 1,
+      "active": false
+    },
+    {
+      "name": "SoundscanTori",
+      "parent": "SoundscanExchange",
+      "kind": "raw",
+      "x": -4.936399999999992,
+      "y": -1.6388000000000034,
+      "width": 141.9264,
+      "height": 189.2352,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_tori",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanExchangeButton0",
+      "parent": "SoundscanExchange",
+      "kind": "button",
+      "x": 118,
+      "y": 45,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanExchangeLabel0",
+      "parent": "SoundscanExchangeButton0",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "1 Boost Ticket  500P",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanExchangeButton1",
+      "parent": "SoundscanExchange",
+      "kind": "button",
+      "x": 118,
+      "y": 55,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanExchangeLabel1",
+      "parent": "SoundscanExchangeButton1",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "3 Boost Ticket  1200P",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanExchangeButton2",
+      "parent": "SoundscanExchange",
+      "kind": "button",
+      "x": 118,
+      "y": 65,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanExchangeLabel2",
+      "parent": "SoundscanExchangeButton2",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "5 Boost Ticket  2000P",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanExchangeButton3",
+      "parent": "SoundscanExchange",
+      "kind": "button",
+      "x": 118,
+      "y": 75,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanExchangeLabel3",
+      "parent": "SoundscanExchangeButton3",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "10 Boost Ticket  3200P",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanExchangeButton4",
+      "parent": "SoundscanExchange",
+      "kind": "button",
+      "x": 118,
+      "y": 97,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanExchangeLabel4",
+      "parent": "SoundscanExchangeButton4",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "1 Reroll Ticket  100P",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanExchangeButton5",
+      "parent": "SoundscanExchange",
+      "kind": "button",
+      "x": 118,
+      "y": 107,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanExchangeLabel5",
+      "parent": "SoundscanExchangeButton5",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "3 Reroll Ticket  250P",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanExchangeButton6",
+      "parent": "SoundscanExchange",
+      "kind": "button",
+      "x": 118,
+      "y": 117,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanExchangeLabel6",
+      "parent": "SoundscanExchangeButton6",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "5 Reroll Ticket  400P",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanExchangeButton7",
+      "parent": "SoundscanExchange",
+      "kind": "button",
+      "x": 118,
+      "y": 139,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanExchangeLabel7",
+      "parent": "SoundscanExchangeButton7",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 185,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "1 Arcade Ticket  444P",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanShopCursor",
+      "parent": "SoundscanExchange",
+      "kind": "raw",
+      "x": 109,
+      "y": 45,
+      "width": 8,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "texture": "sp_soundscan_shop_cursor",
+      "frame": 0
+    },
+    {
+      "name": "SoundscanCurrency",
+      "parent": "SoundscanExchange",
+      "kind": "text",
+      "x": 220,
+      "y": 5,
+      "width": 95,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "color": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanMedals",
+      "parent": "Soundscan",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "pivotX": 0,
+      "pivotY": 1,
+      "active": false
+    },
+    {
+      "name": "SoundscanMedalWindow",
+      "parent": "SoundscanMedals",
+      "kind": "image",
+      "x": 41,
+      "y": 47,
+      "width": 238,
+      "height": 85,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeLabel0",
+      "parent": "SoundscanMedals",
+      "kind": "text",
+      "x": 44,
+      "y": 49,
+      "width": 227,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanUpgradeTrack0",
+      "parent": "SoundscanMedals",
+      "kind": "image",
+      "x": 52,
+      "y": 60,
+      "width": 219,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0.07058823529411765,
+        0.3764705882352941,
+        0.28627450980392155,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeBar0",
+      "parent": "SoundscanMedals",
+      "kind": "image",
+      "x": 52,
+      "y": 60,
+      "width": 0,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0.1568627450980392,
+        0.8627450980392157,
+        0.6549019607843137,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeButton0",
+      "parent": "SoundscanMedals",
+      "kind": "button",
+      "x": 44,
+      "y": 49,
+      "width": 227,
+      "height": 20,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeLabel1",
+      "parent": "SoundscanMedals",
+      "kind": "text",
+      "x": 44,
+      "y": 70,
+      "width": 227,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanUpgradeTrack1",
+      "parent": "SoundscanMedals",
+      "kind": "image",
+      "x": 52,
+      "y": 81,
+      "width": 219,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0.07058823529411765,
+        0.3764705882352941,
+        0.28627450980392155,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeBar1",
+      "parent": "SoundscanMedals",
+      "kind": "image",
+      "x": 52,
+      "y": 81,
+      "width": 0,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0.1568627450980392,
+        0.8627450980392157,
+        0.6549019607843137,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeButton1",
+      "parent": "SoundscanMedals",
+      "kind": "button",
+      "x": 44,
+      "y": 70,
+      "width": 227,
+      "height": 20,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeLabel2",
+      "parent": "SoundscanMedals",
+      "kind": "text",
+      "x": 44,
+      "y": 91,
+      "width": 227,
+      "height": 10,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanUpgradeTrack2",
+      "parent": "SoundscanMedals",
+      "kind": "image",
+      "x": 52,
+      "y": 102,
+      "width": 219,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0.07058823529411765,
+        0.3764705882352941,
+        0.28627450980392155,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeBar2",
+      "parent": "SoundscanMedals",
+      "kind": "image",
+      "x": 52,
+      "y": 102,
+      "width": 0,
+      "height": 7,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0.1568627450980392,
+        0.8627450980392157,
+        0.6549019607843137,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeButton2",
+      "parent": "SoundscanMedals",
+      "kind": "button",
+      "x": 44,
+      "y": 91,
+      "width": 227,
+      "height": 20,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanMedalCount",
+      "parent": "SoundscanMedals",
+      "kind": "text",
+      "x": 51,
+      "y": 111,
+      "width": 220,
+      "height": 9,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "SoundscanRespec",
+      "parent": "SoundscanMedals",
+      "kind": "text",
+      "x": 51,
+      "y": 120,
+      "width": 220,
+      "height": 9,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "",
+      "font": "fnt_phosphor",
+      "color": [
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "SoundscanUpgradeButton3",
+      "parent": "SoundscanMedals",
+      "kind": "button",
+      "x": 44,
+      "y": 119,
+      "width": 227,
+      "height": 12,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanBack",
+      "parent": "Soundscan",
+      "kind": "button",
+      "x": 0,
+      "y": 163,
+      "width": 20,
+      "height": 17,
+      "pivotX": 0,
+      "pivotY": 1,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "SoundscanBackLabel",
+      "parent": "SoundscanBack",
+      "kind": "text",
+      "x": 0,
+      "y": 0,
+      "width": 20,
+      "height": 17,
+      "pivotX": 0,
+      "pivotY": 1,
+      "text": "<",
+      "font": "fnt_phosphor",
+      "align": 4
+    },
+    {
+      "name": "SoundscanAudiomusic",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "pivotX": 0,
+      "pivotY": 1
+    },
+    {
+      "name": "SoundscanAudioeffects",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "pivotX": 0,
+      "pivotY": 1
+    }
+  ],
+  "bindings": [
+    {
+      "field": "view",
+      "names": [
+        "Soundscan"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "mapsView",
+      "names": [
+        "SoundscanMaps"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "mapOpacity",
+      "names": [
+        "SoundscanMaps"
+      ],
+      "component": 225,
+      "array": false
+    },
+    {
+      "field": "mapContent",
+      "names": [
+        "SoundscanMapContent"
+      ],
+      "component": "rect",
+      "array": false
+    },
+    {
+      "field": "mapRows",
+      "names": [
+        "SoundscanMap0",
+        "SoundscanMap1",
+        "SoundscanMap2",
+        "SoundscanMap3",
+        "SoundscanMap4",
+        "SoundscanMap5",
+        "SoundscanMap6",
+        "SoundscanMap7",
+        "SoundscanMap8",
+        "SoundscanMap9",
+        "SoundscanMap10",
+        "SoundscanMap11",
+        "SoundscanMap12",
+        "SoundscanMap13",
+        "SoundscanMap14",
+        "SoundscanMap15",
+        "SoundscanMap16",
+        "SoundscanMap17",
+        "SoundscanMap18",
+        "SoundscanMap19",
+        "SoundscanMap20",
+        "SoundscanMap21"
+      ],
+      "component": "rect",
+      "array": true
+    },
+    {
+      "field": "mapImages",
+      "names": [
+        "SoundscanMapImage0",
+        "SoundscanMapImage1",
+        "SoundscanMapImage2",
+        "SoundscanMapImage3",
+        "SoundscanMapImage4",
+        "SoundscanMapImage5",
+        "SoundscanMapImage6",
+        "SoundscanMapImage7",
+        "SoundscanMapImage8",
+        "SoundscanMapImage9",
+        "SoundscanMapImage10",
+        "SoundscanMapImage11",
+        "SoundscanMapImage12",
+        "SoundscanMapImage13",
+        "SoundscanMapImage14",
+        "SoundscanMapImage15",
+        "SoundscanMapImage16",
+        "SoundscanMapImage17",
+        "SoundscanMapImage18",
+        "SoundscanMapImage19",
+        "SoundscanMapImage20",
+        "SoundscanMapImage21"
+      ],
+      "component": "raw",
+      "array": true
+    },
+    {
+      "field": "mapProgress",
+      "names": [
+        "SoundscanMapProgress0",
+        "SoundscanMapProgress1",
+        "SoundscanMapProgress2",
+        "SoundscanMapProgress3",
+        "SoundscanMapProgress4",
+        "SoundscanMapProgress5",
+        "SoundscanMapProgress6",
+        "SoundscanMapProgress7",
+        "SoundscanMapProgress8",
+        "SoundscanMapProgress9",
+        "SoundscanMapProgress10",
+        "SoundscanMapProgress11",
+        "SoundscanMapProgress12",
+        "SoundscanMapProgress13",
+        "SoundscanMapProgress14",
+        "SoundscanMapProgress15",
+        "SoundscanMapProgress16",
+        "SoundscanMapProgress17",
+        "SoundscanMapProgress18",
+        "SoundscanMapProgress19",
+        "SoundscanMapProgress20",
+        "SoundscanMapProgress21"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "mapButtons",
+      "names": [
+        "SoundscanMapButton0",
+        "SoundscanMapButton1",
+        "SoundscanMapButton2",
+        "SoundscanMapButton3",
+        "SoundscanMapButton4",
+        "SoundscanMapButton5",
+        "SoundscanMapButton6",
+        "SoundscanMapButton7",
+        "SoundscanMapButton8",
+        "SoundscanMapButton9",
+        "SoundscanMapButton10",
+        "SoundscanMapButton11",
+        "SoundscanMapButton12",
+        "SoundscanMapButton13",
+        "SoundscanMapButton14",
+        "SoundscanMapButton15",
+        "SoundscanMapButton16",
+        "SoundscanMapButton17",
+        "SoundscanMapButton18",
+        "SoundscanMapButton19",
+        "SoundscanMapButton20",
+        "SoundscanMapButton21"
+      ],
+      "component": "button",
+      "array": true
+    },
+    {
+      "field": "mapNames",
+      "names": [
+        "SoundscanMapName0",
+        "SoundscanMapName1",
+        "SoundscanMapName2",
+        "SoundscanMapName3",
+        "SoundscanMapName4",
+        "SoundscanMapName5",
+        "SoundscanMapName6",
+        "SoundscanMapName7",
+        "SoundscanMapName8",
+        "SoundscanMapName9",
+        "SoundscanMapName10",
+        "SoundscanMapName11",
+        "SoundscanMapName12",
+        "SoundscanMapName13",
+        "SoundscanMapName14",
+        "SoundscanMapName15",
+        "SoundscanMapName16",
+        "SoundscanMapName17"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "infoPanel",
+      "names": [
+        "SoundscanInfoPanel"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "infoTitle",
+      "names": [
+        "SoundscanInfoTitle"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "infoDescription",
+      "names": [
+        "SoundscanInfoDescription"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "rewardIcons",
+      "names": [
+        "SoundscanRewardIcon0",
+        "SoundscanRewardIcon1",
+        "SoundscanRewardIcon2",
+        "SoundscanRewardIcon3",
+        "SoundscanRewardIcon4",
+        "SoundscanRewardIcon5",
+        "SoundscanRewardIcon6",
+        "SoundscanRewardIcon7",
+        "SoundscanRewardIcon8",
+        "SoundscanRewardIcon9"
+      ],
+      "component": "raw",
+      "array": true
+    },
+    {
+      "field": "rewardNames",
+      "names": [
+        "SoundscanRewardName0",
+        "SoundscanRewardName1",
+        "SoundscanRewardName2",
+        "SoundscanRewardName3",
+        "SoundscanRewardName4",
+        "SoundscanRewardName5",
+        "SoundscanRewardName6",
+        "SoundscanRewardName7",
+        "SoundscanRewardName8",
+        "SoundscanRewardName9"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "rewardCounts",
+      "names": [
+        "SoundscanRewardCount0",
+        "SoundscanRewardCount1",
+        "SoundscanRewardCount2",
+        "SoundscanRewardCount3",
+        "SoundscanRewardCount4",
+        "SoundscanRewardCount5",
+        "SoundscanRewardCount6",
+        "SoundscanRewardCount7",
+        "SoundscanRewardCount8",
+        "SoundscanRewardCount9"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "routesView",
+      "names": [
+        "SoundscanRoutes"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "routeContent",
+      "names": [
+        "SoundscanRouteContent"
+      ],
+      "component": "rect",
+      "array": false
+    },
+    {
+      "field": "difficulty",
+      "names": [
+        "SoundscanRouteDifficulty"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "previousDifficulty",
+      "names": [
+        "SoundscanPreviousDifficulty"
+      ],
+      "component": "button",
+      "array": false
+    },
+    {
+      "field": "nextDifficulty",
+      "names": [
+        "SoundscanNextDifficulty"
+      ],
+      "component": "button",
+      "array": false
+    },
+    {
+      "field": "reroll",
+      "names": [
+        "SoundscanReroll"
+      ],
+      "component": "button",
+      "array": false
+    },
+    {
+      "field": "tickets",
+      "names": [
+        "SoundscanTickets"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "routeButtons",
+      "names": [
+        "SoundscanRoute0",
+        "SoundscanRoute1",
+        "SoundscanRoute2"
+      ],
+      "component": "button",
+      "array": true
+    },
+    {
+      "field": "routeBackings",
+      "names": [
+        "SoundscanRoute0",
+        "SoundscanRoute1",
+        "SoundscanRoute2"
+      ],
+      "component": "image",
+      "array": true
+    },
+    {
+      "field": "routeJackets",
+      "names": [
+        "SoundscanRouteJacket0",
+        "SoundscanRouteJacket1",
+        "SoundscanRouteJacket2"
+      ],
+      "component": "raw",
+      "array": true
+    },
+    {
+      "field": "routeHeaders",
+      "names": [
+        "SoundscanRouteHeader0",
+        "SoundscanRouteHeader1",
+        "SoundscanRouteHeader2"
+      ],
+      "component": "raw",
+      "array": true
+    },
+    {
+      "field": "routeTitles",
+      "names": [
+        "SoundscanRouteTitle0",
+        "SoundscanRouteTitle1",
+        "SoundscanRouteTitle2"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "routeLevels",
+      "names": [
+        "SoundscanRouteLevel0",
+        "SoundscanRouteLevel1",
+        "SoundscanRouteLevel2"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "routeDescriptions",
+      "names": [
+        "SoundscanRouteDescription0",
+        "SoundscanRouteDescription1",
+        "SoundscanRouteDescription2"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "routeMultipliers",
+      "names": [
+        "SoundscanRouteMultiplier0",
+        "SoundscanRouteMultiplier1",
+        "SoundscanRouteMultiplier2"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "routeProgress",
+      "names": [
+        "SoundscanRouteProgress"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "routeBack",
+      "names": [
+        "SoundscanRouteBack"
+      ],
+      "component": "button",
+      "array": false
+    },
+    {
+      "field": "exchangeView",
+      "names": [
+        "SoundscanExchange"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "exchangeButtons",
+      "names": [
+        "SoundscanExchangeButton0",
+        "SoundscanExchangeButton1",
+        "SoundscanExchangeButton2",
+        "SoundscanExchangeButton3",
+        "SoundscanExchangeButton4",
+        "SoundscanExchangeButton5",
+        "SoundscanExchangeButton6",
+        "SoundscanExchangeButton7"
+      ],
+      "component": "button",
+      "array": true
+    },
+    {
+      "field": "shopCursor",
+      "names": [
+        "SoundscanShopCursor"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "currency",
+      "names": [
+        "SoundscanCurrency"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "medalsView",
+      "names": [
+        "SoundscanMedals"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "medals",
+      "names": [
+        "SoundscanMedalCount"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "respec",
+      "names": [
+        "SoundscanRespec"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "upgradeButtons",
+      "names": [
+        "SoundscanUpgradeButton0",
+        "SoundscanUpgradeButton1",
+        "SoundscanUpgradeButton2",
+        "SoundscanUpgradeButton3"
+      ],
+      "component": "button",
+      "array": true
+    },
+    {
+      "field": "upgradeLabels",
+      "names": [
+        "SoundscanUpgradeLabel0",
+        "SoundscanUpgradeLabel1",
+        "SoundscanUpgradeLabel2"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "upgradeBars",
+      "names": [
+        "SoundscanUpgradeBar0",
+        "SoundscanUpgradeBar1",
+        "SoundscanUpgradeBar2"
+      ],
+      "component": "image",
+      "array": true
+    },
+    {
+      "field": "back",
+      "names": [
+        "SoundscanBack"
+      ],
+      "component": "button",
+      "array": false
+    },
+    {
+      "field": "music",
+      "names": [
+        "SoundscanAudiomusic"
+      ],
+      "component": 82,
+      "array": false
+    },
+    {
+      "field": "effects",
+      "names": [
+        "SoundscanAudioeffects"
+      ],
+      "component": 82,
+      "array": false
+    }
+  ]
+}

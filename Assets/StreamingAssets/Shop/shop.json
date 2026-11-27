@@ -1,0 +1,542 @@
+{
+  "songs": [
+    {
+      "id": "confecute",
+      "originalId": 20,
+      "title": "Perfect ConfeCute!!",
+      "cost": 350,
+      "requirement": 0
+    },
+    {
+      "id": "infiniteenergy",
+      "originalId": 30,
+      "title": "INFiNiTE ENERZY -Overdoze-",
+      "cost": 330,
+      "requirement": 0
+    },
+    {
+      "id": "synthesizerparty",
+      "originalId": 98,
+      "title": "Synthesizer Party",
+      "cost": 280,
+      "requirement": 0
+    },
+    {
+      "id": "there",
+      "originalId": 5,
+      "title": "There",
+      "cost": 400,
+      "requirement": 0
+    },
+    {
+      "id": "whatyoulove",
+      "originalId": 21,
+      "title": "What You Love",
+      "cost": 370,
+      "requirement": 0
+    },
+    {
+      "id": "goodrage",
+      "originalId": 12,
+      "title": "GOODRAGE",
+      "cost": 660,
+      "requirement": 0
+    },
+    {
+      "id": "badsecret",
+      "originalId": 16,
+      "title": "BADSECRET",
+      "cost": 650,
+      "requirement": 0
+    },
+    {
+      "id": "wavetapper",
+      "originalId": 4,
+      "title": "Wavetapper",
+      "cost": 250,
+      "requirement": 0
+    },
+    {
+      "id": "options",
+      "originalId": 37,
+      "title": "Options",
+      "cost": 150,
+      "requirement": 0
+    },
+    {
+      "id": "credits",
+      "originalId": 17,
+      "title": "Credits",
+      "cost": 630,
+      "requirement": 0
+    },
+    {
+      "id": "pictured",
+      "originalId": 15,
+      "title": "Pictured as Perfect",
+      "cost": 450,
+      "requirement": 0
+    },
+    {
+      "id": "grodefrums",
+      "originalId": 144,
+      "title": "grode(decoherence)",
+      "cost": 800,
+      "requirement": 0
+    },
+    {
+      "id": "grodermx",
+      "originalId": 84,
+      "title": "grode (Wyvren's Remix)",
+      "cost": 500,
+      "requirement": 0
+    },
+    {
+      "id": "acolyte",
+      "originalId": 3,
+      "title": "Acolyte",
+      "cost": 410,
+      "requirement": 0
+    },
+    {
+      "id": "89momentum",
+      "originalId": 11,
+      "title": "The 89's Momentum",
+      "cost": 200,
+      "requirement": 0
+    },
+    {
+      "id": "fuli",
+      "originalId": 7,
+      "title": "FULi AUTO SHOOTER",
+      "cost": 170,
+      "requirement": 0
+    },
+    {
+      "id": "fulibuster",
+      "originalId": 28,
+      "title": "FULi AUTO BUSTER",
+      "cost": 350,
+      "requirement": 0
+    },
+    {
+      "id": "spelldiver",
+      "originalId": 8,
+      "title": "Spell Diver",
+      "cost": 320,
+      "requirement": 0
+    },
+    {
+      "id": "luminaria",
+      "originalId": 36,
+      "title": "Luminaria",
+      "cost": 440,
+      "requirement": 0
+    },
+    {
+      "id": "stellaria",
+      "originalId": 108,
+      "title": "Stellaria",
+      "cost": 550,
+      "requirement": 0
+    },
+    {
+      "id": "gengaozo",
+      "originalId": 10,
+      "title": "G e n g a o z o",
+      "cost": 540,
+      "requirement": 0
+    },
+    {
+      "id": "arcady",
+      "originalId": 79,
+      "title": "The Next Arcady",
+      "cost": 480,
+      "requirement": 0
+    },
+    {
+      "id": "brokenheart",
+      "originalId": 181,
+      "title": "Beyond the Heart (Broken Heart Mix)",
+      "cost": 230,
+      "requirement": 1
+    },
+    {
+      "id": "spincycle",
+      "originalId": 78,
+      "title": "Spin Cycle (NETCAVY ReMiX)",
+      "cost": 510,
+      "requirement": 1
+    },
+    {
+      "id": "collab_25c1",
+      "originalId": 193,
+      "title": "BEATROCK (get it?)",
+      "cost": 310,
+      "requirement": 0
+    },
+    {
+      "id": "collab_novena",
+      "originalId": 183,
+      "title": "Novena",
+      "cost": 490,
+      "requirement": 0
+    },
+    {
+      "id": "rise",
+      "originalId": 184,
+      "title": "Ascent",
+      "cost": 616,
+      "requirement": 0
+    },
+    {
+      "id": "random",
+      "originalId": 32,
+      "title": "Random",
+      "cost": 380,
+      "requirement": 0
+    },
+    {
+      "id": "slic",
+      "originalId": 179,
+      "title": "slic.hertz",
+      "cost": 710,
+      "requirement": 1
+    },
+    {
+      "id": "f1055",
+      "originalId": 33,
+      "title": "F1055",
+      "cost": 680,
+      "requirement": 0
+    },
+    {
+      "id": "asymmetry",
+      "originalId": 27,
+      "title": "Asymmetry (takehirotei remix)",
+      "cost": 300,
+      "requirement": 0
+    },
+    {
+      "id": "rush",
+      "originalId": 95,
+      "title": "WATAGASHI RUSH",
+      "cost": 620,
+      "requirement": 0
+    },
+    {
+      "id": "yamai",
+      "originalId": 67,
+      "title": "Yamai",
+      "cost": 590,
+      "requirement": 0
+    },
+    {
+      "id": "safestate",
+      "originalId": 88,
+      "title": "safe_state (MANIAQ Sound Team Remix)",
+      "cost": 460,
+      "requirement": 0
+    },
+    {
+      "id": "untechnical",
+      "originalId": 170,
+      "title": "Un-TECHNiCAL Reason",
+      "cost": 560,
+      "requirement": 0
+    },
+    {
+      "id": "gauntlet",
+      "originalId": 74,
+      "title": "Gauntlet",
+      "cost": 670,
+      "requirement": 1
+    },
+    {
+      "id": "https",
+      "originalId": 25,
+      "title": "HTTPS",
+      "cost": 520,
+      "requirement": 0
+    },
+    {
+      "id": "321",
+      "originalId": 48,
+      "title": "3, 2, 1, Let's Go",
+      "cost": 600,
+      "requirement": 0
+    },
+    {
+      "id": "minus1",
+      "originalId": 53,
+      "title": "-1",
+      "cost": 580,
+      "requirement": 0
+    },
+    {
+      "id": "party",
+      "originalId": 102,
+      "title": "1112",
+      "cost": 750,
+      "requirement": 0
+    },
+    {
+      "id": "trail",
+      "originalId": 156,
+      "title": "TRAILBLAZER",
+      "cost": 800,
+      "requirement": 0
+    },
+    {
+      "id": "taffy",
+      "originalId": 94,
+      "title": "taffy",
+      "cost": 720,
+      "requirement": 1
+    },
+    {
+      "id": "showdown",
+      "originalId": 151,
+      "title": "Showdown",
+      "cost": 650,
+      "requirement": 1
+    },
+    {
+      "id": "terabyte",
+      "originalId": 6,
+      "title": "+ERABY+E CONNEC+10N",
+      "cost": 1000,
+      "requirement": 0
+    },
+    {
+      "id": "vol",
+      "originalId": 146,
+      "title": "Volition",
+      "cost": 710,
+      "requirement": 2
+    },
+    {
+      "id": "xn",
+      "originalId": 120,
+      "title": "Arachnid",
+      "cost": 850,
+      "requirement": 2
+    },
+    {
+      "id": "sky",
+      "originalId": 157,
+      "title": "Stellar Sky",
+      "cost": 450,
+      "requirement": 2
+    },
+    {
+      "id": "bardess",
+      "originalId": 174,
+      "title": "bardess :0: of the future",
+      "cost": 800,
+      "requirement": 2
+    },
+    {
+      "id": "cd",
+      "originalId": 196,
+      "title": ":D (vivid/stasis edit)",
+      "cost": 640,
+      "requirement": 2
+    },
+    {
+      "id": "mysterious",
+      "originalId": 172,
+      "title": "MYSTERIOUS TRIGGER",
+      "cost": 940,
+      "requirement": 2
+    },
+    {
+      "id": "ephemeral",
+      "originalId": 175,
+      "title": "Ephemeral Sunrise",
+      "cost": 850,
+      "requirement": 2
+    },
+    {
+      "id": "happygo",
+      "originalId": 62,
+      "title": "Happy Go Lucky!!!",
+      "cost": 820,
+      "requirement": 0
+    },
+    {
+      "id": "creation",
+      "originalId": 43,
+      "title": "LET THE CREATION BEGIN",
+      "cost": 970,
+      "requirement": 0
+    },
+    {
+      "id": "foolish",
+      "originalId": 158,
+      "title": "Foolish Ambition",
+      "cost": 1000,
+      "requirement": 0
+    },
+    {
+      "id": "starcrashers",
+      "originalId": 130,
+      "title": "STARCRASHERS",
+      "cost": 2025,
+      "requirement": 3
+    }
+  ],
+  "outfits": [
+    {
+      "title": "Saturday (Portrait)",
+      "key": "satport",
+      "cost": 2000.0,
+      "unlock_hint": ""
+    },
+    {
+      "title": "Saturday (Future)",
+      "key": "satfuture",
+      "cost": 3000.0,
+      "unlock_hint": "Complete Chapter 5: last/hours"
+    },
+    {
+      "title": "Saturday (Dualized)",
+      "key": "satda24",
+      "cost": 2024.0,
+      "unlock_hint": "Unlock STARGAZERS."
+    },
+    {
+      "title": "Saturday (NEODITRONIX)",
+      "key": "satshiro",
+      "cost": 3200.0,
+      "unlock_hint": "Unlock for.loop (ENCORE)."
+    },
+    {
+      "title": "Allison (Fullbody)",
+      "key": "allifull",
+      "cost": 2000.0,
+      "unlock_hint": ""
+    },
+    {
+      "title": "Allison (Portrait)",
+      "key": "alliport",
+      "cost": 2000.0,
+      "unlock_hint": ""
+    },
+    {
+      "title": "Allison (Dualized)",
+      "key": "allida24",
+      "cost": 2024.0,
+      "unlock_hint": "Unlock STARGAZERS."
+    },
+    {
+      "title": "Allison (Guardian)",
+      "key": "alliguard",
+      "cost": 3200.0,
+      "unlock_hint": "Complete Chapter 6: terminal/journey."
+    },
+    {
+      "title": "Kotomi (Portrait)",
+      "key": "kotport",
+      "cost": 1800.0,
+      "unlock_hint": ""
+    },
+    {
+      "title": "Kotomi (Fullbody)",
+      "key": "kotfull",
+      "cost": 1800.0,
+      "unlock_hint": ""
+    },
+    {
+      "title": "Eri (Portrait)",
+      "key": "eriport",
+      "cost": 2200.0,
+      "unlock_hint": "Complete Chapter 1: missing/link."
+    },
+    {
+      "title": "Eri (Witch)",
+      "key": "eriwitch",
+      "cost": 2800.0,
+      "unlock_hint": "Reach 21500 EP on 'Sunrise Showdown' Soundscan."
+    },
+    {
+      "title": "Chiyo (Portrait)",
+      "key": "chiyoport",
+      "cost": 2500.0,
+      "unlock_hint": "Complete Chapter 2: turning/point."
+    },
+    {
+      "title": "Dawn (Fullbody)",
+      "key": "dawnfull",
+      "cost": 2500.0,
+      "unlock_hint": "Complete Chapter 4: hidden/boundary."
+    },
+    {
+      "title": "Dawn (Portrait)",
+      "key": "dawnport",
+      "cost": 2500.0,
+      "unlock_hint": "Complete Chapter 4: hidden/boundary."
+    },
+    {
+      "title": "Dawn (Summer)",
+      "key": "dawnsummer",
+      "cost": 3200.0,
+      "unlock_hint": "Reach 30000 EP on 'Sunrise Showdown' Soundscan."
+    },
+    {
+      "title": "Tsuki (Fullbody)",
+      "key": "tsukifull",
+      "cost": 2500.0,
+      "unlock_hint": "Complete Chapter 4: hidden/boundary."
+    },
+    {
+      "title": "Tsuki (Portrait)",
+      "key": "tsukiport",
+      "cost": 2500.0,
+      "unlock_hint": "Complete Chapter 4: hidden/boundary."
+    },
+    {
+      "title": "Tsuki (Summer)",
+      "key": "tsukisummer",
+      "cost": 3200.0,
+      "unlock_hint": "Reach 30000 EP on 'Sunrise Showdown' Soundscan."
+    },
+    {
+      "title": "Storyteller (Portrait)",
+      "key": "storytellerport",
+      "cost": 3000.0,
+      "unlock_hint": "Complete Chapter 5: last/hours"
+    },
+    {
+      "title": "Saturday/Allison (Card)",
+      "key": "satalliea",
+      "cost": 3000.0,
+      "unlock_hint": "Complete Chapter 6: terminal/journey."
+    },
+    {
+      "title": "Eri/Chiyo (Card)",
+      "key": "erichiyoea",
+      "cost": 3000.0,
+      "unlock_hint": "Complete Chapter 6: terminal/journey."
+    },
+    {
+      "title": "Tsuki/Dawn (Card)",
+      "key": "tsukidawnea",
+      "cost": 3500.0,
+      "unlock_hint": "Complete Chapter 6: terminal/journey."
+    },
+    {
+      "title": "Kanshi/Aoi (Card)",
+      "key": "kanshiaoiea",
+      "cost": 4000.0,
+      "unlock_hint": "Complete Encore Episode."
+    },
+    {
+      "title": "Akina Choraku (Fullbody)",
+      "key": "akina",
+      "cost": 2025.0,
+      "unlock_hint": "Unlock Era Chimaera."
+    }
+  ],
+  "source": "gml_GlobalScript_create_store_objects.gml"
+}

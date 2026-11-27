@@ -1,0 +1,3 @@
+PASS: serialized menu/audio/shader bindings, 19 source definitions, 11 default entries,
+source order, chapter visibility, selected y=90, original mode-transition frames.
+Remaining: unavailable destination rooms, finale variant, story obfuscation and profile state.

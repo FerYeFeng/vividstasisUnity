@@ -1,0 +1,849 @@
+{
+  "sounds": [
+    {
+      "name": "_18impact",
+      "embedded": true,
+      "bytes": 155078
+    },
+    {
+      "name": "_18intro",
+      "embedded": true,
+      "bytes": 112662
+    },
+    {
+      "name": "acolyte_finaltama_1",
+      "embedded": true,
+      "bytes": 4746822
+    },
+    {
+      "name": "acolyte_finaltama_2",
+      "embedded": true,
+      "bytes": 4791162
+    },
+    {
+      "name": "arcade_menu_loop",
+      "embedded": true,
+      "bytes": 2735967
+    },
+    {
+      "name": "arcade_menu_muffled",
+      "embedded": true,
+      "bytes": 1978272
+    },
+    {
+      "name": "arcade_reward_loop",
+      "embedded": true,
+      "bytes": 821876
+    },
+    {
+      "name": "ast_341_start",
+      "embedded": true,
+      "bytes": 646804
+    },
+    {
+      "name": "ast_341_yes_halfgot",
+      "embedded": true,
+      "bytes": 957690
+    },
+    {
+      "name": "ast_bg_audio",
+      "embedded": true,
+      "bytes": 847897
+    },
+    {
+      "name": "ast_start_taroVOXno",
+      "embedded": true,
+      "bytes": 264587
+    },
+    {
+      "name": "battle_caverns",
+      "embedded": true,
+      "bytes": 3261754
+    },
+    {
+      "name": "battle_solar",
+      "embedded": true,
+      "bytes": 4261769
+    },
+    {
+      "name": "battle_toughen",
+      "embedded": true,
+      "bytes": 2080974
+    },
+    {
+      "name": "Battle2",
+      "embedded": true,
+      "bytes": 2549205
+    },
+    {
+      "name": "Battle3",
+      "embedded": true,
+      "bytes": 1208592
+    },
+    {
+      "name": "bgs_story_beach",
+      "embedded": true,
+      "bytes": 1786602
+    },
+    {
+      "name": "bgs_story_birds_eq",
+      "embedded": true,
+      "bytes": 3955131
+    },
+    {
+      "name": "bgs_story_birds",
+      "embedded": true,
+      "bytes": 4417880
+    },
+    {
+      "name": "bgs_story_earthquake",
+      "embedded": true,
+      "bytes": 113587
+    },
+    {
+      "name": "bgs_story_exterior_people",
+      "embedded": true,
+      "bytes": 6349647
+    },
+    {
+      "name": "bgs_story_fire",
+      "embedded": true,
+      "bytes": 282621
+    },
+    {
+      "name": "bgs_story_interior_people",
+      "embedded": true,
+      "bytes": 773341
+    },
+    {
+      "name": "bgs_story_interior_room",
+      "embedded": true,
+      "bytes": 2560975
+    },
+    {
+      "name": "bgs_story_night",
+      "embedded": true,
+      "bytes": 3645696
+    },
+    {
+      "name": "bgs_story_rain",
+      "embedded": true,
+      "bytes": 2060681
+    },
+    {
+      "name": "bgs_story_road",
+      "embedded": true,
+      "bytes": 2859207
+    },
+    {
+      "name": "bgs_story_shinjuku",
+      "embedded": true,
+      "bytes": 2908449
+    },
+    {
+      "name": "bgs_story_underground",
+      "embedded": true,
+      "bytes": 1701867
+    },
+    {
+      "name": "boss_crystal",
+      "embedded": true,
+      "bytes": 2835821
+    },
+    {
+      "name": "boss_jazz",
+      "embedded": true,
+      "bytes": 1560231
+    },
+    {
+      "name": "boss_major",
+      "embedded": true,
+      "bytes": 4723892
+    },
+    {
+      "name": "boss_mitzi_2",
+      "embedded": true,
+      "bytes": 3158680
+    },
+    {
+      "name": "boss",
+      "embedded": true,
+      "bytes": 1763573
+    },
+    {
+      "name": "burst_intervention_for_cherry",
+      "embedded": true,
+      "bytes": 117671
+    },
+    {
+      "name": "buzzer",
+      "embedded": true,
+      "bytes": 9349
+    },
+    {
+      "name": "carousel",
+      "embedded": true,
+      "bytes": 11969959
+    },
+    {
+      "name": "cherry__1_",
+      "embedded": true,
+      "bytes": 1716322
+    },
+    {
+      "name": "clair_de_lune",
+      "embedded": true,
+      "bytes": 8474940
+    },
+    {
+      "name": "coin1",
+      "embedded": true,
+      "bytes": 8724
+    },
+    {
+      "name": "computerbuzz",
+      "embedded": true,
+      "bytes": 2352249
+    },
+    {
+      "name": "critical",
+      "embedded": true,
+      "bytes": 10370
+    },
+    {
+      "name": "cursor235",
+      "embedded": true,
+      "bytes": 5412
+    },
+    {
+      "name": "damage1",
+      "embedded": true,
+      "bytes": 7195
+    },
+    {
+      "name": "damage2",
+      "embedded": true,
+      "bytes": 6645
+    },
+    {
+      "name": "explosion_april_21",
+      "embedded": true,
+      "bytes": 6834009
+    },
+    {
+      "name": "flying_paradise_2",
+      "embedded": true,
+      "bytes": 4846477
+    },
+    {
+      "name": "grandfinish",
+      "embedded": true,
+      "bytes": 49567
+    },
+    {
+      "name": "gunshot",
+      "embedded": true,
+      "bytes": 70462
+    },
+    {
+      "name": "hammer",
+      "embedded": true,
+      "bytes": 7759
+    },
+    {
+      "name": "keyboard",
+      "embedded": true,
+      "bytes": 13200
+    },
+    {
+      "name": "miss",
+      "embedded": true,
+      "bytes": 6377
+    },
+    {
+      "name": "Move",
+      "embedded": true,
+      "bytes": 11154
+    },
+    {
+      "name": "music_chart_00",
+      "embedded": true,
+      "bytes": 6793226
+    },
+    {
+      "name": "music_chart_acil",
+      "embedded": true,
+      "bytes": 4964303
+    },
+    {
+      "name": "music_chart_angelstar",
+      "embedded": true,
+      "bytes": 7674753
+    },
+    {
+      "name": "music_chart_angelstarplus",
+      "embedded": true,
+      "bytes": 9902816
+    },
+    {
+      "name": "music_chart_avalon",
+      "embedded": true,
+      "bytes": 5282245
+    },
+    {
+      "name": "music_chart_calming",
+      "embedded": true,
+      "bytes": 4688700
+    },
+    {
+      "name": "music_chart_cd",
+      "embedded": true,
+      "bytes": 6328995
+    },
+    {
+      "name": "music_chart_collab_multi_full",
+      "embedded": true,
+      "bytes": 11408838
+    },
+    {
+      "name": "music_chart_credits_encore",
+      "embedded": true,
+      "bytes": 5272054
+    },
+    {
+      "name": "music_chart_cycles",
+      "embedded": true,
+      "bytes": 8570700
+    },
+    {
+      "name": "music_chart_desparola",
+      "embedded": true,
+      "bytes": 12719293
+    },
+    {
+      "name": "music_chart_dracula",
+      "embedded": true,
+      "bytes": 3283570
+    },
+    {
+      "name": "music_chart_dual",
+      "embedded": true,
+      "bytes": 8281056
+    },
+    {
+      "name": "music_chart_era",
+      "embedded": true,
+      "bytes": 9089328
+    },
+    {
+      "name": "music_chart_grodescarer",
+      "embedded": true,
+      "bytes": 3615233
+    },
+    {
+      "name": "music_chart_lockedout",
+      "embedded": true,
+      "bytes": 3735208
+    },
+    {
+      "name": "music_chart_memories",
+      "embedded": true,
+      "bytes": 1276655
+    },
+    {
+      "name": "music_chart_multigrode",
+      "embedded": true,
+      "bytes": 15100186
+    },
+    {
+      "name": "music_chart_n7",
+      "embedded": true,
+      "bytes": 33537625
+    },
+    {
+      "name": "music_chart_nulctrlex",
+      "embedded": true,
+      "bytes": 9634906
+    },
+    {
+      "name": "music_chart_nullbreak",
+      "embedded": true,
+      "bytes": 4648077
+    },
+    {
+      "name": "music_chart_plaudite",
+      "embedded": true,
+      "bytes": 29325976
+    },
+    {
+      "name": "music_chart_ram",
+      "embedded": true,
+      "bytes": 4701588
+    },
+    {
+      "name": "music_chart_scarlet",
+      "embedded": true,
+      "bytes": 8386997
+    },
+    {
+      "name": "music_chart_terabyteenc",
+      "embedded": true,
+      "bytes": 6629321
+    },
+    {
+      "name": "music_chart_terabytefull",
+      "embedded": false,
+      "bytes": 0
+    },
+    {
+      "name": "music_chart_unsigned",
+      "embedded": true,
+      "bytes": 4565990
+    },
+    {
+      "name": "music_story_allison",
+      "embedded": true,
+      "bytes": 9036099
+    },
+    {
+      "name": "music_story_allison2",
+      "embedded": true,
+      "bytes": 3976510
+    },
+    {
+      "name": "music_story_catstory",
+      "embedded": true,
+      "bytes": 2613193
+    },
+    {
+      "name": "music_story_ch1credits",
+      "embedded": true,
+      "bytes": 9469468
+    },
+    {
+      "name": "music_story_ch2credits",
+      "embedded": true,
+      "bytes": 4121313
+    },
+    {
+      "name": "music_story_ch3_episode_22",
+      "embedded": true,
+      "bytes": 3159255
+    },
+    {
+      "name": "music_story_ch3_eri_gun",
+      "embedded": true,
+      "bytes": 6411739
+    },
+    {
+      "name": "music_story_ch3badend",
+      "embedded": true,
+      "bytes": 4911620
+    },
+    {
+      "name": "music_story_ch3truecredits",
+      "embedded": true,
+      "bytes": 7286231
+    },
+    {
+      "name": "music_story_ch4_dawnbetray",
+      "embedded": true,
+      "bytes": 1870534
+    },
+    {
+      "name": "music_story_ch4_dawnbetray2",
+      "embedded": true,
+      "bytes": 2287886
+    },
+    {
+      "name": "music_story_ch4_intervention",
+      "embedded": true,
+      "bytes": 4307058
+    },
+    {
+      "name": "music_story_ch4_punch",
+      "embedded": true,
+      "bytes": 4270511
+    },
+    {
+      "name": "music_story_ch4_tsuki",
+      "embedded": true,
+      "bytes": 2527150
+    },
+    {
+      "name": "music_story_ch5_apocalypse",
+      "embedded": true,
+      "bytes": 3476268
+    },
+    {
+      "name": "music_story_ch5_conversation",
+      "embedded": true,
+      "bytes": 3447890
+    },
+    {
+      "name": "music_story_ch5_darkness",
+      "embedded": true,
+      "bytes": 6260143
+    },
+    {
+      "name": "music_story_ch5_neutral",
+      "embedded": true,
+      "bytes": 15157305
+    },
+    {
+      "name": "music_story_ch5_relevation",
+      "embedded": true,
+      "bytes": 1598107
+    },
+    {
+      "name": "music_story_duskbreaker",
+      "embedded": true,
+      "bytes": 601770
+    },
+    {
+      "name": "music_story_kanshi",
+      "embedded": true,
+      "bytes": 10563211
+    },
+    {
+      "name": "music_story_worldkeeper",
+      "embedded": true,
+      "bytes": 6142085
+    },
+    {
+      "name": "newintroforastellion",
+      "embedded": true,
+      "bytes": 133384
+    },
+    {
+      "name": "newtextsnd",
+      "embedded": true,
+      "bytes": 6274
+    },
+    {
+      "name": "night_city",
+      "embedded": true,
+      "bytes": 1842219
+    },
+    {
+      "name": "notesnd_1",
+      "embedded": true,
+      "bytes": 10769
+    },
+    {
+      "name": "notesnd_2",
+      "embedded": true,
+      "bytes": 7930
+    },
+    {
+      "name": "notesnd_3",
+      "embedded": true,
+      "bytes": 38363
+    },
+    {
+      "name": "notesnd_no",
+      "embedded": true,
+      "bytes": 10769
+    },
+    {
+      "name": "nothingness_second_loop",
+      "embedded": true,
+      "bytes": 3841456
+    },
+    {
+      "name": "plaudite_cyc_p",
+      "embedded": true,
+      "bytes": 3161118
+    },
+    {
+      "name": "plaudite_cyc_u",
+      "embedded": true,
+      "bytes": 3124889
+    },
+    {
+      "name": "plaudite_cyc_v",
+      "embedded": true,
+      "bytes": 3078516
+    },
+    {
+      "name": "preview_00",
+      "embedded": true,
+      "bytes": 615363
+    },
+    {
+      "name": "preview_acil",
+      "embedded": true,
+      "bytes": 982880
+    },
+    {
+      "name": "preview_angelstar",
+      "embedded": true,
+      "bytes": 756289
+    },
+    {
+      "name": "preview_avalon",
+      "embedded": true,
+      "bytes": 467478
+    },
+    {
+      "name": "preview_calming",
+      "embedded": true,
+      "bytes": 704011
+    },
+    {
+      "name": "preview_cd",
+      "embedded": true,
+      "bytes": 799854
+    },
+    {
+      "name": "preview_collab_multi_full",
+      "embedded": true,
+      "bytes": 294568
+    },
+    {
+      "name": "preview_collab_multi",
+      "embedded": true,
+      "bytes": 284081
+    },
+    {
+      "name": "preview_creditsenc",
+      "embedded": true,
+      "bytes": 650881
+    },
+    {
+      "name": "preview_cycles",
+      "embedded": true,
+      "bytes": 769318
+    },
+    {
+      "name": "preview_desparola",
+      "embedded": true,
+      "bytes": 670297
+    },
+    {
+      "name": "preview_dracula",
+      "embedded": true,
+      "bytes": 1058209
+    },
+    {
+      "name": "preview_dual",
+      "embedded": true,
+      "bytes": 807727
+    },
+    {
+      "name": "preview_era",
+      "embedded": true,
+      "bytes": 880302
+    },
+    {
+      "name": "preview_generic",
+      "embedded": true,
+      "bytes": 4927
+    },
+    {
+      "name": "preview_grodescarer",
+      "embedded": true,
+      "bytes": 371411
+    },
+    {
+      "name": "preview_lockedout",
+      "embedded": true,
+      "bytes": 550207
+    },
+    {
+      "name": "preview_memories",
+      "embedded": true,
+      "bytes": 1114725
+    },
+    {
+      "name": "preview_multigrode",
+      "embedded": true,
+      "bytes": 600583
+    },
+    {
+      "name": "preview_n7",
+      "embedded": true,
+      "bytes": 1953995
+    },
+    {
+      "name": "preview_nulctrl",
+      "embedded": true,
+      "bytes": 947960
+    },
+    {
+      "name": "preview_nullbreak",
+      "embedded": true,
+      "bytes": 597231
+    },
+    {
+      "name": "preview_plaudite",
+      "embedded": true,
+      "bytes": 910109
+    },
+    {
+      "name": "preview_ram",
+      "embedded": true,
+      "bytes": 898113
+    },
+    {
+      "name": "preview_scarlet",
+      "embedded": true,
+      "bytes": 695397
+    },
+    {
+      "name": "preview_terabyte",
+      "embedded": true,
+      "bytes": 700131
+    },
+    {
+      "name": "preview_terabyteenc",
+      "embedded": true,
+      "bytes": 768838
+    },
+    {
+      "name": "preview_unsigned",
+      "embedded": true,
+      "bytes": 621772
+    },
+    {
+      "name": "rare",
+      "embedded": true,
+      "bytes": 3400995
+    },
+    {
+      "name": "renaintro",
+      "embedded": true,
+      "bytes": 827660
+    },
+    {
+      "name": "renastretch",
+      "embedded": true,
+      "bytes": 12437596
+    },
+    {
+      "name": "se1",
+      "embedded": true,
+      "bytes": 54475
+    },
+    {
+      "name": "select",
+      "embedded": true,
+      "bytes": 14060
+    },
+    {
+      "name": "sfx_failsong",
+      "embedded": true,
+      "bytes": 193602
+    },
+    {
+      "name": "sfx_note_hit",
+      "embedded": true,
+      "bytes": 10477
+    },
+    {
+      "name": "sfx_songsel_beginsong",
+      "embedded": true,
+      "bytes": 37423
+    },
+    {
+      "name": "sfx_songsel_cursor",
+      "embedded": true,
+      "bytes": 14285
+    },
+    {
+      "name": "sfx_songsel_diff",
+      "embedded": true,
+      "bytes": 7639
+    },
+    {
+      "name": "sfx_songsel_keys",
+      "embedded": true,
+      "bytes": 26977
+    },
+    {
+      "name": "sfx_songsel_select",
+      "embedded": true,
+      "bytes": 30389
+    },
+    {
+      "name": "sfx_songsel_sweep",
+      "embedded": true,
+      "bytes": 16984
+    },
+    {
+      "name": "sfx_startsong_2024",
+      "embedded": true,
+      "bytes": 221985
+    },
+    {
+      "name": "sfx_startsong_new",
+      "embedded": true,
+      "bytes": 115428
+    },
+    {
+      "name": "sfx_tvo_activate",
+      "embedded": true,
+      "bytes": 179935
+    },
+    {
+      "name": "sfx_wc_ready",
+      "embedded": true,
+      "bytes": 32969
+    },
+    {
+      "name": "sfx_wc_unready",
+      "embedded": true,
+      "bytes": 31240
+    },
+    {
+      "name": "slash1",
+      "embedded": true,
+      "bytes": 7400
+    },
+    {
+      "name": "splash1",
+      "embedded": true,
+      "bytes": 7479
+    },
+    {
+      "name": "sysmusic_conflict_results",
+      "embedded": true,
+      "bytes": 1759955
+    },
+    {
+      "name": "sysmusic_cyberpunks_login",
+      "embedded": true,
+      "bytes": 1105881
+    },
+    {
+      "name": "sysmusic_purple",
+      "embedded": true,
+      "bytes": 2293920
+    },
+    {
+      "name": "textsnd",
+      "embedded": true,
+      "bytes": 4763
+    },
+    {
+      "name": "theriver",
+      "embedded": true,
+      "bytes": 221125
+    },
+    {
+      "name": "victory",
+      "embedded": true,
+      "bytes": 72100
+    },
+    {
+      "name": "worldcrosshalfpipe_muted",
+      "embedded": true,
+      "bytes": 3134477
+    },
+    {
+      "name": "worldcrosshalfpipe_real",
+      "embedded": true,
+      "bytes": 4664546
+    }
+  ]
+}

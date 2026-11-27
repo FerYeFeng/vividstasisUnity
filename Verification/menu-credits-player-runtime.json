@@ -1,0 +1,23 @@
+{
+    "fps": 230.5712569871038,
+    "medianMs": 4.166801460087299,
+    "p95Ms": 5.234899464994669,
+    "frames": 1153,
+    "width": 640,
+    "height": 360,
+    "songClockChanges": 1153,
+    "dspClockChanges": 234,
+    "clockHz": 230.5712569871038,
+    "dspHz": 46.79416663918672,
+    "playfieldClockChanges": 1153,
+    "playfieldClockHz": 230.5712569871038,
+    "maxAudioErrorMs": 32.62525000000416,
+    "pauseStable": true,
+    "resumed": true,
+    "resultTransition": true,
+    "returnedToSelection": true,
+    "mainMenuFlow": true,
+    "mouseHoverIndependent": true,
+    "creditsFlow": true,
+    "errors": []
+}

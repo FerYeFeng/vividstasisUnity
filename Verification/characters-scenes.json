@@ -1,0 +1,59 @@
+{
+  "portraits": 26,
+  "borders": 13,
+  "equippedMarkerSize": [
+    7,
+    17
+  ],
+  "scenes": [
+    {
+      "scene": "Courses.unity",
+      "objects": 615,
+      "bindingsAssigned": true,
+      "overlayParentIsMainMenu": true
+    },
+    {
+      "scene": "Credits.unity",
+      "objects": 615,
+      "bindingsAssigned": true,
+      "overlayParentIsMainMenu": true
+    },
+    {
+      "scene": "Gameplay.unity",
+      "objects": 615,
+      "bindingsAssigned": true,
+      "overlayParentIsMainMenu": true
+    },
+    {
+      "scene": "Main.unity",
+      "objects": 615,
+      "bindingsAssigned": true,
+      "overlayParentIsMainMenu": true
+    },
+    {
+      "scene": "MainMenu.unity",
+      "objects": 615,
+      "bindingsAssigned": true,
+      "overlayParentIsMainMenu": true
+    },
+    {
+      "scene": "SongSelect.unity",
+      "objects": 615,
+      "bindingsAssigned": true,
+      "overlayParentIsMainMenu": true
+    },
+    {
+      "scene": "SongShop.unity",
+      "objects": 615,
+      "bindingsAssigned": true,
+      "overlayParentIsMainMenu": true
+    },
+    {
+      "scene": "Worldcross.unity",
+      "objects": 615,
+      "bindingsAssigned": true,
+      "overlayParentIsMainMenu": true
+    }
+  ],
+  "launchedGame": false
+}

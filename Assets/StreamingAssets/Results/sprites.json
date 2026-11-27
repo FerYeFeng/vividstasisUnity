@@ -1,0 +1,154 @@
+{
+  "sprites": [
+    {
+      "name": "_filter_heathaze_noise_sprite",
+      "width": 64,
+      "height": 64,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "bg_eventline",
+      "width": 1000,
+      "height": 750,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_2023res_advancedwindow",
+      "width": 111,
+      "height": 48,
+      "x": 0,
+      "y": 0,
+      "count": 2
+    },
+    {
+      "name": "sp_2023res_boost",
+      "width": 7,
+      "height": 9,
+      "x": 0,
+      "y": 0,
+      "count": 6
+    },
+    {
+      "name": "sp_2023res_coursesummarywindow",
+      "width": 104,
+      "height": 127,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_2023res_earningbar",
+      "width": 65,
+      "height": 10,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_2023res_earningwindow",
+      "width": 89,
+      "height": 75,
+      "x": 0,
+      "y": 0,
+      "count": 3
+    },
+    {
+      "name": "sp_2023res_playerwindow",
+      "width": 312,
+      "height": 41,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_2023res_scorewindow",
+      "width": 89,
+      "height": 48,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_2023res_songwindow",
+      "width": 104,
+      "height": 127,
+      "x": 0,
+      "y": 0,
+      "count": 8
+    },
+    {
+      "name": "sp_classes",
+      "width": 47,
+      "height": 17,
+      "x": 0,
+      "y": 0,
+      "count": 14
+    },
+    {
+      "name": "sp_pixel",
+      "width": 1,
+      "height": 1,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    },
+    {
+      "name": "sp_rate1225_star",
+      "width": 7,
+      "height": 7,
+      "x": 0,
+      "y": 0,
+      "count": 72
+    },
+    {
+      "name": "sp_resultJudgementsNew",
+      "width": 111,
+      "height": 75,
+      "x": 0,
+      "y": 0,
+      "count": 2
+    },
+    {
+      "name": "sp_v3bg_mainmenu",
+      "width": 320,
+      "height": 992,
+      "x": 0,
+      "y": 0,
+      "count": 1
+    }
+  ],
+  "objects": [
+    {
+      "name": "o_2023res_advancedwindow",
+      "sprite": "sp_2023res_advancedwindow"
+    },
+    {
+      "name": "o_2023res_coursesummarywindow",
+      "sprite": "sp_2023res_coursesummarywindow"
+    },
+    {
+      "name": "o_2023res_earningwindow",
+      "sprite": "sp_2023res_earningwindow"
+    },
+    {
+      "name": "o_2023res_playerwindow",
+      "sprite": "sp_2023res_playerwindow"
+    },
+    {
+      "name": "o_2023res_scorewindow",
+      "sprite": "sp_2023res_scorewindow"
+    },
+    {
+      "name": "o_2023res_songwindow",
+      "sprite": "sp_2023res_songwindow"
+    },
+    {
+      "name": "obj_resultsJudges",
+      "sprite": "sp_resultJudgementsNew"
+    }
+  ]
+}

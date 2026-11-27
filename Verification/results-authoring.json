@@ -1,0 +1,42 @@
+[
+  {
+    "scene": "Courses.unity",
+    "authoredObjects": 382,
+    "controllerComponent": 9900000381
+  },
+  {
+    "scene": "Credits.unity",
+    "authoredObjects": 382,
+    "controllerComponent": 9900000381
+  },
+  {
+    "scene": "Gameplay.unity",
+    "authoredObjects": 382,
+    "controllerComponent": 9900000381
+  },
+  {
+    "scene": "Main.unity",
+    "authoredObjects": 382,
+    "controllerComponent": 9900000381
+  },
+  {
+    "scene": "MainMenu.unity",
+    "authoredObjects": 382,
+    "controllerComponent": 9900000381
+  },
+  {
+    "scene": "SongSelect.unity",
+    "authoredObjects": 382,
+    "controllerComponent": 9900000381
+  },
+  {
+    "scene": "SongShop.unity",
+    "authoredObjects": 382,
+    "controllerComponent": 9900000381
+  },
+  {
+    "scene": "Worldcross.unity",
+    "authoredObjects": 382,
+    "controllerComponent": 9900000381
+  }
+]

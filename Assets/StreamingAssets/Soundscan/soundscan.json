@@ -1,0 +1,2542 @@
+{
+  "order": [
+    0,
+    1,
+    3,
+    4,
+    15,
+    6,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    17,
+    18,
+    19,
+    20,
+    11,
+    16
+  ],
+  "maps": [
+    {
+      "id": 0,
+      "name": "Intro to Soundscan",
+      "maximum": 12000,
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 0,
+          "amount": 150.0,
+          "key": ""
+        },
+        {
+          "requirement": 2500,
+          "type": 1,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 4000,
+          "type": 2,
+          "amount": 4.0,
+          "key": ""
+        },
+        {
+          "requirement": 5000,
+          "type": 3,
+          "amount": 0,
+          "key": "soundscanner"
+        },
+        {
+          "requirement": 7500,
+          "type": 4,
+          "amount": 133.0,
+          "key": ""
+        },
+        {
+          "requirement": 10000,
+          "type": 6,
+          "amount": 100.0,
+          "key": ""
+        },
+        {
+          "requirement": 12000,
+          "type": 5,
+          "amount": 1000.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 9000,
+          "song": 133,
+          "grade": 8,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "GTS Pt.1",
+      "maximum": 30000,
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 0,
+          "amount": 250.0,
+          "key": ""
+        },
+        {
+          "requirement": 2400,
+          "type": 4,
+          "amount": 110.0,
+          "key": ""
+        },
+        {
+          "requirement": 5200,
+          "type": 1,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 7800,
+          "type": 4,
+          "amount": 109.0,
+          "key": ""
+        },
+        {
+          "requirement": 11000,
+          "type": 2,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 12500,
+          "type": 10,
+          "amount": 110.0,
+          "key": ""
+        },
+        {
+          "requirement": 14000,
+          "type": 0,
+          "amount": 300.0,
+          "key": ""
+        },
+        {
+          "requirement": 15500,
+          "type": 4,
+          "amount": 111.0,
+          "key": ""
+        },
+        {
+          "requirement": 19000,
+          "type": 1,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 21500,
+          "type": 3,
+          "amount": 0,
+          "key": "ultimate"
+        },
+        {
+          "requirement": 23000,
+          "type": 0,
+          "amount": 350.0,
+          "key": ""
+        },
+        {
+          "requirement": 25500,
+          "type": 3,
+          "amount": 0,
+          "key": "gts1completionist"
+        },
+        {
+          "requirement": 30000,
+          "type": 6,
+          "amount": 100.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 3000,
+          "song": 110,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 9000,
+          "song": 109,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 17000,
+          "song": 111,
+          "grade": 8,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 5000
+        },
+        {
+          "requirement": 25000,
+          "song": 111,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Test Map",
+      "maximum": 1,
+      "rewards": [
+        {
+          "requirement": 1,
+          "type": 0,
+          "amount": 0,
+          "key": ""
+        }
+      ],
+      "gates": []
+    },
+    {
+      "id": 3,
+      "name": "GTS Pt.2",
+      "maximum": 23500,
+      "rewards": [
+        {
+          "requirement": 1500,
+          "type": 1,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 2800,
+          "type": 4,
+          "amount": 113.0,
+          "key": ""
+        },
+        {
+          "requirement": 4500,
+          "type": 0,
+          "amount": 128.0,
+          "key": ""
+        },
+        {
+          "requirement": 6000,
+          "type": 4,
+          "amount": 114.0,
+          "key": ""
+        },
+        {
+          "requirement": 9000,
+          "type": 1,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 10200,
+          "type": 4,
+          "amount": 112.0,
+          "key": ""
+        },
+        {
+          "requirement": 13000,
+          "type": 0,
+          "amount": 256.0,
+          "key": ""
+        },
+        {
+          "requirement": 15000,
+          "type": 10,
+          "amount": 113.0,
+          "key": ""
+        },
+        {
+          "requirement": 18000,
+          "type": 3,
+          "amount": 0,
+          "key": "wavedash"
+        },
+        {
+          "requirement": 21000,
+          "type": 1,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 23500,
+          "type": 3,
+          "amount": 0,
+          "key": "gts2completionist"
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 8000,
+          "song": 114,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 11500,
+          "song": 112,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 16000,
+          "song": 113,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "UNBEATABLE",
+      "maximum": 18000,
+      "rewards": [
+        {
+          "requirement": 1500,
+          "type": 1,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 5000,
+          "type": 4,
+          "amount": 29.0,
+          "key": ""
+        },
+        {
+          "requirement": 7000,
+          "type": 2,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 9500,
+          "type": 4,
+          "amount": 96.0,
+          "key": ""
+        },
+        {
+          "requirement": 12500,
+          "type": 3,
+          "amount": 0,
+          "key": "blankpage"
+        },
+        {
+          "requirement": 15000,
+          "type": 2,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 18000,
+          "type": 5,
+          "amount": 1000.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 6000,
+          "song": 29,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 10000,
+          "song": 96,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 16500,
+          "song": 96,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "7th Beat Games [OLD]",
+      "maximum": 17777,
+      "rewards": [
+        {
+          "requirement": 1777,
+          "type": 4,
+          "amount": 81.0,
+          "key": ""
+        },
+        {
+          "requirement": 8777,
+          "type": 0,
+          "amount": 82.0,
+          "key": ""
+        },
+        {
+          "requirement": 17777,
+          "type": 4,
+          "amount": 82.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 6000,
+          "song": 81,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 10000,
+          "song": 82,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 14000,
+          "song": 81,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        },
+        {
+          "requirement": 15000,
+          "song": 82,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sky Hour Works",
+      "maximum": 17500,
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 0,
+          "amount": 365.0,
+          "key": ""
+        },
+        {
+          "requirement": 3200,
+          "type": 4,
+          "amount": 116.0,
+          "key": ""
+        },
+        {
+          "requirement": 6000,
+          "type": 1,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 8600,
+          "type": 4,
+          "amount": 115.0,
+          "key": ""
+        },
+        {
+          "requirement": 11000,
+          "type": 3,
+          "amount": 0,
+          "key": "isthisreal"
+        },
+        {
+          "requirement": 12500,
+          "type": 1,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 14000,
+          "type": 3,
+          "amount": 0,
+          "key": "naturanav"
+        },
+        {
+          "requirement": 17500,
+          "type": 5,
+          "amount": 500.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 5000,
+          "song": 116,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 9400,
+          "song": 115,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 15000,
+          "song": 116,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        },
+        {
+          "requirement": 16000,
+          "song": 115,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "YIIK I.V",
+      "maximum": 18000,
+      "rewards": [
+        {
+          "requirement": 1999,
+          "type": 2,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 3500,
+          "type": 4,
+          "amount": 143.0,
+          "key": ""
+        },
+        {
+          "requirement": 7000,
+          "type": 1,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 9999,
+          "type": 4,
+          "amount": 142.0,
+          "key": ""
+        },
+        {
+          "requirement": 12021,
+          "type": 3,
+          "amount": 0,
+          "key": "milleniumdebugger"
+        },
+        {
+          "requirement": 14000,
+          "type": 0,
+          "amount": 440.0,
+          "key": ""
+        },
+        {
+          "requirement": 15000,
+          "type": 3,
+          "amount": 0,
+          "key": "thirdendhunter"
+        },
+        {
+          "requirement": 18000,
+          "type": 6,
+          "amount": 100.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 5000,
+          "song": 143,
+          "grade": 5,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 11000,
+          "song": 142,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 16000,
+          "song": 142,
+          "grade": 4,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "long map that isnt worth it",
+      "maximum": 100000,
+      "rewards": [
+        {
+          "requirement": 10000,
+          "type": 2,
+          "amount": 5.0,
+          "key": ""
+        },
+        {
+          "requirement": 20000,
+          "type": 1,
+          "amount": 5.0,
+          "key": ""
+        },
+        {
+          "requirement": 35000,
+          "type": 0,
+          "amount": 500.0,
+          "key": ""
+        },
+        {
+          "requirement": 50000,
+          "type": 5,
+          "amount": 500.0,
+          "key": ""
+        },
+        {
+          "requirement": 75000,
+          "type": 6,
+          "amount": 200.0,
+          "key": ""
+        },
+        {
+          "requirement": 100000,
+          "type": 3,
+          "amount": 0,
+          "key": "reallylongmap"
+        }
+      ],
+      "gates": []
+    },
+    {
+      "id": 9,
+      "name": "Void",
+      "maximum": 1,
+      "rewards": [
+        {
+          "requirement": 1,
+          "type": 3,
+          "amount": 0,
+          "key": "ohno"
+        }
+      ],
+      "gates": []
+    },
+    {
+      "id": 10,
+      "name": "EX-XDRiVER",
+      "maximum": 27000,
+      "rewards": [
+        {
+          "requirement": 2500,
+          "type": 0,
+          "amount": 150.0,
+          "key": ""
+        },
+        {
+          "requirement": 5000,
+          "type": 1,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 5500,
+          "type": 4,
+          "amount": 160.0,
+          "key": ""
+        },
+        {
+          "requirement": 8500,
+          "type": 0,
+          "amount": 200.0,
+          "key": ""
+        },
+        {
+          "requirement": 10000,
+          "type": 4,
+          "amount": 161.0,
+          "key": ""
+        },
+        {
+          "requirement": 13500,
+          "type": 1,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 15000,
+          "type": 4,
+          "amount": 159.0,
+          "key": ""
+        },
+        {
+          "requirement": 18250,
+          "type": 3,
+          "amount": 0,
+          "key": "ignition"
+        },
+        {
+          "requirement": 20000,
+          "type": 2,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 22000,
+          "type": 3,
+          "amount": 0,
+          "key": "lucidity"
+        },
+        {
+          "requirement": 27000,
+          "type": 5,
+          "amount": 500.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 7000,
+          "song": 160,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 11000,
+          "song": 161,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 16000,
+          "song": 159,
+          "grade": 8,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 24000,
+          "song": 160,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        },
+        {
+          "requirement": 25000,
+          "song": 161,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        },
+        {
+          "requirement": 26000,
+          "song": 159,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Sunrise Showdown",
+      "maximum": 50000,
+      "rewards": [
+        {
+          "requirement": 2500,
+          "type": 0,
+          "amount": 240.0,
+          "key": ""
+        },
+        {
+          "requirement": 4000,
+          "type": 4,
+          "amount": 147.0,
+          "key": ""
+        },
+        {
+          "requirement": 7000,
+          "type": 1,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 8000,
+          "type": 4,
+          "amount": 138.0,
+          "key": ""
+        },
+        {
+          "requirement": 12000,
+          "type": 2,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 13000,
+          "type": 4,
+          "amount": 134.0,
+          "key": ""
+        },
+        {
+          "requirement": 16500,
+          "type": 0,
+          "amount": 340.0,
+          "key": ""
+        },
+        {
+          "requirement": 18000,
+          "type": 4,
+          "amount": 155.0,
+          "key": ""
+        },
+        {
+          "requirement": 21500,
+          "type": 3,
+          "amount": 0,
+          "key": "sunrisesplash"
+        },
+        {
+          "requirement": 23500,
+          "type": 4,
+          "amount": 123.0,
+          "key": ""
+        },
+        {
+          "requirement": 27000,
+          "type": 6,
+          "amount": 100.0,
+          "key": ""
+        },
+        {
+          "requirement": 28000,
+          "type": 5,
+          "amount": 100.0,
+          "key": ""
+        },
+        {
+          "requirement": 30000,
+          "type": 4,
+          "amount": 148.0,
+          "key": ""
+        },
+        {
+          "requirement": 35000,
+          "type": 3,
+          "amount": 0,
+          "key": "sunrisestandoff"
+        },
+        {
+          "requirement": 37000,
+          "type": 1,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 38500,
+          "type": 2,
+          "amount": 4.0,
+          "key": ""
+        },
+        {
+          "requirement": 40000,
+          "type": 7,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 43000,
+          "type": 3,
+          "amount": 0,
+          "key": "sunriseshowdown"
+        },
+        {
+          "requirement": 50000,
+          "type": 6,
+          "amount": 400.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 5000,
+          "song": 147,
+          "grade": -1,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1000
+        },
+        {
+          "requirement": 10000,
+          "song": 138,
+          "grade": -1,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1000
+        },
+        {
+          "requirement": 14000,
+          "song": 134,
+          "grade": -1,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1000
+        },
+        {
+          "requirement": 19000,
+          "song": 155,
+          "grade": -1,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1000
+        },
+        {
+          "requirement": 25000,
+          "song": 123,
+          "grade": -1,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1000
+        },
+        {
+          "requirement": 32000,
+          "song": 148,
+          "grade": -1,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1000
+        },
+        {
+          "requirement": 45000,
+          "song": 119,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": -1,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Rotaeno",
+      "maximum": 20000,
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 0,
+          "amount": 300.0,
+          "key": ""
+        },
+        {
+          "requirement": 4500,
+          "type": 4,
+          "amount": 141.0,
+          "key": ""
+        },
+        {
+          "requirement": 8500,
+          "type": 1,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 11000,
+          "type": 4,
+          "amount": 140.0,
+          "key": ""
+        },
+        {
+          "requirement": 14000,
+          "type": 3,
+          "amount": 0,
+          "key": "illuminated"
+        },
+        {
+          "requirement": 15500,
+          "type": 2,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 17000,
+          "type": 3,
+          "amount": 0,
+          "key": "moveurbody"
+        },
+        {
+          "requirement": 20000,
+          "type": 6,
+          "amount": 200.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 6000,
+          "song": 141,
+          "grade": 5,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 12000,
+          "song": 140,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 18000,
+          "song": 140,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Phigros",
+      "maximum": 28000,
+      "rewards": [
+        {
+          "requirement": 1300,
+          "type": 1,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 3000,
+          "type": 0,
+          "amount": 300.0,
+          "key": ""
+        },
+        {
+          "requirement": 3500,
+          "type": 4,
+          "amount": 163.0,
+          "key": ""
+        },
+        {
+          "requirement": 7000,
+          "type": 5,
+          "amount": 100.0,
+          "key": ""
+        },
+        {
+          "requirement": 9000,
+          "type": 4,
+          "amount": 165.0,
+          "key": ""
+        },
+        {
+          "requirement": 12000,
+          "type": 2,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 14500,
+          "type": 4,
+          "amount": 164.0,
+          "key": ""
+        },
+        {
+          "requirement": 18500,
+          "type": 10,
+          "amount": 165.0,
+          "key": ""
+        },
+        {
+          "requirement": 20000,
+          "type": 0,
+          "amount": 500.0,
+          "key": ""
+        },
+        {
+          "requirement": 21500,
+          "type": 3,
+          "amount": 0,
+          "key": "datapatcher"
+        },
+        {
+          "requirement": 24000,
+          "type": 3,
+          "amount": 0,
+          "key": "chronnection"
+        },
+        {
+          "requirement": 26000,
+          "type": 2,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 28000,
+          "type": 6,
+          "amount": 200.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 5000,
+          "song": 163,
+          "grade": 5,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 10000,
+          "song": 165,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 16000,
+          "song": 164,
+          "grade": 8,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 25000,
+          "song": 165,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "NOISZ STARLIVHT",
+      "maximum": 30000,
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 0,
+          "amount": 444.0,
+          "key": ""
+        },
+        {
+          "requirement": 4444,
+          "type": 4,
+          "amount": 162.0,
+          "key": ""
+        },
+        {
+          "requirement": 7000,
+          "type": 3,
+          "amount": 0,
+          "key": "noisz_hakuno"
+        },
+        {
+          "requirement": 10444,
+          "type": 4,
+          "amount": 136.0,
+          "key": ""
+        },
+        {
+          "requirement": 12500,
+          "type": 3,
+          "amount": 0,
+          "key": "noisz_sumire"
+        },
+        {
+          "requirement": 14444,
+          "type": 4,
+          "amount": 135.0,
+          "key": ""
+        },
+        {
+          "requirement": 17000,
+          "type": 3,
+          "amount": 0,
+          "key": "noisz_grace"
+        },
+        {
+          "requirement": 18000,
+          "type": 3,
+          "amount": 0,
+          "key": "noisz_sera"
+        },
+        {
+          "requirement": 20500,
+          "type": 10,
+          "amount": 135.0,
+          "key": ""
+        },
+        {
+          "requirement": 22000,
+          "type": 2,
+          "amount": 5.0,
+          "key": ""
+        },
+        {
+          "requirement": 25000,
+          "type": 3,
+          "amount": 0,
+          "key": "noisz_joker"
+        },
+        {
+          "requirement": 30000,
+          "type": 5,
+          "amount": 500.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 5000,
+          "song": 162,
+          "grade": 6,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 11000,
+          "song": 136,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 15000,
+          "song": 135,
+          "grade": 8,
+          "difficulty": 2.0,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 24444,
+          "song": 135,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "7th Beat Games",
+      "maximum": 22777,
+      "rewards": [
+        {
+          "requirement": 1777,
+          "type": 3,
+          "amount": 0,
+          "key": "1234567"
+        },
+        {
+          "requirement": 4777,
+          "type": 4,
+          "amount": 81.0,
+          "key": ""
+        },
+        {
+          "requirement": 7777,
+          "type": 2,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 9777,
+          "type": 4,
+          "amount": 82.0,
+          "key": ""
+        },
+        {
+          "requirement": 12777,
+          "type": 1,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 14777,
+          "type": 3,
+          "amount": 0,
+          "key": "rdcertification"
+        },
+        {
+          "requirement": 15777,
+          "type": 4,
+          "amount": 182.0,
+          "key": ""
+        },
+        {
+          "requirement": 17777,
+          "type": 2,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 18777,
+          "type": 0,
+          "amount": 777.0,
+          "key": ""
+        },
+        {
+          "requirement": 20777,
+          "type": 10,
+          "amount": 182.0,
+          "key": ""
+        },
+        {
+          "requirement": 22777,
+          "type": 5,
+          "amount": 700.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 6000,
+          "song": 81,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 11000,
+          "song": 82,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 19000,
+          "song": 82,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Encore Ensemble",
+      "maximum": 20250,
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 0,
+          "amount": 225.0,
+          "key": ""
+        },
+        {
+          "requirement": 2500,
+          "type": 10,
+          "amount": 69.0,
+          "key": ""
+        },
+        {
+          "requirement": 5500,
+          "type": 1,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 7000,
+          "type": 10,
+          "amount": 67.0,
+          "key": ""
+        },
+        {
+          "requirement": 10000,
+          "type": 5,
+          "amount": 100.0,
+          "key": ""
+        },
+        {
+          "requirement": 11500,
+          "type": 10,
+          "amount": 39.0,
+          "key": ""
+        },
+        {
+          "requirement": 14000,
+          "type": 6,
+          "amount": 100.0,
+          "key": ""
+        },
+        {
+          "requirement": 16000,
+          "type": 10,
+          "amount": 31.0,
+          "key": ""
+        },
+        {
+          "requirement": 18500,
+          "type": 2,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 20250,
+          "type": 12,
+          "amount": 1.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 3000,
+          "song": 69,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 7.0,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 8000,
+          "song": 67,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 7.0,
+          "bypassable": true,
+          "cost": 2500
+        },
+        {
+          "requirement": 12500,
+          "song": 39,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 7.0,
+          "bypassable": true,
+          "cost": 3000
+        },
+        {
+          "requirement": 17000,
+          "song": 31,
+          "grade": -1,
+          "difficulty": 3.0,
+          "decrypt": 7.0,
+          "bypassable": true,
+          "cost": 3500
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "smots gaming",
+      "maximum": 8888,
+      "rewards": [
+        {
+          "requirement": 800,
+          "type": 0,
+          "amount": 8.0,
+          "key": ""
+        },
+        {
+          "requirement": 2800,
+          "type": 1,
+          "amount": 8.0,
+          "key": ""
+        },
+        {
+          "requirement": 4800,
+          "type": 4,
+          "amount": 187.0,
+          "key": ""
+        },
+        {
+          "requirement": 6800,
+          "type": 3,
+          "amount": 0,
+          "key": "smots2"
+        },
+        {
+          "requirement": 8000,
+          "type": 10,
+          "amount": 187.0,
+          "key": ""
+        },
+        {
+          "requirement": 8888,
+          "type": 5,
+          "amount": 800.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 7800,
+          "song": 187,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 7.0,
+          "bypassable": true,
+          "cost": 2000
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Soma Union",
+      "maximum": 18000,
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 0,
+          "amount": 500.0,
+          "key": ""
+        },
+        {
+          "requirement": 5000,
+          "type": 4,
+          "amount": 195.0,
+          "key": ""
+        },
+        {
+          "requirement": 8000,
+          "type": 1,
+          "amount": 3.0,
+          "key": ""
+        },
+        {
+          "requirement": 10000,
+          "type": 4,
+          "amount": 194.0,
+          "key": ""
+        },
+        {
+          "requirement": 12500,
+          "type": 5,
+          "amount": 500.0,
+          "key": ""
+        },
+        {
+          "requirement": 14000,
+          "type": 3,
+          "amount": 0,
+          "key": "soma1"
+        },
+        {
+          "requirement": 16000,
+          "type": 3,
+          "amount": 0,
+          "key": "soma2"
+        },
+        {
+          "requirement": 18000,
+          "type": 2,
+          "amount": 2.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 6000,
+          "song": 195,
+          "grade": 6,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1500
+        },
+        {
+          "requirement": 11000,
+          "song": 194,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 15000,
+          "song": 194,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 3.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "NEODITRONIX",
+      "maximum": 28000,
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 0,
+          "amount": 200.0,
+          "key": ""
+        },
+        {
+          "requirement": 5000,
+          "type": 4,
+          "amount": 197.0,
+          "key": ""
+        },
+        {
+          "requirement": 7000,
+          "type": 1,
+          "amount": 2.0,
+          "key": ""
+        },
+        {
+          "requirement": 10000,
+          "type": 2,
+          "amount": 1.0,
+          "key": ""
+        },
+        {
+          "requirement": 11000,
+          "type": 4,
+          "amount": 198.0,
+          "key": ""
+        },
+        {
+          "requirement": 12500,
+          "type": 3,
+          "amount": 0,
+          "key": "neoditronix1"
+        },
+        {
+          "requirement": 15000,
+          "type": 0,
+          "amount": 256.0,
+          "key": ""
+        },
+        {
+          "requirement": 17000,
+          "type": 4,
+          "amount": 199.0,
+          "key": ""
+        },
+        {
+          "requirement": 19000,
+          "type": 6,
+          "amount": 100.0,
+          "key": ""
+        },
+        {
+          "requirement": 20500,
+          "type": 10,
+          "amount": 197.0,
+          "key": ""
+        },
+        {
+          "requirement": 22500,
+          "type": 10,
+          "amount": 198.0,
+          "key": ""
+        },
+        {
+          "requirement": 25000,
+          "type": 10,
+          "amount": 199.0,
+          "key": ""
+        },
+        {
+          "requirement": 26000,
+          "type": 5,
+          "amount": 500.0,
+          "key": ""
+        },
+        {
+          "requirement": 28000,
+          "type": 3,
+          "amount": 0,
+          "key": "neoditronix2"
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 8000,
+          "song": 197,
+          "grade": 6,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1500
+        },
+        {
+          "requirement": 14000,
+          "song": 198,
+          "grade": 6,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2000
+        },
+        {
+          "requirement": 18000,
+          "song": 199,
+          "grade": 7,
+          "difficulty": -1,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 2500
+        },
+        {
+          "requirement": 20000,
+          "song": 197,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 7.0,
+          "bypassable": false,
+          "cost": 0
+        },
+        {
+          "requirement": 22000,
+          "song": 198,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 7.0,
+          "bypassable": false,
+          "cost": 0
+        },
+        {
+          "requirement": 24000,
+          "song": 199,
+          "grade": -1,
+          "difficulty": 2.0,
+          "decrypt": 7.0,
+          "bypassable": false,
+          "cost": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "The Chimaera",
+      "maximum": 7777,
+      "rewards": [
+        {
+          "requirement": 7777,
+          "type": 10,
+          "amount": 193.0,
+          "key": ""
+        }
+      ],
+      "gates": [
+        {
+          "requirement": 1000,
+          "song": 116,
+          "grade": 2,
+          "difficulty": 2.0,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1200
+        },
+        {
+          "requirement": 2000,
+          "song": 115,
+          "grade": 2,
+          "difficulty": 2.0,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1250
+        },
+        {
+          "requirement": 3000,
+          "song": 197,
+          "grade": 2,
+          "difficulty": 2.0,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1150
+        },
+        {
+          "requirement": 4000,
+          "song": 198,
+          "grade": 2,
+          "difficulty": 2.0,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1200
+        },
+        {
+          "requirement": 5000,
+          "song": 199,
+          "grade": 2,
+          "difficulty": 2.0,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1250
+        },
+        {
+          "requirement": 6000,
+          "song": 193,
+          "grade": 2,
+          "difficulty": 2.0,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1200
+        },
+        {
+          "requirement": 7000,
+          "song": 183,
+          "grade": 2,
+          "difficulty": 2.0,
+          "decrypt": -1,
+          "bypassable": true,
+          "cost": 1250
+        }
+      ]
+    }
+  ],
+  "challenges": [
+    {
+      "id": 0,
+      "tier": 0,
+      "description": "",
+      "shortDescription": "NO CHALLENGE"
+    },
+    {
+      "id": 1,
+      "tier": 1.0,
+      "description": "Gauge loss from missing notes is doubled",
+      "shortDescription": "GAUGE LOSS DOUBLED"
+    },
+    {
+      "id": 2,
+      "tier": 1.0,
+      "description": "Gauge gain from hitting notes is halved",
+      "shortDescription": "GAUGE GAIN HALVED"
+    },
+    {
+      "id": 3,
+      "tier": 1.0,
+      "description": "Song plays at 110% speed",
+      "shortDescription": "SONG SPEED 110%"
+    },
+    {
+      "id": 4,
+      "tier": 1.0,
+      "description": "Timing windows reduced by 10%",
+      "shortDescription": "TIMING WINDOWS 90%"
+    },
+    {
+      "id": 5,
+      "tier": 2.0,
+      "description": "Gauge loss is doubled and gain is halved",
+      "shortDescription": "GAUGE LOSS+ / GAIN-"
+    },
+    {
+      "id": 6,
+      "tier": 2.0,
+      "description": "Song plays at 125% speed",
+      "shortDescription": "SONG SPEED 125%"
+    },
+    {
+      "id": 7,
+      "tier": 2.0,
+      "description": "Scroll speed reduced to 50%",
+      "shortDescription": "SCROLL SPEED 50%"
+    },
+    {
+      "id": 8,
+      "tier": 2.0,
+      "description": "Scroll speed increased to 150%",
+      "shortDescription": "SCROLL SPEED 150%"
+    },
+    {
+      "id": 9,
+      "tier": 2.0,
+      "description": "Small gauge drop for anything below A-CRIT",
+      "shortDescription": "GAUGE LOSS BELOW A-CRIT"
+    },
+    {
+      "id": 10,
+      "tier": 2.0,
+      "description": "Random chance to fail on Miss",
+      "shortDescription": "RANDOM FAIL CHANCE ON MISS"
+    },
+    {
+      "id": 11,
+      "tier": 2.0,
+      "description": "Timing windows reduced by 25%",
+      "shortDescription": "TIMING WINDOWS 75%"
+    },
+    {
+      "id": 12,
+      "tier": 3.0,
+      "description": "Song plays at 150% speed",
+      "shortDescription": "SONG SPEED 150%"
+    },
+    {
+      "id": 13,
+      "tier": 3.0,
+      "description": "Scroll speed set to 1",
+      "shortDescription": "SCROLL SPEED 1"
+    },
+    {
+      "id": 14,
+      "tier": 3.0,
+      "description": "Scroll speed set to 20",
+      "shortDescription": "SCROLL SPEED 20"
+    },
+    {
+      "id": 15,
+      "tier": 3.0,
+      "description": "Use ULTIMATE decrypt mode (fail on Miss)",
+      "shortDescription": "ULTIMATE DECRYPT STYLE"
+    },
+    {
+      "id": 16,
+      "tier": 3.0,
+      "description": "Notes fall in a wave pattern",
+      "shortDescription": "WAVY NOTES"
+    },
+    {
+      "id": 17,
+      "tier": 3.0,
+      "description": "Timing windows reduced by 50%",
+      "shortDescription": "TIMING WINDOWS 50%"
+    },
+    {
+      "id": 18,
+      "tier": 4.0,
+      "description": "Use ULTIMATE-X decrypt mode (fail on any judgement below CRIT)",
+      "shortDescription": "ULTIMATE-X DECRYPT STYLE"
+    },
+    {
+      "id": 19,
+      "tier": 4.0,
+      "description": "Scroll speed set to a random value between 1 and 20",
+      "shortDescription": "SCROLL SPEED RANDOM (1-20)"
+    },
+    {
+      "id": 20,
+      "tier": 4.0,
+      "description": "Scroll speed randomizes every 5-10 seconds",
+      "shortDescription": "RANDOM SCROLL SPEED OVER TIME"
+    },
+    {
+      "id": 21,
+      "tier": 4.0,
+      "description": "Lanes scroll at independent speeds",
+      "shortDescription": "INDEPENDENT LANE SPEED"
+    },
+    {
+      "id": 22,
+      "tier": 4.0,
+      "description": "Timing windows reduced by 75%",
+      "shortDescription": "TIMING WINDOW 25%"
+    },
+    {
+      "id": 23,
+      "tier": 4.0,
+      "description": "Wave mod randomizes every 5-10 seconds",
+      "shortDescription": "RANDOM WAVE MOD OVER TIME"
+    },
+    {
+      "id": 24,
+      "tier": 5.0,
+      "description": "All lane input is mirrored",
+      "shortDescription": "LANE INPUT MIRRORED"
+    },
+    {
+      "id": 25,
+      "tier": 5.0,
+      "description": "Scroll speed set to -1",
+      "shortDescription": "SCROLL SPEED -1"
+    },
+    {
+      "id": 26,
+      "tier": 5.0,
+      "description": "Scroll speed set to a random value between 1 and 50",
+      "shortDescription": "RANDOM SCROLL SPEED (1-50)"
+    },
+    {
+      "id": 27,
+      "tier": 5.0,
+      "description": "Song speed increases based on current combo",
+      "shortDescription": "SONG SPEED BASED ON COMBO"
+    },
+    {
+      "id": 28,
+      "tier": 5.0,
+      "description": "Song speed increases based on progress in song",
+      "shortDescription": "SONG SPEED GRADUAL+"
+    },
+    {
+      "id": 29,
+      "tier": 5.0,
+      "description": "Song plays at 175% speed",
+      "shortDescription": "SONG SPEED 175%"
+    },
+    {
+      "id": 30,
+      "tier": 6.0,
+      "description": "Use ULTIMATE-XX decrypt mode (fail on any judgement below A-CRIT)",
+      "shortDescription": "ULTIMATE-XX DECRYPT STYLE"
+    }
+  ],
+  "boostMultipliers": [
+    1.0,
+    1.2,
+    1.5,
+    1.8
+  ],
+  "pathMultipliers": [
+    1.0,
+    1.3,
+    1.5
+  ],
+  "difficultyMultipliers": [
+    1.0,
+    1.05,
+    1.1,
+    1.15
+  ],
+  "challengeMultipliers": [
+    0,
+    0.25,
+    0.5,
+    1.0,
+    1.3,
+    1.6,
+    2.0
+  ],
+  "legacySubstitutions": [
+    {
+      "map": 0,
+      "legacyIndex": 3.0,
+      "rewardIndex": 3.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 0,
+      "legacyIndex": 4.0,
+      "rewardIndex": 4.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 5.0,
+      "type": 0,
+      "amount": 200.0
+    },
+    {
+      "map": 0,
+      "legacyIndex": 6.0,
+      "rewardIndex": 6.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 1.0,
+      "legacyIndex": 2.0,
+      "rewardIndex": 3.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 1.0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 1.0,
+      "type": 0,
+      "amount": 200.0
+    },
+    {
+      "map": 1.0,
+      "legacyIndex": 6.0,
+      "rewardIndex": 9.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 1.0,
+      "legacyIndex": 8.0,
+      "rewardIndex": 7.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 1.0,
+      "legacyIndex": 9.0,
+      "rewardIndex": 11.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 1.0,
+      "legacyIndex": 10.0,
+      "rewardIndex": 12.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 3.0,
+      "legacyIndex": 1.0,
+      "rewardIndex": 3.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 3.0,
+      "legacyIndex": 2.0,
+      "rewardIndex": 8.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 3.0,
+      "legacyIndex": 3.0,
+      "rewardIndex": 5.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 3.0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 1.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 3.0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 7.0,
+      "type": 1,
+      "amount": 1.0
+    },
+    {
+      "map": 3.0,
+      "legacyIndex": 6.0,
+      "rewardIndex": 10.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 4.0,
+      "legacyIndex": 1.0,
+      "rewardIndex": 1.0,
+      "type": 0,
+      "amount": 200.0
+    },
+    {
+      "map": 6.0,
+      "legacyIndex": 2.0,
+      "rewardIndex": 1.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 6.0,
+      "legacyIndex": 3.0,
+      "rewardIndex": 4.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 6.0,
+      "legacyIndex": 4.0,
+      "rewardIndex": 3.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 6.0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 6.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 6.0,
+      "legacyIndex": 6.0,
+      "rewardIndex": 7.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 7.0,
+      "legacyIndex": 1.0,
+      "rewardIndex": 4.0,
+      "type": 1,
+      "amount": 1.0
+    },
+    {
+      "map": 7.0,
+      "legacyIndex": 2.0,
+      "rewardIndex": 1.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 7.0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 3.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 7.0,
+      "legacyIndex": 6.0,
+      "rewardIndex": 6.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 7.0,
+      "legacyIndex": 7.0,
+      "rewardIndex": 7.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 10.0,
+      "legacyIndex": 1.0,
+      "rewardIndex": 4.0,
+      "type": 0,
+      "amount": 150.0
+    },
+    {
+      "map": 10.0,
+      "legacyIndex": 3.0,
+      "rewardIndex": 7.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 10.0,
+      "legacyIndex": 4.0,
+      "rewardIndex": 2.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 10.0,
+      "legacyIndex": 6.0,
+      "rewardIndex": 10.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 10.0,
+      "legacyIndex": 7.0,
+      "rewardIndex": 6.0,
+      "type": 0,
+      "amount": 400.0
+    },
+    {
+      "map": 10.0,
+      "legacyIndex": 8.0,
+      "rewardIndex": 9.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 1.0,
+      "rewardIndex": 1.0,
+      "type": 0,
+      "amount": 200.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 3.0,
+      "rewardIndex": 3.0,
+      "type": 0,
+      "amount": 200.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 5.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 7.0,
+      "rewardIndex": 7.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 8.0,
+      "rewardIndex": 8.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 9.0,
+      "rewardIndex": 12.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 10.0,
+      "rewardIndex": 10.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 11.0,
+      "rewardIndex": 11.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 12.0,
+      "rewardIndex": 9.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 13.0,
+      "rewardIndex": 13.0,
+      "type": 0,
+      "amount": 400.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 16.0,
+      "rewardIndex": 16.0,
+      "type": 1,
+      "amount": 7.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 17.0,
+      "rewardIndex": 17.0,
+      "type": 0,
+      "amount": 400.0
+    },
+    {
+      "map": 11.0,
+      "legacyIndex": 18.0,
+      "rewardIndex": 18.0,
+      "type": 1,
+      "amount": 10.0
+    },
+    {
+      "map": 12.0,
+      "legacyIndex": 1.0,
+      "rewardIndex": 1.0,
+      "type": 0,
+      "amount": 100.0
+    },
+    {
+      "map": 12.0,
+      "legacyIndex": 2.0,
+      "rewardIndex": 4.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 12.0,
+      "legacyIndex": 4.0,
+      "rewardIndex": 3.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 12.0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 6.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 12.0,
+      "legacyIndex": 6.0,
+      "rewardIndex": 7.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 13.0,
+      "legacyIndex": 2.0,
+      "rewardIndex": 2.0,
+      "type": 1,
+      "amount": 2.0
+    },
+    {
+      "map": 13.0,
+      "legacyIndex": 5.0,
+      "rewardIndex": 3.0,
+      "type": 0,
+      "amount": 300.0
+    },
+    {
+      "map": 13.0,
+      "legacyIndex": 6.0,
+      "rewardIndex": 6.0,
+      "type": 1,
+      "amount": 2.0
+    },
+    {
+      "map": 13.0,
+      "legacyIndex": 7.0,
+      "rewardIndex": 10.0,
+      "type": 0,
+      "amount": 500.0
+    },
+    {
+      "map": 13.0,
+      "legacyIndex": 8.0,
+      "rewardIndex": 4.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 13.0,
+      "legacyIndex": 8.0,
+      "rewardIndex": 7.0,
+      "type": 1,
+      "amount": 3.0
+    },
+    {
+      "map": 13.0,
+      "legacyIndex": 9.0,
+      "rewardIndex": 12.0,
+      "type": 1,
+      "amount": 5.0
+    },
+    {
+      "map": 13.0,
+      "legacyIndex": 10.0,
+      "rewardIndex": 9.0,
+      "type": 1,
+      "amount": 3.0
+    }
+  ],
+  "sources": [
+    "gml_GlobalScript_create_soundscan_maps.gml",
+    "gml_GlobalScript_create_soundscan_challenges.gml",
+    "gml_Object_o_soundscan_map_Create_0.gml"
+  ]
+}

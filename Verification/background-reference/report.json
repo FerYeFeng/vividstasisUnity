@@ -1,0 +1,195 @@
+{
+  "softwareReference": true,
+  "gpuVerified": false,
+  "frames": [
+    {
+      "room": "scene_results_2023",
+      "time": 0,
+      "layers": [
+        {
+          "name": "sp_v3bg_mainmenu",
+          "depth": 300,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": null
+        },
+        {
+          "name": "bg_eventline",
+          "depth": 200,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        }
+      ],
+      "path": "E:\\UnityDLProject\\vividstasisUnity\\Verification\\background-reference\\scene_results_2023-0.png"
+    },
+    {
+      "room": "scene_results_2023",
+      "time": 2,
+      "layers": [
+        {
+          "name": "sp_v3bg_mainmenu",
+          "depth": 300,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": null
+        },
+        {
+          "name": "bg_eventline",
+          "depth": 200,
+          "x": -120.0,
+          "y": -120.0,
+          "effect": "_filter_heathaze"
+        }
+      ],
+      "path": "E:\\UnityDLProject\\vividstasisUnity\\Verification\\background-reference\\scene_results_2023-2.png"
+    },
+    {
+      "room": "scene_results_2023",
+      "time": 7,
+      "layers": [
+        {
+          "name": "sp_v3bg_mainmenu",
+          "depth": 300,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": null
+        },
+        {
+          "name": "bg_eventline",
+          "depth": 200,
+          "x": -420.0,
+          "y": -420.0,
+          "effect": "_filter_heathaze"
+        }
+      ],
+      "path": "E:\\UnityDLProject\\vividstasisUnity\\Verification\\background-reference\\scene_results_2023-7.png"
+    },
+    {
+      "room": "scene_multiplayer_lobby",
+      "time": 0,
+      "layers": [
+        {
+          "name": "bg_eventline",
+          "depth": 600,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_v3bg_mainmenu",
+          "depth": 500,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": null
+        },
+        {
+          "name": "sp_v4bg_pattern",
+          "depth": 400,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_v4bg_arcade",
+          "depth": 300,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_invertBanner",
+          "depth": 100,
+          "x": 0.0,
+          "y": 156.0,
+          "effect": null
+        }
+      ],
+      "path": "E:\\UnityDLProject\\vividstasisUnity\\Verification\\background-reference\\scene_multiplayer_lobby-0.png"
+    },
+    {
+      "room": "scene_multiplayer_lobby",
+      "time": 2,
+      "layers": [
+        {
+          "name": "bg_eventline",
+          "depth": 600,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_v3bg_mainmenu",
+          "depth": 500,
+          "x": 0.0,
+          "y": -120.0,
+          "effect": null
+        },
+        {
+          "name": "sp_v4bg_pattern",
+          "depth": 400,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_v4bg_arcade",
+          "depth": 300,
+          "x": -120.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_invertBanner",
+          "depth": 100,
+          "x": -120.0,
+          "y": 156.0,
+          "effect": null
+        }
+      ],
+      "path": "E:\\UnityDLProject\\vividstasisUnity\\Verification\\background-reference\\scene_multiplayer_lobby-2.png"
+    },
+    {
+      "room": "scene_multiplayer_lobby",
+      "time": 7,
+      "layers": [
+        {
+          "name": "bg_eventline",
+          "depth": 600,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_v3bg_mainmenu",
+          "depth": 500,
+          "x": 0.0,
+          "y": -420.0,
+          "effect": null
+        },
+        {
+          "name": "sp_v4bg_pattern",
+          "depth": 400,
+          "x": 0.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_v4bg_arcade",
+          "depth": 300,
+          "x": -420.0,
+          "y": 0.0,
+          "effect": "_filter_heathaze"
+        },
+        {
+          "name": "sp_invertBanner",
+          "depth": 100,
+          "x": -420.0,
+          "y": 156.0,
+          "effect": null
+        }
+      ],
+      "path": "E:\\UnityDLProject\\vividstasisUnity\\Verification\\background-reference\\scene_multiplayer_lobby-7.png"
+    }
+  ]
+}

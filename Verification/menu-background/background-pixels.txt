@@ -1,0 +1,2 @@
+Mean source/filter pixel difference: 17.423443287037
+Mean animated/frozen distortion difference at identical source time: 17.4028703703704

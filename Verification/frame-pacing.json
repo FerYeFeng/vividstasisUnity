@@ -1,0 +1,18 @@
+{
+    "fps": 217.90500649147016,
+    "medianMs": 4.153103567659855,
+    "p95Ms": 6.824900861829519,
+    "frames": 1090,
+    "width": 640,
+    "height": 480,
+    "songClockChanges": 1090,
+    "dspClockChanges": 234,
+    "clockHz": 217.90500649147016,
+    "dspHz": 46.77960689816882,
+    "playfieldClockChanges": 1090,
+    "playfieldClockHz": 217.90500649147016,
+    "maxAudioErrorMs": 34.41744733333518,
+    "pauseStable": true,
+    "resumed": true,
+    "errors": []
+}

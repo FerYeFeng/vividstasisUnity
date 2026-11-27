@@ -1,0 +1,816 @@
+{
+  "regular": [
+    "class1v",
+    "class2v",
+    "class3v",
+    "class4v",
+    "class5v",
+    "class6v",
+    "class7v",
+    "class8v",
+    "class9v",
+    "class10v",
+    "class11v",
+    "class12v",
+    "class13v"
+  ],
+  "horizon": [
+    "horizon1v",
+    "horizon2v",
+    "horizon3v",
+    "horizon4v",
+    "horizon5v",
+    "horizon6v",
+    "horizon7v",
+    "horizon8v",
+    "horizon9v",
+    "scarlettrial1",
+    "scarlettrial2"
+  ],
+  "courses": [
+    {
+      "id": "class1v",
+      "name": "Class 1",
+      "rank": 1,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 9,
+          "difficulty": 0
+        },
+        {
+          "id": 24,
+          "difficulty": 0
+        },
+        {
+          "id": 62,
+          "difficulty": 0
+        },
+        {
+          "id": 79,
+          "difficulty": 0
+        }
+      ]
+    },
+    {
+      "id": "class2v",
+      "name": "Class 2",
+      "rank": 2,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 36,
+          "difficulty": 1
+        },
+        {
+          "id": 30,
+          "difficulty": 1
+        },
+        {
+          "id": 50,
+          "difficulty": 0
+        },
+        {
+          "id": 19,
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "class3v",
+      "name": "Class 3",
+      "rank": 3,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 84,
+          "difficulty": 1
+        },
+        {
+          "id": 8,
+          "difficulty": 1
+        },
+        {
+          "id": 158,
+          "difficulty": 0
+        },
+        {
+          "id": 98,
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "id": "class4v",
+      "name": "Class 4",
+      "rank": 4,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 58,
+          "difficulty": 1
+        },
+        {
+          "id": 32,
+          "difficulty": 1
+        },
+        {
+          "id": 61,
+          "difficulty": 1
+        },
+        {
+          "id": 37,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "class5v",
+      "name": "Class 5",
+      "rank": 5,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 53,
+          "difficulty": 1
+        },
+        {
+          "id": 144,
+          "difficulty": 1
+        },
+        {
+          "id": 41,
+          "difficulty": 1
+        },
+        {
+          "id": 44,
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "class6v",
+      "name": "Class 6",
+      "rank": 6,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 94,
+          "difficulty": 1
+        },
+        {
+          "id": 52,
+          "difficulty": 2
+        },
+        {
+          "id": 95,
+          "difficulty": 2
+        },
+        {
+          "id": 59,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "class7v",
+      "name": "Class 7",
+      "rank": 7,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 68,
+          "difficulty": 1
+        },
+        {
+          "id": 70,
+          "difficulty": 2
+        },
+        {
+          "id": 10,
+          "difficulty": 3
+        },
+        {
+          "id": 47,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "class8v",
+      "name": "Class 8",
+      "rank": 8,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 88,
+          "difficulty": 2
+        },
+        {
+          "id": 80,
+          "difficulty": 3
+        },
+        {
+          "id": 74,
+          "difficulty": 3
+        },
+        {
+          "id": 71,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "class9v",
+      "name": "Class 9",
+      "rank": 9,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 108,
+          "difficulty": 3
+        },
+        {
+          "id": 138,
+          "difficulty": 2
+        },
+        {
+          "id": 90,
+          "difficulty": 2
+        },
+        {
+          "id": 172,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "class10v",
+      "name": "Class 10",
+      "rank": 10,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 175,
+          "difficulty": 2
+        },
+        {
+          "id": 18,
+          "difficulty": 3
+        },
+        {
+          "id": 174,
+          "difficulty": 2
+        },
+        {
+          "id": 177,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "class11v",
+      "name": "Class 11",
+      "rank": 11,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 120,
+          "difficulty": 2
+        },
+        {
+          "id": 148,
+          "difficulty": 3
+        },
+        {
+          "id": 65,
+          "difficulty": 3
+        },
+        {
+          "id": 85,
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "class12v",
+      "name": "Class 12",
+      "rank": 12,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 199,
+          "difficulty": 3
+        },
+        {
+          "id": 34,
+          "difficulty": 3
+        },
+        {
+          "id": 126,
+          "difficulty": 3
+        },
+        {
+          "id": 128,
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "class13v",
+      "name": "Class Omega",
+      "rank": 13,
+      "horizon": false,
+      "life": 100,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 191,
+          "difficulty": 3
+        },
+        {
+          "id": 137,
+          "difficulty": 3
+        },
+        {
+          "id": 60,
+          "difficulty": 3
+        },
+        {
+          "id": 106,
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "horizon1v",
+      "name": "Horizon Class A1",
+      "rank": 0,
+      "horizon": true,
+      "life": 200.0,
+      "regen": 100.0,
+      "losses": [
+        0,
+        5.0,
+        5.0,
+        10.0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 121,
+          "difficulty": 2
+        },
+        {
+          "id": 152,
+          "difficulty": 2
+        },
+        {
+          "id": 5,
+          "difficulty": 3
+        },
+        {
+          "id": 40,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "horizon2v",
+      "name": "Horizon Class A2",
+      "rank": 0,
+      "horizon": true,
+      "life": 200.0,
+      "regen": 100.0,
+      "losses": [
+        0,
+        5.0,
+        5.0,
+        10.0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 196,
+          "difficulty": 2
+        },
+        {
+          "id": 17,
+          "difficulty": 3
+        },
+        {
+          "id": 169,
+          "difficulty": 2
+        },
+        {
+          "id": 179,
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "horizon3v",
+      "name": "Horizon Class B1",
+      "rank": 0,
+      "horizon": true,
+      "life": 300.0,
+      "regen": 50.0,
+      "losses": [
+        0,
+        5.0,
+        5.0,
+        10.0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 147,
+          "difficulty": 2
+        },
+        {
+          "id": 73,
+          "difficulty": 2
+        },
+        {
+          "id": 124,
+          "difficulty": 2
+        },
+        {
+          "id": 168,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "horizon4v",
+      "name": "Horizon Class B2",
+      "rank": 0,
+      "horizon": true,
+      "life": 300.0,
+      "regen": 50.0,
+      "losses": [
+        0,
+        5.0,
+        5.0,
+        10.0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 149,
+          "difficulty": 2
+        },
+        {
+          "id": 154,
+          "difficulty": 2
+        },
+        {
+          "id": 186,
+          "difficulty": 3
+        },
+        {
+          "id": 50,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "horizon5v",
+      "name": "Horizon Class C1",
+      "rank": 0,
+      "horizon": true,
+      "life": 400.0,
+      "regen": 30.0,
+      "losses": [
+        0,
+        5.0,
+        5.0,
+        10.0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 134,
+          "difficulty": 2
+        },
+        {
+          "id": 190,
+          "difficulty": 3
+        },
+        {
+          "id": 188,
+          "difficulty": 2
+        },
+        {
+          "id": 146,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "horizon6v",
+      "name": "Horizon Class C2",
+      "rank": 0,
+      "horizon": true,
+      "life": 400.0,
+      "regen": 30.0,
+      "losses": [
+        0,
+        5.0,
+        5.0,
+        10.0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 176,
+          "difficulty": 2
+        },
+        {
+          "id": 64,
+          "difficulty": 2
+        },
+        {
+          "id": 107,
+          "difficulty": 3
+        },
+        {
+          "id": 43,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "horizon7v",
+      "name": "Horizon Class D",
+      "rank": 0,
+      "horizon": true,
+      "life": 500.0,
+      "regen": 20.0,
+      "losses": [
+        0,
+        5.0,
+        5.0,
+        10.0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 173,
+          "difficulty": 3
+        },
+        {
+          "id": 83,
+          "difficulty": 2
+        },
+        {
+          "id": 123,
+          "difficulty": 3
+        },
+        {
+          "id": 166,
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "horizon8v",
+      "name": "Horizon Class Kaiden",
+      "rank": 0,
+      "horizon": true,
+      "life": 100.0,
+      "regen": 10.0,
+      "losses": [
+        0,
+        2.0,
+        5.0,
+        10.0
+      ],
+      "hidden": true,
+      "songs": [
+        {
+          "id": 132,
+          "difficulty": 3
+        },
+        {
+          "id": 178,
+          "difficulty": 3
+        },
+        {
+          "id": 105,
+          "difficulty": 3
+        },
+        {
+          "id": 119,
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "id": "horizon9v",
+      "name": "Horizon Class X-Kaiden",
+      "rank": 0,
+      "horizon": true,
+      "life": 50.0,
+      "regen": 5.0,
+      "losses": [
+        0,
+        2.0,
+        5.0,
+        10.0
+      ],
+      "hidden": true,
+      "songs": [
+        {
+          "id": 203,
+          "difficulty": 3
+        },
+        {
+          "id": 206,
+          "difficulty": 3
+        },
+        {
+          "id": 180,
+          "difficulty": 3
+        },
+        {
+          "id": 205,
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "scarlettrial1",
+      "name": "Blood Gate",
+      "rank": 0,
+      "horizon": true,
+      "life": 1.0,
+      "regen": 0,
+      "losses": [
+        0,
+        0,
+        0,
+        1.0
+      ],
+      "hidden": false,
+      "songs": [
+        {
+          "id": 69,
+          "difficulty": 3
+        },
+        {
+          "id": 67,
+          "difficulty": 3
+        },
+        {
+          "id": 39,
+          "difficulty": 3
+        },
+        {
+          "id": 31,
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "id": "scarlettrial2",
+      "name": "Blood Trial",
+      "rank": 0,
+      "horizon": true,
+      "life": 10000000.0,
+      "regen": 0,
+      "losses": [
+        3.0,
+        33.0,
+        66.0,
+        666.0
+      ],
+      "hidden": true,
+      "songs": [
+        {
+          "id": 180,
+          "difficulty": 3
+        }
+      ]
+    }
+  ],
+  "references": [
+    "gml_GlobalScript_create_song_courses.gml",
+    "gml_Object_o_scarletdeathclearchecker_Step_0.gml"
+  ]
+}

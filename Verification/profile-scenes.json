@@ -1,0 +1,50 @@
+{
+  "scenes": [
+    {
+      "scene": "Courses.unity",
+      "objects": 4617,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Credits.unity",
+      "objects": 4617,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Gameplay.unity",
+      "objects": 4617,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Main.unity",
+      "objects": 4617,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "MainMenu.unity",
+      "objects": 4617,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "SongSelect.unity",
+      "objects": 4617,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "SongShop.unity",
+      "objects": 4617,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Worldcross.unity",
+      "objects": 4617,
+      "allBindingsAssigned": true
+    }
+  ],
+  "achievements": 53,
+  "titles": 162,
+  "sourceDefinitionFieldsVerified": true,
+  "originalGeometryVerified": true,
+  "launchedGame": false,
+  "runtimeInputVerified": false
+}

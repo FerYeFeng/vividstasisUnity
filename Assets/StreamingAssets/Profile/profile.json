@@ -1,0 +1,2400 @@
+{
+  "achievements": [
+    {
+      "name": "Connected",
+      "description": "View the Prologue.",
+      "key": "story_prologue",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Pyromaniac",
+      "description": "Cleared the first story lock.",
+      "key": "story_pyromania",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Missing Link",
+      "description": "View the ending of Chapter 1.",
+      "key": "story_ch1done",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Marcet Sine Adversario Virtus",
+      "description": "Cleared the second story lock.",
+      "key": "story_valor",
+      "overlay": 2,
+      "hidden": false
+    },
+    {
+      "name": "The Worldkeeper's Sorrow",
+      "description": "Cleared the third story lock.",
+      "key": "story_unravel",
+      "overlay": 2,
+      "hidden": false
+    },
+    {
+      "name": "Turning Point",
+      "description": "View the ending of Chapter 2.",
+      "key": "story_ch2done",
+      "overlay": 2,
+      "hidden": false
+    },
+    {
+      "name": "Chronostasis",
+      "description": "Obtain an important object.",
+      "key": "story_tvo_half2",
+      "overlay": 3,
+      "hidden": false
+    },
+    {
+      "name": "Frosted Memories",
+      "description": "View the ending of Chapter 3.",
+      "key": "story_ch3_done",
+      "overlay": 3,
+      "hidden": false
+    },
+    {
+      "name": "One Small Step for Saturday",
+      "description": "Entered Final Landing.",
+      "key": "game_finallanding_start",
+      "overlay": 3,
+      "hidden": true
+    },
+    {
+      "name": "TVO",
+      "description": "Created a miracle.",
+      "key": "story_tvo_activate",
+      "overlay": 3,
+      "hidden": true
+    },
+    {
+      "name": "Galileo's Nightmare",
+      "description": "Cleared the fourth story lock.",
+      "key": "story_ch3boss",
+      "overlay": 3,
+      "hidden": true
+    },
+    {
+      "name": "Hidden Boundary",
+      "description": "View the ending of Chapter 4.",
+      "key": "story_ch4_done",
+      "overlay": 3,
+      "hidden": true
+    },
+    {
+      "name": "Fate Inversion",
+      "description": "Cleared the fifth story lock.",
+      "key": "story_libertia",
+      "overlay": 4,
+      "hidden": true
+    },
+    {
+      "name": "_",
+      "description": "_",
+      "key": "story_dual",
+      "overlay": 4,
+      "hidden": true
+    },
+    {
+      "name": "Ego Eris",
+      "description": "Reunited.",
+      "key": "story_ch4boss",
+      "overlay": 4,
+      "hidden": true
+    },
+    {
+      "name": "Last Hours",
+      "description": "View the ending of Chapter 5.",
+      "key": "story_ch5_done",
+      "overlay": 4,
+      "hidden": true
+    },
+    {
+      "name": "Archival and Survival",
+      "description": "Unlocked the Memory Bank.",
+      "key": "story_membank",
+      "overlay": 5,
+      "hidden": true
+    },
+    {
+      "name": "Necronomicon",
+      "description": "Unlocked every node on the Flowchart.",
+      "key": "game_allnodes",
+      "overlay": 5,
+      "hidden": true
+    },
+    {
+      "name": "6272757465666F72636564",
+      "description": "Cleared the final story lock.",
+      "key": "story_convergence",
+      "overlay": 5,
+      "hidden": true
+    },
+    {
+      "name": "Terminal Journey",
+      "description": "View the ending of Chapter 6.",
+      "key": "story_ch6_done",
+      "overlay": 5,
+      "hidden": true
+    },
+    {
+      "name": "Together Alone",
+      "description": "Reunited, once more.",
+      "key": "story_selfboss",
+      "overlay": 6,
+      "hidden": true
+    },
+    {
+      "name": "System Shutdown",
+      "description": "Completed the game.",
+      "key": "story_finished",
+      "overlay": 6,
+      "hidden": true
+    },
+    {
+      "name": "The Grandfather of Reality",
+      "description": "View the ending of Chapter Alpha.",
+      "key": "story_cha_done",
+      "overlay": 7,
+      "hidden": true
+    },
+    {
+      "name": "Good morning!",
+      "description": "Viewed the ending of NEUTRON:HEXIMA.",
+      "key": "story_nhdone",
+      "overlay": 8,
+      "hidden": true
+    },
+    {
+      "name": "All That Remains",
+      "description": "Completed Encore Episode. Thank you!",
+      "key": "story_encore",
+      "overlay": 6,
+      "hidden": true
+    },
+    {
+      "name": "Uncharted",
+      "description": "Unlocked a node on the Node Flowchart.",
+      "key": "game_nodechart",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Full Stream Ahead",
+      "description": "Complete a song with speed 8 or higher.",
+      "key": "game_speedreader",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Release Timing? no, not really",
+      "description": "Release a hold note too early.",
+      "key": "game_holdfailed",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Does this count?",
+      "description": "Achieve FC with at least 1 Good.",
+      "key": "game_good_fc",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "This definitely counts!",
+      "description": "Achieve FC without any Goods.",
+      "key": "game_great_fc",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Critical Eye",
+      "description": "Achieve All Critical on a song.",
+      "key": "game_allcritical",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Endurance Test",
+      "description": "Clear a course in Course Mode.",
+      "key": "game_courseclear",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "New Horizons",
+      "description": "Clear a Horizon Class in Course Mode.",
+      "key": "game_horizon",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "This Time For Sure",
+      "description": "Fail out of a course or song.",
+      "key": "game_challengefail",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Sentillon",
+      "description": "Achieve an S or higher on a song.",
+      "key": "game_s_grade",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Unstoppable",
+      "description": "Achieve B or higher on a level 10 or up.",
+      "key": "game_unstoppable",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "sorry 'bout that",
+      "description": "Clear a song with 1 miss.",
+      "key": "game_flagged",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Exceeding the Vivid Heaven",
+      "description": "Score over 1 million points on a song.",
+      "key": "game_millionplus",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Take Away",
+      "description": "Spend over 3,000 points in the shop.",
+      "key": "game_3000p",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Quirky Indie Game Shop Purchase Dialogue",
+      "description": "Purchase a song from the shop.",
+      "key": "game_shop",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Analysis: Opening Act",
+      "description": "Achieve a rating of 2.000.",
+      "key": "rating_2000",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Analysis: Rising Tension",
+      "description": "Achieve a rating of 5.000.",
+      "key": "rating_5000",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Analysis: Middle Interlude",
+      "description": "Achieve a rating of 8.000.",
+      "key": "rating_8000",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Analysis: Finale Climax",
+      "description": "Achieve a rating of 10.000.",
+      "key": "rating_10000",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Analysis: Encore Ensemble",
+      "description": "Achieve a rating of 13.000.",
+      "key": "rating_13000",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Gem Examiner",
+      "description": "Collected 200 gems in Betweenspace.",
+      "key": "bs_gems200",
+      "overlay": 3,
+      "hidden": true
+    },
+    {
+      "name": "Gem Master",
+      "description": "Collected 350 gems in Betweenspace.",
+      "key": "bs_gems350",
+      "overlay": 3,
+      "hidden": true
+    },
+    {
+      "name": "Gem Extraordinaire",
+      "description": "Collected 500 gems in Betweenspace.",
+      "key": "bs_gems500",
+      "overlay": 3,
+      "hidden": true
+    },
+    {
+      "name": "Soundscanner",
+      "description": "Completed a Soundscan map.",
+      "key": "soundscan_map",
+      "overlay": 3,
+      "hidden": false
+    },
+    {
+      "name": "The Final Sunrise",
+      "description": "Unlocked APOCALYPSE CALL.",
+      "key": "game_apoc",
+      "overlay": 9,
+      "hidden": false
+    },
+    {
+      "name": "Replayability Loop",
+      "description": "Completed a run in Arcade Mode.",
+      "key": "game_arcade",
+      "overlay": 10,
+      "hidden": false
+    },
+    {
+      "name": "Duskbreaker Explorer",
+      "description": "Achieve 50% game completion.",
+      "key": "completion_50",
+      "overlay": 1,
+      "hidden": false
+    },
+    {
+      "name": "Duskbreaker Escapee",
+      "description": "Achieve 100% game completion.",
+      "key": "completion_100",
+      "overlay": 6,
+      "hidden": true
+    }
+  ],
+  "tablets": [
+    "hub2",
+    "sewer1",
+    "sewer2",
+    "sewer3",
+    "sewer3a",
+    "sewer6a",
+    "sewer6b",
+    "sewer7",
+    "archives2",
+    "archives4",
+    "archives7a",
+    "temple2",
+    "temple4",
+    "temple5",
+    "temple6",
+    "temple7",
+    "final",
+    "fishing",
+    "sector",
+    "stargazers",
+    "grotto1",
+    "grotto2",
+    "grotto3",
+    "grotto4",
+    "grotto5",
+    "storyteller_sf",
+    "storyteller_1",
+    "storyteller_2",
+    "storyteller_3",
+    "storyteller_4",
+    "storyteller_5",
+    "storyteller_l",
+    "storyteller_w",
+    "storyteller_n",
+    "landing_lastpage",
+    "landing_candy",
+    "landing_orphen",
+    "landing_end"
+  ],
+  "rpgSongs": [
+    66,
+    77,
+    42,
+    83,
+    86,
+    106,
+    26,
+    35,
+    103,
+    129,
+    34,
+    49,
+    72,
+    38,
+    75,
+    178,
+    97,
+    121,
+    101,
+    171,
+    92
+  ],
+  "crystalCount": 94,
+  "eventNodeCount": 276,
+  "freeEventNodes": [
+    0,
+    1,
+    16,
+    17,
+    40,
+    56,
+    57,
+    59,
+    60,
+    81,
+    118,
+    119,
+    120,
+    121,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    156,
+    173,
+    200,
+    201,
+    202,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275
+  ],
+  "miscFlags": [
+    {
+      "section": "chapter1",
+      "key": "b1u"
+    },
+    {
+      "section": "chapter2",
+      "key": "b3u"
+    },
+    {
+      "section": "chapter2",
+      "key": "b4u"
+    },
+    {
+      "section": "chapter0",
+      "key": "bau"
+    },
+    {
+      "section": "chapter3",
+      "key": "b5u"
+    },
+    {
+      "section": "chapter3",
+      "key": "b6u"
+    },
+    {
+      "section": "chapter4",
+      "key": "b7u"
+    },
+    {
+      "section": "chapter4",
+      "key": "b8u"
+    },
+    {
+      "section": "chapter5",
+      "key": "b9u2"
+    },
+    {
+      "section": "chapter0",
+      "key": "bbu"
+    },
+    {
+      "section": "chapter5",
+      "key": "bfcp2_tp"
+    },
+    {
+      "section": "chapter5",
+      "key": "bfcp2_bt"
+    },
+    {
+      "section": "chapter5",
+      "key": "bfcp2_ua"
+    },
+    {
+      "section": "chapter5",
+      "key": "bfcp2_fb"
+    },
+    {
+      "section": "chapter5",
+      "key": "bfcp2_self"
+    },
+    {
+      "section": "chapter5",
+      "key": "plaudite"
+    },
+    {
+      "section": "chapter5",
+      "key": "isthisit"
+    },
+    {
+      "section": "betweenspace",
+      "key": "lamp1"
+    },
+    {
+      "section": "betweenspace",
+      "key": "lamp2"
+    },
+    {
+      "section": "betweenspace",
+      "key": "lamp3"
+    },
+    {
+      "section": "betweenspace",
+      "key": "lamp4"
+    },
+    {
+      "section": "betweenspace",
+      "key": "lamp5"
+    },
+    {
+      "section": "betweenspace",
+      "key": "lamp6"
+    },
+    {
+      "section": "TVO",
+      "key": "TEFTVE1PT05MSUdIVA"
+    },
+    {
+      "section": "betweenspace",
+      "key": "void_lens"
+    },
+    {
+      "section": "profile",
+      "key": "tama_unlock"
+    },
+    {
+      "section": "betweenspace",
+      "key": "ambulancev3"
+    },
+    {
+      "section": "profile",
+      "key": "mirikey"
+    }
+  ],
+  "soundscanMaps": [
+    {
+      "id": 0,
+      "name": "Intro to Soundscan",
+      "maximum": 12000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 0,
+          "amount": 150.0
+        },
+        {
+          "requirement": 2500,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 4000,
+          "type": 2,
+          "amount": 4.0
+        },
+        {
+          "requirement": 5000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 7500,
+          "type": 4,
+          "amount": 133.0
+        },
+        {
+          "requirement": 10000,
+          "type": 6,
+          "amount": 100.0
+        },
+        {
+          "requirement": 12000,
+          "type": 5,
+          "amount": 1000.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "GTS Pt.1",
+      "maximum": 30000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 0,
+          "amount": 250.0
+        },
+        {
+          "requirement": 2400,
+          "type": 4,
+          "amount": 110.0
+        },
+        {
+          "requirement": 5200,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 7800,
+          "type": 4,
+          "amount": 109.0
+        },
+        {
+          "requirement": 11000,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 12500,
+          "type": 10,
+          "amount": 110.0
+        },
+        {
+          "requirement": 14000,
+          "type": 0,
+          "amount": 300.0
+        },
+        {
+          "requirement": 15500,
+          "type": 4,
+          "amount": 111.0
+        },
+        {
+          "requirement": 19000,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 21500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 23000,
+          "type": 0,
+          "amount": 350.0
+        },
+        {
+          "requirement": 25500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 30000,
+          "type": 6,
+          "amount": 100.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Test Map",
+      "maximum": 1,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1,
+          "type": 0,
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "GTS Pt.2",
+      "maximum": 23500,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1500,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 2800,
+          "type": 4,
+          "amount": 113.0
+        },
+        {
+          "requirement": 4500,
+          "type": 0,
+          "amount": 128.0
+        },
+        {
+          "requirement": 6000,
+          "type": 4,
+          "amount": 114.0
+        },
+        {
+          "requirement": 9000,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 10200,
+          "type": 4,
+          "amount": 112.0
+        },
+        {
+          "requirement": 13000,
+          "type": 0,
+          "amount": 256.0
+        },
+        {
+          "requirement": 15000,
+          "type": 10,
+          "amount": 113.0
+        },
+        {
+          "requirement": 18000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 21000,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 23500,
+          "type": 3,
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "UNBEATABLE",
+      "maximum": 18000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1500,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 5000,
+          "type": 4,
+          "amount": 29.0
+        },
+        {
+          "requirement": 7000,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 9500,
+          "type": 4,
+          "amount": 96.0
+        },
+        {
+          "requirement": 12500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 15000,
+          "type": 2,
+          "amount": 1.0
+        },
+        {
+          "requirement": 18000,
+          "type": 5,
+          "amount": 1000.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "7th Beat Games [OLD]",
+      "maximum": 17777,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1777,
+          "type": 4,
+          "amount": 81.0
+        },
+        {
+          "requirement": 8777,
+          "type": 0,
+          "amount": 82.0
+        },
+        {
+          "requirement": 17777,
+          "type": 4,
+          "amount": 82.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sky Hour Works",
+      "maximum": 17500,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 0,
+          "amount": 365.0
+        },
+        {
+          "requirement": 3200,
+          "type": 4,
+          "amount": 116.0
+        },
+        {
+          "requirement": 6000,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 8600,
+          "type": 4,
+          "amount": 115.0
+        },
+        {
+          "requirement": 11000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 12500,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 14000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 17500,
+          "type": 5,
+          "amount": 500.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "YIIK I.V",
+      "maximum": 18000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1999,
+          "type": 2,
+          "amount": 3.0
+        },
+        {
+          "requirement": 3500,
+          "type": 4,
+          "amount": 143.0
+        },
+        {
+          "requirement": 7000,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 9999,
+          "type": 4,
+          "amount": 142.0
+        },
+        {
+          "requirement": 12021,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 14000,
+          "type": 0,
+          "amount": 440.0
+        },
+        {
+          "requirement": 15000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 18000,
+          "type": 6,
+          "amount": 100.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "long map that isnt worth it",
+      "maximum": 100000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 10000,
+          "type": 2,
+          "amount": 5.0
+        },
+        {
+          "requirement": 20000,
+          "type": 1,
+          "amount": 5.0
+        },
+        {
+          "requirement": 35000,
+          "type": 0,
+          "amount": 500.0
+        },
+        {
+          "requirement": 50000,
+          "type": 5,
+          "amount": 500.0
+        },
+        {
+          "requirement": 75000,
+          "type": 6,
+          "amount": 200.0
+        },
+        {
+          "requirement": 100000,
+          "type": 3,
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Void",
+      "maximum": 1,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1,
+          "type": 3,
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "EX-XDRiVER",
+      "maximum": 27000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 2500,
+          "type": 0,
+          "amount": 150.0
+        },
+        {
+          "requirement": 5000,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 5500,
+          "type": 4,
+          "amount": 160.0
+        },
+        {
+          "requirement": 8500,
+          "type": 0,
+          "amount": 200.0
+        },
+        {
+          "requirement": 10000,
+          "type": 4,
+          "amount": 161.0
+        },
+        {
+          "requirement": 13500,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 15000,
+          "type": 4,
+          "amount": 159.0
+        },
+        {
+          "requirement": 18250,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 20000,
+          "type": 2,
+          "amount": 3.0
+        },
+        {
+          "requirement": 22000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 27000,
+          "type": 5,
+          "amount": 500.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Sunrise Showdown",
+      "maximum": 50000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 2500,
+          "type": 0,
+          "amount": 240.0
+        },
+        {
+          "requirement": 4000,
+          "type": 4,
+          "amount": 147.0
+        },
+        {
+          "requirement": 7000,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 8000,
+          "type": 4,
+          "amount": 138.0
+        },
+        {
+          "requirement": 12000,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 13000,
+          "type": 4,
+          "amount": 134.0
+        },
+        {
+          "requirement": 16500,
+          "type": 0,
+          "amount": 340.0
+        },
+        {
+          "requirement": 18000,
+          "type": 4,
+          "amount": 155.0
+        },
+        {
+          "requirement": 21500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 23500,
+          "type": 4,
+          "amount": 123.0
+        },
+        {
+          "requirement": 27000,
+          "type": 6,
+          "amount": 100.0
+        },
+        {
+          "requirement": 28000,
+          "type": 5,
+          "amount": 100.0
+        },
+        {
+          "requirement": 30000,
+          "type": 4,
+          "amount": 148.0
+        },
+        {
+          "requirement": 35000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 37000,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 38500,
+          "type": 2,
+          "amount": 4.0
+        },
+        {
+          "requirement": 40000,
+          "type": 7,
+          "amount": 1.0
+        },
+        {
+          "requirement": 43000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 50000,
+          "type": 6,
+          "amount": 400.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Rotaeno",
+      "maximum": 20000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 0,
+          "amount": 300.0
+        },
+        {
+          "requirement": 4500,
+          "type": 4,
+          "amount": 141.0
+        },
+        {
+          "requirement": 8500,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 11000,
+          "type": 4,
+          "amount": 140.0
+        },
+        {
+          "requirement": 14000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 15500,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 17000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 20000,
+          "type": 6,
+          "amount": 200.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Phigros",
+      "maximum": 28000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1300,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 3000,
+          "type": 0,
+          "amount": 300.0
+        },
+        {
+          "requirement": 3500,
+          "type": 4,
+          "amount": 163.0
+        },
+        {
+          "requirement": 7000,
+          "type": 5,
+          "amount": 100.0
+        },
+        {
+          "requirement": 9000,
+          "type": 4,
+          "amount": 165.0
+        },
+        {
+          "requirement": 12000,
+          "type": 2,
+          "amount": 1.0
+        },
+        {
+          "requirement": 14500,
+          "type": 4,
+          "amount": 164.0
+        },
+        {
+          "requirement": 18500,
+          "type": 10,
+          "amount": 165.0
+        },
+        {
+          "requirement": 20000,
+          "type": 0,
+          "amount": 500.0
+        },
+        {
+          "requirement": 21500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 24000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 26000,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 28000,
+          "type": 6,
+          "amount": 200.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "NOISZ STARLIVHT",
+      "maximum": 30000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 0,
+          "amount": 444.0
+        },
+        {
+          "requirement": 4444,
+          "type": 4,
+          "amount": 162.0
+        },
+        {
+          "requirement": 7000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 10444,
+          "type": 4,
+          "amount": 136.0
+        },
+        {
+          "requirement": 12500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 14444,
+          "type": 4,
+          "amount": 135.0
+        },
+        {
+          "requirement": 17000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 18000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 20500,
+          "type": 10,
+          "amount": 135.0
+        },
+        {
+          "requirement": 22000,
+          "type": 2,
+          "amount": 5.0
+        },
+        {
+          "requirement": 25000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 30000,
+          "type": 5,
+          "amount": 500.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "7th Beat Games",
+      "maximum": 22777,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1777,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 4777,
+          "type": 4,
+          "amount": 81.0
+        },
+        {
+          "requirement": 7777,
+          "type": 2,
+          "amount": 1.0
+        },
+        {
+          "requirement": 9777,
+          "type": 4,
+          "amount": 82.0
+        },
+        {
+          "requirement": 12777,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 14777,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 15777,
+          "type": 4,
+          "amount": 182.0
+        },
+        {
+          "requirement": 17777,
+          "type": 2,
+          "amount": 3.0
+        },
+        {
+          "requirement": 18777,
+          "type": 0,
+          "amount": 777.0
+        },
+        {
+          "requirement": 20777,
+          "type": 10,
+          "amount": 182.0
+        },
+        {
+          "requirement": 22777,
+          "type": 5,
+          "amount": 700.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Encore Ensemble",
+      "maximum": 20250,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 0,
+          "amount": 225.0
+        },
+        {
+          "requirement": 2500,
+          "type": 10,
+          "amount": 69.0
+        },
+        {
+          "requirement": 5500,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 7000,
+          "type": 10,
+          "amount": 67.0
+        },
+        {
+          "requirement": 10000,
+          "type": 5,
+          "amount": 100.0
+        },
+        {
+          "requirement": 11500,
+          "type": 10,
+          "amount": 39.0
+        },
+        {
+          "requirement": 14000,
+          "type": 6,
+          "amount": 100.0
+        },
+        {
+          "requirement": 16000,
+          "type": 10,
+          "amount": 31.0
+        },
+        {
+          "requirement": 18500,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 20250,
+          "type": 12,
+          "amount": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "smots gaming",
+      "maximum": 8888,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 800,
+          "type": 0,
+          "amount": 8.0
+        },
+        {
+          "requirement": 2800,
+          "type": 1,
+          "amount": 8.0
+        },
+        {
+          "requirement": 4800,
+          "type": 4,
+          "amount": 187.0
+        },
+        {
+          "requirement": 6800,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 8000,
+          "type": 10,
+          "amount": 187.0
+        },
+        {
+          "requirement": 8888,
+          "type": 5,
+          "amount": 800.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Soma Union",
+      "maximum": 18000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 0,
+          "amount": 500.0
+        },
+        {
+          "requirement": 5000,
+          "type": 4,
+          "amount": 195.0
+        },
+        {
+          "requirement": 8000,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 10000,
+          "type": 4,
+          "amount": 194.0
+        },
+        {
+          "requirement": 12500,
+          "type": 5,
+          "amount": 500.0
+        },
+        {
+          "requirement": 14000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 16000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 18000,
+          "type": 2,
+          "amount": 2.0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "NEODITRONIX",
+      "maximum": 28000,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 0,
+          "amount": 200.0
+        },
+        {
+          "requirement": 5000,
+          "type": 4,
+          "amount": 197.0
+        },
+        {
+          "requirement": 7000,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 10000,
+          "type": 2,
+          "amount": 1.0
+        },
+        {
+          "requirement": 11000,
+          "type": 4,
+          "amount": 198.0
+        },
+        {
+          "requirement": 12500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 15000,
+          "type": 0,
+          "amount": 256.0
+        },
+        {
+          "requirement": 17000,
+          "type": 4,
+          "amount": 199.0
+        },
+        {
+          "requirement": 19000,
+          "type": 6,
+          "amount": 100.0
+        },
+        {
+          "requirement": 20500,
+          "type": 10,
+          "amount": 197.0
+        },
+        {
+          "requirement": 22500,
+          "type": 10,
+          "amount": 198.0
+        },
+        {
+          "requirement": 25000,
+          "type": 10,
+          "amount": 199.0
+        },
+        {
+          "requirement": 26000,
+          "type": 5,
+          "amount": 500.0
+        },
+        {
+          "requirement": 28000,
+          "type": 3,
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "The Chimaera",
+      "maximum": 7777,
+      "section": "ssv2",
+      "rewards": [
+        {
+          "requirement": 7777,
+          "type": 10,
+          "amount": 193.0
+        }
+      ]
+    }
+  ],
+  "legacyMaps": [
+    {
+      "id": 0,
+      "name": "Intro to Soundscan",
+      "maximum": 5000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 500,
+          "type": 0,
+          "amount": 150.0
+        },
+        {
+          "requirement": 1200,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 2000,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 2500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 3500,
+          "type": 4,
+          "amount": 133.0
+        },
+        {
+          "requirement": 4000,
+          "type": 6,
+          "amount": 100.0
+        },
+        {
+          "requirement": 5000,
+          "type": 5,
+          "amount": 1000.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Global Taiko Showdown Pt.1",
+      "maximum": 15000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 1500,
+          "type": 0,
+          "amount": 250.0
+        },
+        {
+          "requirement": 2300,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 3500,
+          "type": 4,
+          "amount": 109.0
+        },
+        {
+          "requirement": 4700,
+          "type": 2,
+          "amount": 3.0
+        },
+        {
+          "requirement": 6000,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 8000,
+          "type": 4,
+          "amount": 110.0
+        },
+        {
+          "requirement": 8500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 10000,
+          "type": 0,
+          "amount": 350.0
+        },
+        {
+          "requirement": 13000,
+          "type": 4,
+          "amount": 111.0
+        },
+        {
+          "requirement": 14000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 15000,
+          "type": 5,
+          "amount": 1000.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Test Map",
+      "maximum": 0,
+      "section": "soundscan",
+      "rewards": []
+    },
+    {
+      "id": 3,
+      "name": "Global Taiko Showdown Pt.2",
+      "maximum": 13500,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 2000,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 3800,
+          "type": 4,
+          "amount": 114.0
+        },
+        {
+          "requirement": 5000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 7000,
+          "type": 4,
+          "amount": 112.0
+        },
+        {
+          "requirement": 8500,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 10000,
+          "type": 4,
+          "amount": 113.0
+        },
+        {
+          "requirement": 12000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 13500,
+          "type": 1,
+          "amount": 3.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "UNBEATABLE",
+      "maximum": 5500,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 1500,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 4000,
+          "type": 4,
+          "amount": 29.0
+        },
+        {
+          "requirement": 5500,
+          "type": 2,
+          "amount": 1.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "7th Beat Games",
+      "maximum": 10000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 777,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 3700,
+          "type": 4,
+          "amount": 81.0
+        },
+        {
+          "requirement": 5700,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 7000,
+          "type": 4,
+          "amount": 82.0
+        },
+        {
+          "requirement": 8700,
+          "type": 1,
+          "amount": 1.0
+        },
+        {
+          "requirement": 10000,
+          "type": 3,
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sky Hour Works",
+      "maximum": 11000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 650,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 1250,
+          "type": 0,
+          "amount": 365.0
+        },
+        {
+          "requirement": 2020,
+          "type": 4,
+          "amount": 116.0
+        },
+        {
+          "requirement": 3600,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 7500,
+          "type": 4,
+          "amount": 115.0
+        },
+        {
+          "requirement": 9000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 11000,
+          "type": 5,
+          "amount": 500.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "YIIK I.V",
+      "maximum": 12000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 1000,
+          "type": 2,
+          "amount": 3.0
+        },
+        {
+          "requirement": 1999,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 2500,
+          "type": 4,
+          "amount": 143.0
+        },
+        {
+          "requirement": 4700,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 6000,
+          "type": 0,
+          "amount": 440.0
+        },
+        {
+          "requirement": 9999,
+          "type": 4,
+          "amount": 142.0
+        },
+        {
+          "requirement": 11000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 12000,
+          "type": 6,
+          "amount": 100.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Really Long Soundscan Map That Isn't Worth It",
+      "maximum": 100000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 10000,
+          "type": 2,
+          "amount": 5.0
+        },
+        {
+          "requirement": 20000,
+          "type": 1,
+          "amount": 5.0
+        },
+        {
+          "requirement": 35000,
+          "type": 0,
+          "amount": 500.0
+        },
+        {
+          "requirement": 50000,
+          "type": 5,
+          "amount": 500.0
+        },
+        {
+          "requirement": 75000,
+          "type": 6,
+          "amount": 200.0
+        },
+        {
+          "requirement": 100000,
+          "type": 3,
+          "amount": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Void",
+      "maximum": 0,
+      "section": "soundscan",
+      "rewards": []
+    },
+    {
+      "id": 10,
+      "name": "EX-XDRiVER",
+      "maximum": 16000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 2500,
+          "type": 0,
+          "amount": 150.0
+        },
+        {
+          "requirement": 4000,
+          "type": 4,
+          "amount": 161.0
+        },
+        {
+          "requirement": 6600,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 7000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 9000,
+          "type": 4,
+          "amount": 160.0
+        },
+        {
+          "requirement": 11000,
+          "type": 2,
+          "amount": 4.0
+        },
+        {
+          "requirement": 11500,
+          "type": 5,
+          "amount": 500.0
+        },
+        {
+          "requirement": 13000,
+          "type": 4,
+          "amount": 159.0
+        },
+        {
+          "requirement": 14500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 16000,
+          "type": 1,
+          "amount": 5.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Sunrise Showdown",
+      "maximum": 35000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 2500,
+          "type": 0,
+          "amount": 240.0
+        },
+        {
+          "requirement": 3500,
+          "type": 4,
+          "amount": 147.0
+        },
+        {
+          "requirement": 5000,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 7000,
+          "type": 4,
+          "amount": 138.0
+        },
+        {
+          "requirement": 8000,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 10000,
+          "type": 4,
+          "amount": 134.0
+        },
+        {
+          "requirement": 12000,
+          "type": 0,
+          "amount": 340.0
+        },
+        {
+          "requirement": 13000,
+          "type": 4,
+          "amount": 155.0
+        },
+        {
+          "requirement": 14000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 16500,
+          "type": 4,
+          "amount": 148.0
+        },
+        {
+          "requirement": 18000,
+          "type": 6,
+          "amount": 100.0
+        },
+        {
+          "requirement": 19000,
+          "type": 5,
+          "amount": 100.0
+        },
+        {
+          "requirement": 21500,
+          "type": 4,
+          "amount": 123.0
+        },
+        {
+          "requirement": 23700,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 26000,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 28000,
+          "type": 2,
+          "amount": 4.0
+        },
+        {
+          "requirement": 30000,
+          "type": 7,
+          "amount": 1.0
+        },
+        {
+          "requirement": 32500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 35000,
+          "type": 6,
+          "amount": 400.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Rotaeno",
+      "maximum": 13000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 3000,
+          "type": 2,
+          "amount": 1.0
+        },
+        {
+          "requirement": 5000,
+          "type": 4,
+          "amount": 141.0
+        },
+        {
+          "requirement": 7000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 9000,
+          "type": 1,
+          "amount": 2.0
+        },
+        {
+          "requirement": 10000,
+          "type": 4,
+          "amount": 140.0
+        },
+        {
+          "requirement": 11500,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 13000,
+          "type": 6,
+          "amount": 200.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Phigros",
+      "maximum": 20000,
+      "section": "soundscan",
+      "rewards": [
+        {
+          "requirement": 1500,
+          "type": 1,
+          "amount": 3.0
+        },
+        {
+          "requirement": 2500,
+          "type": 2,
+          "amount": 2.0
+        },
+        {
+          "requirement": 4000,
+          "type": 4,
+          "amount": 163.0
+        },
+        {
+          "requirement": 6000,
+          "type": 0,
+          "amount": 500.0
+        },
+        {
+          "requirement": 7500,
+          "type": 2,
+          "amount": 1.0
+        },
+        {
+          "requirement": 9000,
+          "type": 5,
+          "amount": 100.0
+        },
+        {
+          "requirement": 10000,
+          "type": 4,
+          "amount": 164.0
+        },
+        {
+          "requirement": 12000,
+          "type": 3,
+          "amount": 0
+        },
+        {
+          "requirement": 13500,
+          "type": 4,
+          "amount": 165.0
+        },
+        {
+          "requirement": 17000,
+          "type": 6,
+          "amount": 200.0
+        },
+        {
+          "requirement": 20000,
+          "type": 3,
+          "amount": 0
+        }
+      ]
+    }
+  ],
+  "soundscanOrder": [
+    0,
+    1.0,
+    3.0,
+    4.0,
+    15.0,
+    6.0,
+    7.0,
+    8.0,
+    10.0,
+    12.0,
+    13.0,
+    14.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0,
+    11.0,
+    16.0
+  ],
+  "storeSongs": [
+    20,
+    30,
+    98,
+    5,
+    21,
+    12,
+    16,
+    4,
+    37,
+    17,
+    15,
+    144,
+    84,
+    3,
+    11,
+    7,
+    28,
+    8,
+    36,
+    108,
+    10,
+    79,
+    181,
+    78,
+    193,
+    183,
+    184,
+    32,
+    179,
+    33,
+    27,
+    95,
+    67,
+    88,
+    170,
+    74,
+    25,
+    48,
+    53,
+    102,
+    156,
+    94,
+    151,
+    6,
+    146,
+    120,
+    157,
+    174,
+    196,
+    172,
+    175,
+    62,
+    43,
+    158,
+    130
+  ],
+  "storeOutfits": [
+    "satport",
+    "satfuture",
+    "satda24",
+    "satshiro",
+    "allifull",
+    "alliport",
+    "allida24",
+    "alliguard",
+    "kotport",
+    "kotfull",
+    "eriport",
+    "eriwitch",
+    "chiyoport",
+    "dawnfull",
+    "dawnport",
+    "dawnsummer",
+    "tsukifull",
+    "tsukiport",
+    "tsukisummer",
+    "storytellerport",
+    "satalliea",
+    "erichiyoea",
+    "tsukidawnea",
+    "kanshiaoiea",
+    "akina"
+  ]
+}

@@ -1,0 +1,1138 @@
+{
+  "titles": [
+    {
+      "name": "Initiate",
+      "key": "default",
+      "description": "",
+      "sprite": "title_basic",
+      "drawName": true
+    },
+    {
+      "name": "u___m____.will",
+      "key": "ultimatum1",
+      "description": "",
+      "sprite": "title_ultimatum1",
+      "drawName": true
+    },
+    {
+      "name": "Test profile",
+      "key": "test",
+      "description": "My day be so fine, then JASIDFHASFHASO;IHFOASHIDF lesbian on the loose!",
+      "sprite": "title_basic",
+      "drawName": true
+    },
+    {
+      "name": "Team Vividstasis",
+      "key": "test2",
+      "description": "oe",
+      "sprite": "sp_profiletitle",
+      "drawName": true
+    },
+    {
+      "name": "Rating Class: Initiate",
+      "key": "rating_c0_s0",
+      "description": "Awarded for having a rating above 0.000.",
+      "sprite": "title_rate_0_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Aqua",
+      "key": "rating_c1_s0",
+      "description": "Awarded for having a rating above 2.000.",
+      "sprite": "title_rate_1_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Aqua+",
+      "key": "rating_c1_s1",
+      "description": "Awarded for having a rating above 4.000.",
+      "sprite": "title_rate_1_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Emerald",
+      "key": "rating_c2_s0",
+      "description": "Awarded for having a rating above 6.000.",
+      "sprite": "title_rate_2_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Emerald+",
+      "key": "rating_c2_s1",
+      "description": "Awarded for having a rating above 8.000.",
+      "sprite": "title_rate_2_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Amethyst",
+      "key": "rating_c3_s0",
+      "description": "Awarded for having a rating above 10.000.",
+      "sprite": "title_rate_3_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Amethyst+",
+      "key": "rating_c3_s1",
+      "description": "Awarded for having a rating above 11.000.",
+      "sprite": "title_rate_3_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Citrine",
+      "key": "rating_c4_s0",
+      "description": "Awarded for having a rating above 12.000.",
+      "sprite": "title_rate_4_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Citrine+",
+      "key": "rating_c4_s1",
+      "description": "Awarded for having a rating above 13.000.",
+      "sprite": "title_rate_4_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Coral",
+      "key": "rating_c5_s0",
+      "description": "Awarded for having a rating above 14.000.",
+      "sprite": "title_rate_5_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Coral+",
+      "key": "rating_c5_s1",
+      "description": "Awarded for having a rating above 14.500.",
+      "sprite": "title_rate_5_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Diamond",
+      "key": "rating_c6_s0",
+      "description": "Awarded for having a rating above 15.000.",
+      "sprite": "title_rate_6_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Diamond+",
+      "key": "rating_c6_s1",
+      "description": "Awarded for having a rating above 15.500.",
+      "sprite": "title_rate_6_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Topaz",
+      "key": "rating_c7_s0",
+      "description": "Awarded for having a rating above 16.000.",
+      "sprite": "title_rate_7_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Topaz+",
+      "key": "rating_c7_s1",
+      "description": "Awarded for having a rating above 16.500.",
+      "sprite": "title_rate_7_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Quartz",
+      "key": "rating_c8_s0",
+      "description": "Awarded for having a rating above 17.000.",
+      "sprite": "title_rate_8_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Quartz+",
+      "key": "rating_c8_s1",
+      "description": "Awarded for having a rating above 17.500.",
+      "sprite": "title_rate_8_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Peridot",
+      "key": "rating_c9_s0",
+      "description": "Awarded for having a rating above 18.000.",
+      "sprite": "title_rate_9_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Peridot+",
+      "key": "rating_c9_s1",
+      "description": "Awarded for having a rating above 18.250.",
+      "sprite": "title_rate_9_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Peridot++",
+      "key": "rating_c9_s2",
+      "description": "Awarded for having a rating above 18.500.",
+      "sprite": "title_rate_9_2",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Peridot+++",
+      "key": "rating_c9_s3",
+      "description": "Awarded for having a rating above 18.750.",
+      "sprite": "title_rate_9_3",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Fluorite",
+      "key": "rating_c10_s0",
+      "description": "Awarded for having a rating above 19.000.",
+      "sprite": "title_rate_10_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Fluorite+",
+      "key": "rating_c10_s1",
+      "description": "Awarded for having a rating above 19.250.",
+      "sprite": "title_rate_10_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Fluorite++",
+      "key": "rating_c10_s2",
+      "description": "Awarded for having a rating above 19.500.",
+      "sprite": "title_rate_10_2",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Fluorite+++",
+      "key": "rating_c10_s3",
+      "description": "Awarded for having a rating above 19.750.",
+      "sprite": "title_rate_10_3",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Absolute",
+      "key": "rating_c11_s0",
+      "description": "Awarded for having a rating above 20.000.",
+      "sprite": "title_rate_11_0",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Absolute+",
+      "key": "rating_c11_s1",
+      "description": "Awarded for having a rating above 20.500.",
+      "sprite": "title_rate_11_1",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Absolute++",
+      "key": "rating_c11_s2",
+      "description": "Awarded for having a rating above 21.000.",
+      "sprite": "title_rate_11_2",
+      "drawName": false
+    },
+    {
+      "name": "Rating Class: Absolute+++",
+      "key": "rating_c11_s3",
+      "description": "Awarded for having a rating above 21.500.",
+      "sprite": "title_rate_11_3",
+      "drawName": false
+    },
+    {
+      "name": "Legacy Rating: 2000",
+      "key": "rating2",
+      "description": "Reached 2000 Ratingscore before version 5.4.",
+      "sprite": "title_rate2",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 5000",
+      "key": "rating5",
+      "description": "Reached 5000 Ratingscore before version 5.4.",
+      "sprite": "title_rate5",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 8000",
+      "key": "rating8",
+      "description": "Reached 8000 Ratingscore before version 5.4.",
+      "sprite": "title_rate8",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 10000",
+      "key": "rating10",
+      "description": "Reached 10000 Ratingscore before version 5.4.",
+      "sprite": "title_rate10",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 12000",
+      "key": "rating12",
+      "description": "Reached 12000 Ratingscore before version 5.4.",
+      "sprite": "title_rate12",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 14000",
+      "key": "rating14",
+      "description": "Reached 14000 Ratingscore before version 5.4.",
+      "sprite": "title_rate14",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 15000",
+      "key": "rating15",
+      "description": "Reached 15000 Ratingscore before version 5.4.",
+      "sprite": "title_rate15",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 16000",
+      "key": "rating16",
+      "description": "Reached 16000 Ratingscore before version 5.4.",
+      "sprite": "title_rate16",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 16500",
+      "key": "rating165",
+      "description": "Reached 16500 Ratingscore before version 5.4.",
+      "sprite": "title_rate16",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 17000",
+      "key": "rating17",
+      "description": "Reached 17000 Ratingscore before version 5.4.",
+      "sprite": "title_rate17",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Rating: 17500",
+      "key": "rating175",
+      "description": "Reached 17500 Ratingscore before version 5.4.",
+      "sprite": "title_rate17",
+      "drawName": true
+    },
+    {
+      "name": "Sacrificial",
+      "key": "hiddenlanding",
+      "description": "?????",
+      "sprite": "title_black",
+      "drawName": true
+    },
+    {
+      "name": "Mad Arsonist",
+      "key": "pyroclear",
+      "description": "Cleared PYROMANIA on any difficulty.",
+      "sprite": "title_pyroclear",
+      "drawName": true
+    },
+    {
+      "name": "Bad Arsonist",
+      "key": "pyrofail",
+      "description": "Failed out of PYROMANIA in the story.",
+      "sprite": "title_pyrofail",
+      "drawName": true
+    },
+    {
+      "name": "Valor is Feeble",
+      "key": "valorclear",
+      "description": "Cleared valor/starcross on any difficulty.",
+      "sprite": "title_valorclear",
+      "drawName": true
+    },
+    {
+      "name": "No Reward for Virtue",
+      "key": "valorfail",
+      "description": "Failed out of valor/starcross in the story.",
+      "sprite": "title_valorfail",
+      "drawName": true
+    },
+    {
+      "name": "The Worldkeeper",
+      "key": "unravelingclear",
+      "description": "Cleared Unraveling Stasis on any difficulty.",
+      "sprite": "title_unravelclear",
+      "drawName": true
+    },
+    {
+      "name": "Into Another Cycle",
+      "key": "unravelingfail",
+      "description": "Failed out of Unraveling Stasis in the story.",
+      "sprite": "title_unravelfail",
+      "drawName": true
+    },
+    {
+      "name": "Birth of a Universe",
+      "key": "astellionclear",
+      "description": "Cleared ASTELLION on any difficulty.",
+      "sprite": "title_astellionclear",
+      "drawName": true
+    },
+    {
+      "name": "Black Hole",
+      "key": "astellionfail",
+      "description": "Failed out of ASTELLION in Final Landing.",
+      "sprite": "title_astellionfail",
+      "drawName": true
+    },
+    {
+      "name": "Eternity Breaker",
+      "key": "supernovaclear",
+      "description": "Experienced SUPERNOVA.",
+      "sprite": "title_supernova",
+      "drawName": true
+    },
+    {
+      "name": "The Liberator",
+      "key": "libertiaclear",
+      "description": "Cleared CLAUDIA -libertia- on any difficulty.",
+      "sprite": "title_libertiaclear",
+      "drawName": true
+    },
+    {
+      "name": "Return to Null",
+      "key": "libertiafail",
+      "description": "Failed out of CLAUDIA -libertia- in the story.",
+      "sprite": "title_libertiafail",
+      "drawName": true
+    },
+    {
+      "name": "Togetherness",
+      "key": "stopmotionclear",
+      "description": "Experienced stop-motion.",
+      "sprite": "title_black",
+      "drawName": true
+    },
+    {
+      "name": "Another Her",
+      "key": "memoriessacrafice",
+      "description": "Cleared Memories Sacrifice",
+      "sprite": "title_black",
+      "drawName": true
+    },
+    {
+      "name": "Guardian Angel",
+      "key": "convergence",
+      "description": "Experienced CONVERGENCE.",
+      "sprite": "title_convergence",
+      "drawName": true
+    },
+    {
+      "name": "Dawn of War",
+      "key": "beginclear",
+      "description": "Cleared B3611V on any difficulty.",
+      "sprite": "title_beginclear",
+      "drawName": true
+    },
+    {
+      "name": "Submit to Nil",
+      "key": "beginfail",
+      "description": "Failed B3611V in Hidden Landing.",
+      "sprite": "title_beginfail",
+      "drawName": true
+    },
+    {
+      "name": "Discovery of Alius",
+      "key": "fcp2_tp",
+      "description": "Cleared thrinos;pygmalion.",
+      "sprite": "title_fcp2_tp",
+      "drawName": true
+    },
+    {
+      "name": "Deliverance of Other",
+      "key": "fcp2_bt",
+      "description": "Cleared Bloom in Two.",
+      "sprite": "title_fcp2_bt",
+      "drawName": true
+    },
+    {
+      "name": "Disturbance of Lux",
+      "key": "fcp2_ua",
+      "description": "Cleared 蠂惟.",
+      "sprite": "title_fcp2_ua",
+      "drawName": true
+    },
+    {
+      "name": "Detection of Protection",
+      "key": "fcp2_fb",
+      "description": "Cleared First Breath.",
+      "sprite": "title_fcp2_fb",
+      "drawName": true
+    },
+    {
+      "name": "<3",
+      "key": "fcp2_self",
+      "description": "Cleared SELF.",
+      "sprite": "title_fcp2_self",
+      "drawName": true
+    },
+    {
+      "name": "Curtain Call",
+      "key": "fcp2_plaudite",
+      "description": "Cleared acta est fabula, plaudite.",
+      "sprite": "title_fcp2_plaudite",
+      "drawName": true
+    },
+    {
+      "name": "ultimatum.will",
+      "key": "ultimatum2",
+      "description": "Hope from a time not yet passed.",
+      "sprite": "title_ultimatum2",
+      "drawName": true
+    },
+    {
+      "name": "Angel's Rejection",
+      "key": "evaclear",
+      "description": "Cleared Evaniscentia.",
+      "sprite": "title_evaclear",
+      "drawName": true
+    },
+    {
+      "name": "Overwhelmed",
+      "key": "evafail",
+      "description": "Failed out of Evaniscentia.",
+      "sprite": "title_evafail",
+      "drawName": true
+    },
+    {
+      "name": "ref script text",
+      "key": "unsigned",
+      "description": "UNSIGNED",
+      "sprite": "title_unsigned",
+      "drawName": true
+    },
+    {
+      "name": "RE:surrected",
+      "key": "renaclear",
+      "description": "Experienced Renatus.",
+      "sprite": "title_rena",
+      "drawName": true
+    },
+    {
+      "name": "Desire's Realization",
+      "key": "nh1",
+      "description": "Cleared the first gate of NEUTRON:HEXIMA.",
+      "sprite": "title_nh1",
+      "drawName": true
+    },
+    {
+      "name": "Myth and Memory",
+      "key": "nh2",
+      "description": "Cleared the second gate of NEUTRON:HEXIMA.",
+      "sprite": "title_nh2",
+      "drawName": true
+    },
+    {
+      "name": "LLXIV: Everbolt",
+      "key": "nh3",
+      "description": "Cleared the third gate of NEUTRON:HEXIMA.",
+      "sprite": "title_nh3",
+      "drawName": true
+    },
+    {
+      "name": "Bittersweet Symphony",
+      "key": "nh4",
+      "description": "Cleared the fourth gate of NEUTRON:HEXIMA.",
+      "sprite": "title_nh4",
+      "drawName": true
+    },
+    {
+      "name": "Morning Afterglow",
+      "key": "nh5",
+      "description": "Experienced the Last Dive in NEUTRON:HEXIMA.",
+      "sprite": "title_nh5",
+      "drawName": true
+    },
+    {
+      "name": "Soundscanner",
+      "key": "soundscanner",
+      "description": "Unlocked in Soundscan.",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "ULTIMATE",
+      "key": "ultimate",
+      "description": "Unlocked in Soundscan (GTS Collaboration Part 1).",
+      "sprite": "title_ultimate",
+      "drawName": true
+    },
+    {
+      "name": "WAVEDASH",
+      "key": "wavedash",
+      "description": "Unlocked in Soundscan (GTS Collaboration Part 2).",
+      "sprite": "title_ultimate",
+      "drawName": true
+    },
+    {
+      "name": "GTS Pt.1 Completionist",
+      "key": "gts1completionist",
+      "description": "Unlocked in Soundscan (GTS Collaboration Part 1).",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "GTS Pt.2 Completionist",
+      "key": "gts2completionist",
+      "description": "Unlocked in Soundscan (GTS Collaboration Part 2).",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "1234567",
+      "key": "1234567",
+      "description": "Unlocked in Soundscan (7th Beat Games Collaboration).",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "Rhythm Doctor Certification",
+      "key": "rdcertification",
+      "description": "Unlocked in Soundscan (7th Beat Games Collaboration).",
+      "sprite": "title_rhythmdoctor",
+      "drawName": true
+    },
+    {
+      "name": "Is this real...?",
+      "key": "isthisreal",
+      "description": "Unlocked in Soundscan (SKY HOUR WORKS Collaboration).",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "Natura Navigator",
+      "key": "naturanav",
+      "description": "Unlocked in Soundscan (SKY HOUR WORKS Collaboration).",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "Millenium Debugger",
+      "key": "milleniumdebugger",
+      "description": "Unlocked in Soundscan (YIIK I.V Collaboration).",
+      "sprite": "title_yiik",
+      "drawName": true
+    },
+    {
+      "name": "Third Ending Hunter",
+      "key": "thirdendhunter",
+      "description": "Unlocked in Soundscan (YIIK I.V Collaboration).",
+      "sprite": "title_yiik",
+      "drawName": true
+    },
+    {
+      "name": "Ignition",
+      "key": "ignition",
+      "description": "Unlocked in Soundscan (EX-XDRiVER Collaboration).",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "Lucidity",
+      "key": "lucidity",
+      "description": "Unlocked in Soundscan (EX-XDRiVER Collaboration).",
+      "sprite": "title_dreams",
+      "drawName": true
+    },
+    {
+      "name": "Illuminated",
+      "key": "illuminated",
+      "description": "Unlocked in Soundscan (Rotaeno Collaboration).",
+      "sprite": "title_rotaeno1",
+      "drawName": true
+    },
+    {
+      "name": "MOVE UR BODY!!!",
+      "key": "moveurbody",
+      "description": "Unlocked in Soundscan (Rotaeno Collaboration).",
+      "sprite": "title_rotaeno2",
+      "drawName": true
+    },
+    {
+      "name": "Chronnection",
+      "key": "chronnection",
+      "description": "Unlocked in Soundscan (Phigros Collaboration).",
+      "sprite": "title_phigros1",
+      "drawName": true
+    },
+    {
+      "name": "Data Patcher",
+      "key": "datapatcher",
+      "description": "Unlocked in Soundscan (Phigros Collaboration).",
+      "sprite": "title_phigros2",
+      "drawName": true
+    },
+    {
+      "name": "blank page",
+      "key": "blankpage",
+      "description": "Unlocked in Soundscan (UNBEATABLE Collaboration).",
+      "sprite": "title_white",
+      "drawName": true
+    },
+    {
+      "name": "Cat of Spades",
+      "key": "noisz_hakuno",
+      "description": "Unlocked in Soundscan (NOISZ STARLIVHT Collaboration).",
+      "sprite": "title_noisz_hakuno",
+      "drawName": true
+    },
+    {
+      "name": "Phoenix of Hearts",
+      "key": "noisz_sumire",
+      "description": "Unlocked in Soundscan (NOISZ STARLIVHT Collaboration).",
+      "sprite": "title_noisz_sumire",
+      "drawName": true
+    },
+    {
+      "name": "Hero of Clubs",
+      "key": "noisz_grace",
+      "description": "Unlocked in Soundscan (NOISZ STARLIVHT Collaboration).",
+      "sprite": "title_noisz_grace",
+      "drawName": true
+    },
+    {
+      "name": "Dragon of Diamonds",
+      "key": "noisz_sera",
+      "description": "Unlocked in Soundscan (NOISZ STARLIVHT Collaboration).",
+      "sprite": "title_noisz_sera",
+      "drawName": true
+    },
+    {
+      "name": "Joker of the Stars",
+      "key": "noisz_joker",
+      "description": "Unlocked in Soundscan (NOISZ STARLIVHT Collaboration).",
+      "sprite": "title_noisz_joker",
+      "drawName": true
+    },
+    {
+      "name": "Sunrise Splash",
+      "key": "sunrisesplash",
+      "description": "Earned from the Sunrise Showdown Soundscan map.",
+      "sprite": "title_sunrise",
+      "drawName": true
+    },
+    {
+      "name": "Sunrise Standoff",
+      "key": "sunrisestandoff",
+      "description": "Earned from the Sunrise Showdown Soundscan map.",
+      "sprite": "title_sunrise",
+      "drawName": true
+    },
+    {
+      "name": "Sunrise Showdown",
+      "key": "sunriseshowdown",
+      "description": "Earned from the Sunrise Showdown Soundscan map.",
+      "sprite": "title_sunrise",
+      "drawName": true
+    },
+    {
+      "name": "smots gaming",
+      "key": "smots2",
+      "description": "Unlocked in Soundscan (smots gaming).",
+      "sprite": "title_smots",
+      "drawName": true
+    },
+    {
+      "name": "Horizon Onlooker",
+      "key": "soma1",
+      "description": "Unlocked in Soundscan (Soma Union).",
+      "sprite": "title_soma1",
+      "drawName": true
+    },
+    {
+      "name": "Absolutionist",
+      "key": "soma2",
+      "description": "Unlocked in Soundscan (Soma Union).",
+      "sprite": "title_soma2",
+      "drawName": true
+    },
+    {
+      "name": "Wistful Dreamer",
+      "key": "neoditronix1",
+      "description": "Unlocked in Soundscan (NEODITRONIX).",
+      "sprite": "title_ndnx1",
+      "drawName": true
+    },
+    {
+      "name": "last.iterator",
+      "key": "neoditronix2",
+      "description": "Unlocked in Soundscan (NEODITRONIX).",
+      "sprite": "title_ndnx2",
+      "drawName": true
+    },
+    {
+      "name": "ICT100KESMAAIGWTLT",
+      "key": "reallylongmap",
+      "description": "I completed the 100,000 EP Soundscan Map and all I got was this lousy title",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "Balance",
+      "key": "pride",
+      "description": "Pride flag user title.",
+      "sprite": "title_pride",
+      "drawName": true
+    },
+    {
+      "name": "ace/rights",
+      "key": "prideace",
+      "description": "Asexual pride user title.",
+      "sprite": "title_pride_ace",
+      "drawName": true
+    },
+    {
+      "name": "aro/rights",
+      "key": "pridearo",
+      "description": "Aromantic pride user title.",
+      "sprite": "title_pride_aro",
+      "drawName": true
+    },
+    {
+      "name": "bi/rights",
+      "key": "pridebi",
+      "description": "Bisexual pride user title.",
+      "sprite": "title_pride_bi",
+      "drawName": true
+    },
+    {
+      "name": "mlm/rights",
+      "key": "pridegay",
+      "description": "MLM pride user title.",
+      "sprite": "title_pride_gay",
+      "drawName": true
+    },
+    {
+      "name": "lesbian/rights",
+      "key": "pridelesbian",
+      "description": "Lesbian pride user title.",
+      "sprite": "title_pride_lesbian",
+      "drawName": true
+    },
+    {
+      "name": "enby/rights",
+      "key": "pridenonbinary",
+      "description": "Nonbinary pride user title.",
+      "sprite": "title_pride_nonbinary",
+      "drawName": true
+    },
+    {
+      "name": "pan/rights",
+      "key": "pridepan",
+      "description": "Pansexual pride user title.",
+      "sprite": "title_pride_pan",
+      "drawName": true
+    },
+    {
+      "name": "trans/rights",
+      "key": "pridetrans",
+      "description": "Transgender pride user title.",
+      "sprite": "title_pride_trans",
+      "drawName": true
+    },
+    {
+      "name": "oh no",
+      "key": "ohno",
+      "description": "Entered the Soundscan Void",
+      "sprite": "title_empty",
+      "drawName": true
+    },
+    {
+      "name": "Boundary Breaker",
+      "key": "shatterplay",
+      "description": "[INFORMATION REMOVED]",
+      "sprite": "title_black",
+      "drawName": true
+    },
+    {
+      "name": "TARO WHAT THE FUCK",
+      "key": "00slumpage",
+      "description": "Play 00.",
+      "sprite": "title_white",
+      "drawName": true
+    },
+    {
+      "name": "Absolution",
+      "key": "acplus",
+      "description": "Achieve max score on a song (1,010,000).",
+      "sprite": "title_maingrad_1",
+      "drawName": true
+    },
+    {
+      "name": "The Beat Goes On",
+      "key": "properrhythm",
+      "description": "Played PROPER RHYTHM on any difficulty.",
+      "sprite": "title_pink",
+      "drawName": true
+    },
+    {
+      "name": "1 Miss Wonder",
+      "key": "sarahcurse",
+      "description": "Finished a song with 1 miss.",
+      "sprite": "title_blackred",
+      "drawName": true
+    },
+    {
+      "name": "Missless???",
+      "key": "missless",
+      "description": "Cleared any song with 5 misses or less. What?",
+      "sprite": "title_pink",
+      "drawName": true
+    },
+    {
+      "name": "Archivist's Dilemma",
+      "key": "memorybank",
+      "description": "Used the Memory Bank.",
+      "sprite": "title_maingrad_3",
+      "drawName": true
+    },
+    {
+      "name": "37564",
+      "key": "scarletdeath",
+      "description": "",
+      "sprite": "title_scarlet",
+      "drawName": true
+    },
+    {
+      "name": "Low Speed God",
+      "key": "lowspeedgod",
+      "description": "AC a FINALE (other than grode) on 1.0 speed. Designed by tluo5458.",
+      "sprite": "title_da24winner",
+      "drawName": true
+    },
+    {
+      "name": "Low Speed Grode",
+      "key": "lowspeedgrode",
+      "description": "AC grode FINALE on 1.0 speed.",
+      "sprite": "title_da24winner",
+      "drawName": true
+    },
+    {
+      "name": "Classified",
+      "key": "classified",
+      "description": "Cleared a course in Course Mode.",
+      "sprite": "title_lightorange",
+      "drawName": true
+    },
+    {
+      "name": "Elite Eight Agent",
+      "key": "course8",
+      "description": "Cleared Class 8.",
+      "sprite": "title_maingrad_1",
+      "drawName": true
+    },
+    {
+      "name": "Nonagon",
+      "key": "course9",
+      "description": "Cleared Class 9.",
+      "sprite": "title_maingrad_2",
+      "drawName": true
+    },
+    {
+      "name": "'fastest saturday'",
+      "key": "radicalleft",
+      "description": "I was thinking about why so many residents of Tanegashima participate in 'speedrunning'. The reason is the island's lack of work ethic ('go fast' rather than 'do it right') and, in a Petersonian sense, to elevate alternative archetypes in the marketplace ('fastest saturday'). Obviously, there are exceptions to this and some people more in the center or right also 'speedrun'. However, they more than sufficient to prove the rule, rather than contrast it. Consider how woke GDQ has been, almost since the very beginning. Your eyes will start to open. Returning to the topic of the work ethic... A 'speedrunner' may well spend hours a day at their craft, but this is ultimately a meaningless exercise, since they will ultimately accomplish exactly that which is done in less collective time by a casual player. This is thus a waste of effort on the behalf of the 'speedrunner'. Put more simply, they are spending their work effort on something that someone else has already done (and done in a way deemed 'correct' by the creator of the artwork).",
+      "sprite": "title_pink",
+      "drawName": true
+    },
+    {
+      "name": "The Crowd Goes Mild",
+      "key": "0volume",
+      "description": "Play a song with the song volume at 0%.",
+      "sprite": "title_basic",
+      "drawName": true
+    },
+    {
+      "name": "Silence of the Cosmos",
+      "key": "astellion0volume",
+      "description": "Can you still hear the song of the cosmos? You shouldn't.",
+      "sprite": "title_astellionfail",
+      "drawName": true
+    },
+    {
+      "name": "Certainly Strange",
+      "key": "hvandi",
+      "description": "I miss you, 50.1139778 -122.9408397",
+      "sprite": "title_lightorange",
+      "drawName": true
+    },
+    {
+      "name": "nice",
+      "key": "nice",
+      "description": "Got a score between 690,000 and 699,999.",
+      "sprite": "title_basic",
+      "drawName": true
+    },
+    {
+      "name": "Signal Lost",
+      "key": "signalfail",
+      "description": "Failed Signals Afar with Challenge Gauge on.",
+      "sprite": "sp_profiletitle",
+      "drawName": true
+    },
+    {
+      "name": "Women Want Me",
+      "key": "fishingdone",
+      "description": "I only say morning because if it was a good morning I'd be fishing",
+      "sprite": "title_aqua",
+      "drawName": true
+    },
+    {
+      "name": ":3",
+      "key": "colonthree",
+      "description": ":3",
+      "sprite": "title_maingrad_2",
+      "drawName": true
+    },
+    {
+      "name": "Call to Adventure",
+      "key": "fc10opn",
+      "description": "Achieved a Full Combo on 10 Opening charts.",
+      "sprite": "title_opn",
+      "drawName": true
+    },
+    {
+      "name": "The Innermost Cave",
+      "key": "fc10mid",
+      "description": "Achieved a Full Combo on 10 Middle charts.",
+      "sprite": "title_mid",
+      "drawName": true
+    },
+    {
+      "name": "Resurrection",
+      "key": "fc10fin",
+      "description": "Achieved a Full Combo on 10 Finale charts.",
+      "sprite": "title_fin",
+      "drawName": true
+    },
+    {
+      "name": "Once More",
+      "key": "fc5enc",
+      "description": "Achieved a Full Combo on 5 Encore charts.",
+      "sprite": "title_enc",
+      "drawName": true
+    },
+    {
+      "name": "Legacy Scanner: {soundscan_medals}",
+      "key": "ssv1",
+      "description": "Collected {soundscan_medals} medals in Soundscan v1",
+      "sprite": "title_soundscan",
+      "drawName": true
+    },
+    {
+      "name": "Shutter",
+      "key": "images1",
+      "description": "Take a screenshot while playing Images",
+      "sprite": "title_blackred",
+      "drawName": true
+    },
+    {
+      "name": "Stock",
+      "key": "images2",
+      "description": "Description",
+      "sprite": "title_basic",
+      "drawName": true
+    },
+    {
+      "name": "I Like Them All!",
+      "key": "favall",
+      "description": "I love every song in the game! All of them!",
+      "sprite": "title_maingrad_2",
+      "drawName": true
+    },
+    {
+      "name": "Duskbreaker Escapee",
+      "key": "completion100",
+      "description": "Awarded for reaching 100% completion.",
+      "sprite": "title_fcp2_plaudite",
+      "drawName": true
+    },
+    {
+      "name": "Duskbreaker Conqueror",
+      "key": "completion100b",
+      "description": "Awarded for reaching 100% completion and all extra completion.",
+      "sprite": "title_fcp2_plaudite",
+      "drawName": true
+    },
+    {
+      "name": "Mountain Climber",
+      "key": "mountainclimber",
+      "description": "Play Beyond the Heart (Broken Heart Mix) and Some More Of That Song consecutively.",
+      "sprite": "title_smots",
+      "drawName": true
+    },
+    {
+      "name": "Inverse Priorities",
+      "key": "nohitallmine",
+      "description": "You're really dedicated to getting 0 points, aren't you?",
+      "sprite": "title_basic",
+      "drawName": true
+    },
+    {
+      "name": "Indiscriminate Masher",
+      "key": "allhitallmine",
+      "description": "Must. Hit. Everything.",
+      "sprite": "title_blackred",
+      "drawName": true
+    },
+    {
+      "name": "Perfect Side",
+      "key": "picturedlegacy",
+      "description": "Get an S rank on Wavetapper, then play Credits with Saturday",
+      "sprite": "title_pictured",
+      "drawName": true
+    },
+    {
+      "name": "Beyond the Ends",
+      "key": "beyondtheends",
+      "description": "Go beyond the end, and go BEYOND THE END.",
+      "sprite": "title_beyondtheends",
+      "drawName": true
+    },
+    {
+      "name": "1K",
+      "key": "onekey",
+      "description": "I love hitting this button!",
+      "sprite": "title_lightorange",
+      "drawName": true
+    },
+    {
+      "name": "1K^2",
+      "key": "onekey2",
+      "description": "how.",
+      "sprite": "title_white",
+      "drawName": true
+    },
+    {
+      "name": "Thanks for playing!",
+      "key": "thanksforplaying",
+      "description": "<3",
+      "sprite": "title_fcp2_plaudite",
+      "drawName": true
+    },
+    {
+      "name": "DA24 Attempter",
+      "key": "da24attempter",
+      "description": "Attempted the qualifiers course for DUALIZED ASCENSIA '24.",
+      "sprite": "title_da24attempter",
+      "drawName": true
+    },
+    {
+      "name": "DA24 Qualifier",
+      "key": "da24qualifier",
+      "description": "Qualified for vivid/stasis: DUALIZED ASCENSIA '24.",
+      "sprite": "title_da24qualifier",
+      "drawName": true
+    },
+    {
+      "name": "smots gamed",
+      "key": "smots",
+      "description": "Awarded for having the smots gaming title before v5.1.2.",
+      "sprite": "title_smots",
+      "drawName": true
+    },
+    {
+      "name": "Absolute Collector",
+      "key": "alltitles",
+      "description": "Get all titles in the game. Thank you for playing the game this much.",
+      "sprite": "title_fcp2_plaudite",
+      "drawName": true
+    }
+  ]
+}

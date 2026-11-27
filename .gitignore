@@ -1,0 +1,17 @@
+/Library/
+/Temp/
+/Logs/
+/obj/
+/UserSettings/
+/Build/
+/Builds/
+/Build.zip
+/MemoryCaptures/
+/Recordings/
+/.vs/
+/lfs/
+*.csproj
+*.sln
+*.slnx
+/Verification/*backup-*/
+/Verification/results-before-scoped-update-*/

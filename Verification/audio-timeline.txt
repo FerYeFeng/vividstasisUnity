@@ -1,0 +1,1 @@
+PASS: 2400 continuous render steps, buffered DSP alignment and pause/resume reanchoring.

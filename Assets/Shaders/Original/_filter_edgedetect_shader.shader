@@ -1,0 +1,100 @@
+Shader "Vivid/Original/_filter_edgedetect_shader"
+{
+    Properties {
+        _BlitSource ("Fullscreen Source", Float) = 0
+        _MainTex ("Source", 2D) = "white" {} _GmlSrc ("Source Blend", Float) = 5 _GmlDst ("Destination Blend", Float) = 10 _GmlOp ("Blend Operation", Float) = 0 gm_pSurfaceDimensions ("gm_pSurfaceDimensions", Vector) = (0,0,0,0) gm_pPreMultiplyAlpha ("gm_pPreMultiplyAlpha", Float) = 0 g_Threshold ("g_Threshold", Float) = 0
+        _StencilComp ("Stencil Comparison", Float) = 8
+        _Stencil ("Stencil ID", Float) = 0
+        _StencilOp ("Stencil Operation", Float) = 0
+        _StencilWriteMask ("Stencil Write Mask", Float) = 255
+        _StencilReadMask ("Stencil Read Mask", Float) = 255
+        _ColorMask ("Color Mask", Float) = 15
+    }
+    SubShader {
+        Tags { "Queue"="Transparent" "RenderType"="Transparent" "IgnoreProjector"="True" }
+        Stencil { Ref [_Stencil] Comp [_StencilComp] Pass [_StencilOp] ReadMask [_StencilReadMask] WriteMask [_StencilWriteMask] }
+        Cull Off ZWrite Off ZTest [unity_GUIZTestMode]
+        Blend [_GmlSrc] [_GmlDst]
+        BlendOp [_GmlOp]
+        ColorMask [_ColorMask]
+        Pass {
+            CGPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
+            #pragma target 3.0
+            #include "UnityCG.cginc"
+            sampler2D _MainTex;
+            float _BlitSource;
+            #define gm_BaseTexture _MainTex
+            static float2 v_vTexcoord;
+            static float4 v_vColour;
+            static float4 GmlResult;
+            static float4 gl_FragCoord;
+            float GmlMod(float x,float y) { return x-y*floor(x/y); }
+            float2 GmlMod(float2 x,float y) { return x-y*floor(x/y); }
+            float4 GmlSample(sampler2D image,float2 uv) { return tex2D(image,lerp(float2(uv.x,1-uv.y),uv,_BlitSource)); }
+            float2 GmlVec2(float value) { return float2(value,value); }
+            float2 GmlVec2(float2 value) { return value; }
+            float2 GmlVec2(float3 value) { return value.xy; }
+            float2 GmlVec2(float4 value) { return value.xy; }
+            float3 GmlVec3(float value) { return float3(value,value,value); }
+            float3 GmlVec3(float3 value) { return value; }
+            float3 GmlVec3(float4 value) { return value.xyz; }
+            float4 GmlVec4(float value) { return float4(value,value,value,value); }
+            float4 GmlVec4(float4 value) { return value; }
+            
+float2 gm_pSurfaceDimensions;
+
+
+
+
+
+
+float gm_pPreMultiplyAlpha;
+float g_Threshold;
+
+void GmlMain()
+{
+	float2 fragcoord = v_vTexcoord;
+	fragcoord.x = floor(fragcoord.x) + 0.5;
+	fragcoord.y = floor(fragcoord.y) + 0.5;
+	
+	float4 texcol = GmlSample( gm_BaseTexture, fragcoord / v_vColour.xy);
+	float4 texcol_right = GmlSample( gm_BaseTexture, float2(fragcoord.x + 1.0, fragcoord.y) / v_vColour.xy );
+	float4 texcol_down = GmlSample( gm_BaseTexture, float2(fragcoord.x, fragcoord.y + 1.0) / v_vColour.xy );
+
+	float4 diffx = abs(texcol_right - texcol);
+	float4 diffy = abs(texcol_down - texcol);	
+	diffx -= g_Threshold;
+	diffy -= g_Threshold;
+	diffx *= 1.0 / (1.0 - g_Threshold);
+	diffy *= 1.0 / (1.0 - g_Threshold);
+	
+	float4 outcol = max(diffx, diffy);
+
+	if (gm_pPreMultiplyAlpha > 0.0)
+	{
+		outcol.a = max(outcol.a, max(outcol.r, max(outcol.g, outcol.b)));
+	}
+	else
+	{
+		outcol.a = 1.0;
+	}
+	
+	GmlResult = outcol;
+}
+
+            struct appdata { float4 vertex:POSITION; float2 uv:TEXCOORD0; float4 color:COLOR; };
+            struct v2f { float4 vertex:SV_POSITION; float2 uv:TEXCOORD0; float4 color:COLOR; };
+            v2f vert(appdata v) { v2f o; o.vertex=UnityObjectToClipPos(v.vertex); o.uv=v.uv; o.color=v.color; return o; }
+            float4 frag(v2f i):SV_Target {
+                v_vTexcoord=lerp(float2(i.uv.x,1-i.uv.y),i.uv,_BlitSource);
+                v_vColour=lerp(i.color,float4(1,1,1,1),_BlitSource); gl_FragCoord=i.vertex;
+                v_vTexcoord*=gm_pSurfaceDimensions;
+                v_vColour=float4(gm_pSurfaceDimensions,0,0);
+                GmlResult=float4(0,0,0,0); GmlMain(); return GmlResult;
+            }
+            ENDCG
+        }
+    }
+}

@@ -1,0 +1,576 @@
+{
+  "filters": [
+    {
+      "name": "_filter_large_blur",
+      "parameters": [
+        {
+          "name": "g_Radius",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_NoiseTexture",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": "repeat|filter"
+        }
+      ]
+    },
+    {
+      "name": "_filter_twirl_distort",
+      "parameters": [
+        {
+          "name": "g_DistortAngle",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_DistortRadius",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_DistortOffset",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        }
+      ]
+    },
+    {
+      "name": "_filter_hue",
+      "parameters": [
+        {
+          "name": "g_HueShift",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_HueSaturation",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        }
+      ]
+    },
+    {
+      "name": "_filter_posterise",
+      "parameters": [
+        {
+          "name": "g_ColourLevels",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        }
+      ]
+    },
+    {
+      "name": "_filter_colour_balance",
+      "parameters": [
+        {
+          "name": "g_ColourBalanceShadows",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_ColourBalanceMidtones",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_ColourBalanceHighlights",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        }
+      ]
+    },
+    {
+      "name": "_filter_boxes",
+      "parameters": [
+        {
+          "name": "g_BoxesScale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesSize",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesDisplacement",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesSpeed",
+          "timeModulated": true,
+          "timeScale": 6.283185307,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesAngle",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesRotation",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesRoundness",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesColourSpeed",
+          "timeModulated": true,
+          "timeScale": 1.0,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesColours",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesSharpness",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_BoxesPalette",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": "repeat|filter"
+        }
+      ]
+    },
+    {
+      "name": "_filter_stripes",
+      "parameters": [
+        {
+          "name": "g_StripesWidth",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesDirection",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesOffset",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesDisplacement",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesSpeed",
+          "timeModulated": true,
+          "timeScale": 6.283185307,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesFrequency",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesAmplitude",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesColours",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesSharpness",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_StripesPalette",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": "repeat|filter"
+        }
+      ]
+    },
+    {
+      "name": "_filter_colourise",
+      "parameters": [
+        {
+          "name": "g_Intensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_TintCol",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        }
+      ]
+    },
+    {
+      "name": "_filter_edgedetect",
+      "parameters": [
+        {
+          "name": "g_Threshold",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        }
+      ]
+    },
+    {
+      "name": "_filter_contrast",
+      "parameters": [
+        {
+          "name": "g_ContrastIntensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_ContrastBrightness",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        }
+      ]
+    },
+    {
+      "name": "_filter_zoom_blur",
+      "parameters": [
+        {
+          "name": "g_ZoomBlurCenter",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_ZoomBlurIntensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_ZoomBlurFocusRadius",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_ZoomBlurTexture",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": "repeat|filter"
+        }
+      ]
+    },
+    {
+      "name": "_filter_underwater",
+      "parameters": [
+        {
+          "name": "g_Distort1Speed",
+          "timeModulated": true,
+          "timeScale": 1.0,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort2Speed",
+          "timeModulated": true,
+          "timeScale": 1.0,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort1Scale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort2Scale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort1Amount",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort2Amount",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_ChromaSpreadAmount",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_CamOffsetScale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_GlintCol",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_TintCol",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_AddCol",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_DistortTexture",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": "repeat|filter"
+        }
+      ]
+    },
+    {
+      "name": "_effect_glow",
+      "parameters": [
+        {
+          "name": "g_GlowRadius",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_GlowQuality",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_GlowIntensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_GlowGamma",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_GlowAlpha",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        }
+      ]
+    },
+    {
+      "name": "_filter_old_film",
+      "parameters": [
+        {
+          "name": "g_OldFilmFlickerIntensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmFlickerSpeed",
+          "timeModulated": true,
+          "timeScale": 1.0,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmJitterIntensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmSaturation",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmSpeckIntensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmBarScale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmBarSpeed",
+          "timeModulated": true,
+          "timeScale": 1.0,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmBarFrequency",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmRingScale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmRingSharpness",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmRingIntensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_OldFilmTexture",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": "repeat|filter"
+        }
+      ]
+    },
+    {
+      "name": "_filter_whitenoise",
+      "parameters": [
+        {
+          "name": "g_WhiteNoiseIntensity",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_WhiteNoiseAnimation",
+          "timeModulated": true,
+          "timeScale": 6.283185307,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_WhiteNoiseTexture",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": "repeat|filter"
+        }
+      ]
+    },
+    {
+      "name": "_filter_heathaze",
+      "parameters": [
+        {
+          "name": "g_Distort1Speed",
+          "timeModulated": true,
+          "timeScale": 1.0,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort2Speed",
+          "timeModulated": true,
+          "timeScale": 1.0,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort1Scale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort2Scale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort1Amount",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_Distort2Amount",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_ChromaSpreadAmount",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_CamOffsetScale",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": ""
+        },
+        {
+          "name": "g_DistortTexture",
+          "timeModulated": false,
+          "timeScale": 1,
+          "samplerOptions": "repeat|filter"
+        }
+      ]
+    }
+  ]
+}

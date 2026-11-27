@@ -1,0 +1,58 @@
+[
+  {
+    "scene": "Courses.unity",
+    "camera": 9810000002,
+    "perspective": true,
+    "fieldOfView": 50,
+    "director": 388681732
+  },
+  {
+    "scene": "Credits.unity",
+    "camera": 9810000002,
+    "perspective": true,
+    "fieldOfView": 50,
+    "director": 388681732
+  },
+  {
+    "scene": "Gameplay.unity",
+    "camera": 9810000002,
+    "perspective": true,
+    "fieldOfView": 50,
+    "director": 388681732
+  },
+  {
+    "scene": "Main.unity",
+    "camera": 9810000002,
+    "perspective": true,
+    "fieldOfView": 50,
+    "director": 388681732
+  },
+  {
+    "scene": "MainMenu.unity",
+    "camera": 9810000002,
+    "perspective": true,
+    "fieldOfView": 50,
+    "director": 388681732
+  },
+  {
+    "scene": "SongSelect.unity",
+    "camera": 9810000002,
+    "perspective": true,
+    "fieldOfView": 50,
+    "director": 388681732
+  },
+  {
+    "scene": "SongShop.unity",
+    "camera": 9810000002,
+    "perspective": true,
+    "fieldOfView": 50,
+    "director": 388681732
+  },
+  {
+    "scene": "Worldcross.unity",
+    "camera": 9810000002,
+    "perspective": true,
+    "fieldOfView": 50,
+    "director": 388681732
+  }
+]

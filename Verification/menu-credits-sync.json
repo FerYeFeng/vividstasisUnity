@@ -1,0 +1,14 @@
+{
+  "source": "E:\\Documents\\Codex\\2026-10-12\\ban\\work\\UnityAudit",
+  "destination": "E:\\UnityDLProject\\vividstasisUnity",
+  "backup": "E:\\UnityDLProject\\vividstasisUnity\\Verification\\menu-credits-backup-20261013-160622",
+  "dependencyAssets": 1600,
+  "changedFiles": [
+    "Assets\\Scenes\\Main.unity",
+    "Assets\\Scenes\\MainMenu.unity",
+    "Assets\\Scenes\\Credits.unity",
+    "Assets\\Scenes\\Gameplay.unity",
+    "Assets\\Scenes\\SongSelect.unity"
+  ],
+  "unresolvedGuids": []
+}

@@ -1,0 +1,1 @@
+PASS: actual results Canvas and heat-haze GPU capture; heat and tilt shader compilation.

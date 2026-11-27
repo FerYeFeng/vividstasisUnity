@@ -1,0 +1,48 @@
+{
+  "scenes": [
+    {
+      "scene": "Courses.unity",
+      "generatedObjects": 1000,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Credits.unity",
+      "generatedObjects": 1000,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Gameplay.unity",
+      "generatedObjects": 1000,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Main.unity",
+      "generatedObjects": 1000,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "MainMenu.unity",
+      "generatedObjects": 1000,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "SongSelect.unity",
+      "generatedObjects": 1000,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "SongShop.unity",
+      "generatedObjects": 1000,
+      "allBindingsAssigned": true
+    },
+    {
+      "scene": "Worldcross.unity",
+      "generatedObjects": 1000,
+      "allBindingsAssigned": true
+    }
+  ],
+  "spriteSets": 16,
+  "ui": "serialized uGUI",
+  "launchedGame": false,
+  "initializedSteam": false
+}

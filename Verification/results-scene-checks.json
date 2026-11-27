@@ -1,0 +1,50 @@
+[
+  {
+    "scene": "Courses.unity",
+    "sha256": "69cdbc8e4ddf10da6b6f43b258fc8b814641e4177da42e0c75f7afc4066b55d1",
+    "hudFields": 8,
+    "bindings": 46
+  },
+  {
+    "scene": "Credits.unity",
+    "sha256": "6acbdd54690bb41e252bcb5dca3c3c3a33447ea7dba3b5fa8c74b154ea6b759f",
+    "hudFields": 8,
+    "bindings": 46
+  },
+  {
+    "scene": "Gameplay.unity",
+    "sha256": "98529385afdbad52415cef57781a04860678176041225e7c8930ba14e6504730",
+    "hudFields": 8,
+    "bindings": 46
+  },
+  {
+    "scene": "Main.unity",
+    "sha256": "49434709ed3adace571ddb523f68a88470921f49b4d8472c14136ce951fddcb1",
+    "hudFields": 8,
+    "bindings": 46
+  },
+  {
+    "scene": "MainMenu.unity",
+    "sha256": "49434709ed3adace571ddb523f68a88470921f49b4d8472c14136ce951fddcb1",
+    "hudFields": 8,
+    "bindings": 46
+  },
+  {
+    "scene": "SongSelect.unity",
+    "sha256": "f963edc264af06cb4798ca0241c73ca9b3dc5262ec131f119ce464fde8a80cb8",
+    "hudFields": 8,
+    "bindings": 46
+  },
+  {
+    "scene": "SongShop.unity",
+    "sha256": "29df6a527648dc6eb926b5a775c855823559a86168529de792d21eb5be1e8f4f",
+    "hudFields": 8,
+    "bindings": 46
+  },
+  {
+    "scene": "Worldcross.unity",
+    "sha256": "7ed1a3219d456c8de59824698c5a1cffd1f1b17ca3395dfe708904457249f0b5",
+    "hudFields": 8,
+    "bindings": 46
+  }
+]

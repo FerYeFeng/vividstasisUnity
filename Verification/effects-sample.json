@@ -1,0 +1,26 @@
+{
+    "charts": 17,
+    "mods": 16346,
+    "objects": 116,
+    "commands": 5284416,
+    "maxBackground": 694,
+    "maxForeground": 36993,
+    "maxComposition": 644,
+    "maxPost": 17,
+    "maxSurface": 2467,
+    "densest": "plaudite/OPENING @760",
+    "densityOwners": "o_unravel_particlesystem:35751, o_astellion_sidething:960, o_unravel_sidething:240, o_plaudite_slash_neutral_renderer:36, obj_note_rendering:5, obj_laneoverlay:1",
+    "missing": [
+        "obj_extendnova_gimmick:call:TweenFire",
+        "obj_plaudite_gimmick:call:",
+        "obj_plaudite_gimmick:call:create_portrait_object",
+        "obj_plaudite_gimmick:call:fade_tint",
+        "obj_plaudite_gimmick:call:game_set_speed",
+        "obj_plaudite_gimmick:call:particle_system_set_color",
+        "obj_plaudite_gimmick:call:set_tint_color",
+        "obj_plaudite_gimmick:call:TweenEasyRotate",
+        "obj_plaudite_gimmick:call:TweenEasyScale",
+        "obj_plaudite_gimmick:object:o_bg"
+    ],
+    "failures": []
+}

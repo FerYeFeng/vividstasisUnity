@@ -1,0 +1,13 @@
+{
+  "rooms": 79,
+  "tilemaps": 188,
+  "cells": 835629,
+  "sprites": [
+    "sp_c0_starpass",
+    "sp_c0_ts_sewer",
+    "sp_collision_map"
+  ],
+  "sourceSha256": "be35ec42ab4102acaa0f0d1c61ddc952219f417d9951628ec59678ba4b0643e4",
+  "movementSourceSha256": "58763bec8673762f7b326aea8756a7544d20be2a5fd481742ea89961aca83b3c",
+  "roomScriptsIntegrated": false
+}

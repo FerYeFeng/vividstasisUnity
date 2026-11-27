@@ -1,0 +1,1688 @@
+{
+  "nodes": [
+    {
+      "name": "OriginalResults",
+      "parent": "@results",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "ResultsBackdrop",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 992,
+      "texture": "sp_v3bg_mainmenu"
+    },
+    {
+      "name": "ResultsEventline",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "ResultContinue",
+      "parent": "OriginalResults",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ResultRetry",
+      "parent": "OriginalResults",
+      "kind": "button",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "active": false
+    },
+    {
+      "name": "PlayerWindow",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 4,
+      "y": 4,
+      "width": 312,
+      "height": 41,
+      "texture": "sp_2023res_playerwindow"
+    },
+    {
+      "name": "PlayerClass",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 222,
+      "y": 4,
+      "width": 47,
+      "height": 17,
+      "texture": "sp_classes"
+    },
+    {
+      "name": "PlayerTitleIcon",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 76,
+      "y": 7,
+      "width": 145,
+      "height": 11
+    },
+    {
+      "name": "PlayerName",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 4,
+      "y": 8,
+      "width": 72,
+      "height": 10,
+      "text": "A",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "PlayerTitle",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 76,
+      "y": 8,
+      "width": 145,
+      "height": 12,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ResultArtist",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 4,
+      "y": 32,
+      "width": 312,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ResultTitle",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 4,
+      "y": 22,
+      "width": 312,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1
+    },
+    {
+      "name": "ResultsRateBacking",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 269,
+      "y": 6,
+      "width": 45,
+      "height": 13,
+      "texture": "sp_rate1225_star",
+      "frame": 5
+    },
+    {
+      "name": "ResultsRateStar",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 271,
+      "y": 9,
+      "width": 7,
+      "height": 7,
+      "texture": "sp_rate1225_star"
+    },
+    {
+      "name": "ResultRating",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 271,
+      "y": 9,
+      "width": 43,
+      "height": 10,
+      "text": "0.000",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ResultSongWindow",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 4,
+      "y": 49,
+      "width": 104,
+      "height": 127,
+      "texture": "sp_2023res_songwindow"
+    },
+    {
+      "name": "ResultJacket",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 6,
+      "y": 51,
+      "width": 100,
+      "height": 100
+    },
+    {
+      "name": "ResultDifficulty",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 13,
+      "y": 160,
+      "width": 87,
+      "height": 10,
+      "text": "",
+      "font": "fnt_2026results",
+      "align": 0,
+      "outline": 1,
+      "shadow": 0
+    },
+    {
+      "name": "ResultLevel",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 13,
+      "y": 160,
+      "width": 87,
+      "height": 10,
+      "text": "",
+      "font": "fnt_2026results",
+      "align": 2,
+      "outline": 1,
+      "shadow": 0
+    },
+    {
+      "name": "ResultMultiplayer",
+      "parent": "OriginalResults",
+      "kind": "node",
+      "x": 4,
+      "y": 49,
+      "width": 104,
+      "height": 127,
+      "active": false
+    },
+    {
+      "name": "ResultMemberClip",
+      "parent": "ResultMultiplayer",
+      "kind": "mask",
+      "x": 2,
+      "y": 2,
+      "width": 100,
+      "height": 100
+    },
+    {
+      "name": "ResultMemberRows",
+      "parent": "ResultMemberClip",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 168
+    },
+    {
+      "name": "ResultMember0",
+      "parent": "ResultMemberRows",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 21
+    },
+    {
+      "name": "ResultMemberName0",
+      "parent": "ResultMember0",
+      "kind": "text",
+      "x": 1,
+      "y": 0,
+      "width": 96,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "plain": true
+    },
+    {
+      "name": "ResultMemberScore0",
+      "parent": "ResultMember0",
+      "kind": "text",
+      "x": 0,
+      "y": 11,
+      "width": 100,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "plain": true
+    },
+    {
+      "name": "ResultMemberLine0",
+      "parent": "ResultMember0",
+      "kind": "image",
+      "x": 0,
+      "y": 20,
+      "width": 100,
+      "height": 1
+    },
+    {
+      "name": "ResultMember1",
+      "parent": "ResultMemberRows",
+      "kind": "node",
+      "x": 0,
+      "y": 21,
+      "width": 100,
+      "height": 21
+    },
+    {
+      "name": "ResultMemberName1",
+      "parent": "ResultMember1",
+      "kind": "text",
+      "x": 1,
+      "y": 0,
+      "width": 96,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "plain": true
+    },
+    {
+      "name": "ResultMemberScore1",
+      "parent": "ResultMember1",
+      "kind": "text",
+      "x": 0,
+      "y": 11,
+      "width": 100,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "plain": true
+    },
+    {
+      "name": "ResultMemberLine1",
+      "parent": "ResultMember1",
+      "kind": "image",
+      "x": 0,
+      "y": 20,
+      "width": 100,
+      "height": 1
+    },
+    {
+      "name": "ResultMember2",
+      "parent": "ResultMemberRows",
+      "kind": "node",
+      "x": 0,
+      "y": 42,
+      "width": 100,
+      "height": 21
+    },
+    {
+      "name": "ResultMemberName2",
+      "parent": "ResultMember2",
+      "kind": "text",
+      "x": 1,
+      "y": 0,
+      "width": 96,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "plain": true
+    },
+    {
+      "name": "ResultMemberScore2",
+      "parent": "ResultMember2",
+      "kind": "text",
+      "x": 0,
+      "y": 11,
+      "width": 100,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "plain": true
+    },
+    {
+      "name": "ResultMemberLine2",
+      "parent": "ResultMember2",
+      "kind": "image",
+      "x": 0,
+      "y": 20,
+      "width": 100,
+      "height": 1
+    },
+    {
+      "name": "ResultMember3",
+      "parent": "ResultMemberRows",
+      "kind": "node",
+      "x": 0,
+      "y": 63,
+      "width": 100,
+      "height": 21
+    },
+    {
+      "name": "ResultMemberName3",
+      "parent": "ResultMember3",
+      "kind": "text",
+      "x": 1,
+      "y": 0,
+      "width": 96,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "plain": true
+    },
+    {
+      "name": "ResultMemberScore3",
+      "parent": "ResultMember3",
+      "kind": "text",
+      "x": 0,
+      "y": 11,
+      "width": 100,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "plain": true
+    },
+    {
+      "name": "ResultMemberLine3",
+      "parent": "ResultMember3",
+      "kind": "image",
+      "x": 0,
+      "y": 20,
+      "width": 100,
+      "height": 1
+    },
+    {
+      "name": "ResultMember4",
+      "parent": "ResultMemberRows",
+      "kind": "node",
+      "x": 0,
+      "y": 84,
+      "width": 100,
+      "height": 21
+    },
+    {
+      "name": "ResultMemberName4",
+      "parent": "ResultMember4",
+      "kind": "text",
+      "x": 1,
+      "y": 0,
+      "width": 96,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "plain": true
+    },
+    {
+      "name": "ResultMemberScore4",
+      "parent": "ResultMember4",
+      "kind": "text",
+      "x": 0,
+      "y": 11,
+      "width": 100,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "plain": true
+    },
+    {
+      "name": "ResultMemberLine4",
+      "parent": "ResultMember4",
+      "kind": "image",
+      "x": 0,
+      "y": 20,
+      "width": 100,
+      "height": 1
+    },
+    {
+      "name": "ResultMember5",
+      "parent": "ResultMemberRows",
+      "kind": "node",
+      "x": 0,
+      "y": 105,
+      "width": 100,
+      "height": 21
+    },
+    {
+      "name": "ResultMemberName5",
+      "parent": "ResultMember5",
+      "kind": "text",
+      "x": 1,
+      "y": 0,
+      "width": 96,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "plain": true
+    },
+    {
+      "name": "ResultMemberScore5",
+      "parent": "ResultMember5",
+      "kind": "text",
+      "x": 0,
+      "y": 11,
+      "width": 100,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "plain": true
+    },
+    {
+      "name": "ResultMemberLine5",
+      "parent": "ResultMember5",
+      "kind": "image",
+      "x": 0,
+      "y": 20,
+      "width": 100,
+      "height": 1
+    },
+    {
+      "name": "ResultMember6",
+      "parent": "ResultMemberRows",
+      "kind": "node",
+      "x": 0,
+      "y": 126,
+      "width": 100,
+      "height": 21
+    },
+    {
+      "name": "ResultMemberName6",
+      "parent": "ResultMember6",
+      "kind": "text",
+      "x": 1,
+      "y": 0,
+      "width": 96,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "plain": true
+    },
+    {
+      "name": "ResultMemberScore6",
+      "parent": "ResultMember6",
+      "kind": "text",
+      "x": 0,
+      "y": 11,
+      "width": 100,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "plain": true
+    },
+    {
+      "name": "ResultMemberLine6",
+      "parent": "ResultMember6",
+      "kind": "image",
+      "x": 0,
+      "y": 20,
+      "width": 100,
+      "height": 1
+    },
+    {
+      "name": "ResultMember7",
+      "parent": "ResultMemberRows",
+      "kind": "node",
+      "x": 0,
+      "y": 147,
+      "width": 100,
+      "height": 21
+    },
+    {
+      "name": "ResultMemberName7",
+      "parent": "ResultMember7",
+      "kind": "text",
+      "x": 1,
+      "y": 0,
+      "width": 96,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "plain": true
+    },
+    {
+      "name": "ResultMemberScore7",
+      "parent": "ResultMember7",
+      "kind": "text",
+      "x": 0,
+      "y": 11,
+      "width": 100,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "plain": true
+    },
+    {
+      "name": "ResultMemberLine7",
+      "parent": "ResultMember7",
+      "kind": "image",
+      "x": 0,
+      "y": 20,
+      "width": 100,
+      "height": 1
+    },
+    {
+      "name": "ResultWinner",
+      "parent": "ResultMultiplayer",
+      "kind": "text",
+      "x": 2,
+      "y": 105,
+      "width": 100,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "plain": true
+    },
+    {
+      "name": "ResultWins",
+      "parent": "ResultMultiplayer",
+      "kind": "text",
+      "x": 2,
+      "y": 116,
+      "width": 100,
+      "height": 10,
+      "text": "wins!",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "plain": true
+    },
+    {
+      "name": "ToggleResultSong",
+      "parent": "OriginalResults",
+      "kind": "button",
+      "x": 4,
+      "y": 49,
+      "width": 104,
+      "height": 127,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "active": false
+    },
+    {
+      "name": "ResultJudgeWindow",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 112,
+      "y": 49,
+      "width": 111,
+      "height": 75,
+      "texture": "sp_resultJudgementsNew"
+    },
+    {
+      "name": "ResultSimpleJudges",
+      "parent": "OriginalResults",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180
+    },
+    {
+      "name": "ResultDetailedJudges",
+      "parent": "OriginalResults",
+      "kind": "node",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "active": false
+    },
+    {
+      "name": "ResultJudge0",
+      "parent": "ResultSimpleJudges",
+      "kind": "text",
+      "x": 190,
+      "y": 54,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        1,
+        0.9137254901960784,
+        0.4980392156862745,
+        1
+      ]
+    },
+    {
+      "name": "ResultJudge1",
+      "parent": "ResultSimpleJudges",
+      "kind": "text",
+      "x": 190,
+      "y": 68,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0.4980392156862745,
+        1,
+        0.5568627450980392,
+        1
+      ]
+    },
+    {
+      "name": "ResultJudge2",
+      "parent": "ResultSimpleJudges",
+      "kind": "text",
+      "x": 190,
+      "y": 82,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0.4980392156862745,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "ResultJudge3",
+      "parent": "ResultSimpleJudges",
+      "kind": "text",
+      "x": 190,
+      "y": 96,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        1,
+        0.4980392156862745,
+        0.4980392156862745,
+        1
+      ]
+    },
+    {
+      "name": "ResultJudge4",
+      "parent": "ResultSimpleJudges",
+      "kind": "text",
+      "x": 146,
+      "y": 110,
+      "width": 44,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 0,
+      "color": [
+        1,
+        0.4980392156862745,
+        0.9294117647058824,
+        1
+      ]
+    },
+    {
+      "name": "ResultJudge5",
+      "parent": "ResultSimpleJudges",
+      "kind": "text",
+      "x": 146,
+      "y": 110,
+      "width": 44,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "color": [
+        1,
+        0.6980392156862745,
+        0.4980392156862745,
+        1
+      ]
+    },
+    {
+      "name": "ResultDetail0",
+      "parent": "ResultDetailedJudges",
+      "kind": "text",
+      "x": 192,
+      "y": 52,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0.4980392156862745,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "ResultDetail1",
+      "parent": "ResultDetailedJudges",
+      "kind": "text",
+      "x": 192,
+      "y": 62,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0.4980392156862745,
+        1,
+        0.5568627450980392,
+        1
+      ]
+    },
+    {
+      "name": "ResultDetail2",
+      "parent": "ResultDetailedJudges",
+      "kind": "text",
+      "x": 192,
+      "y": 72,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        1,
+        0.9137254901960784,
+        0.4980392156862745,
+        1
+      ]
+    },
+    {
+      "name": "ResultDetail3",
+      "parent": "ResultDetailedJudges",
+      "kind": "text",
+      "x": 192,
+      "y": 82,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        1,
+        0.7568627450980392,
+        0.4980392156862745,
+        1
+      ]
+    },
+    {
+      "name": "ResultDetail4",
+      "parent": "ResultDetailedJudges",
+      "kind": "text",
+      "x": 192,
+      "y": 92,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        1,
+        0.9137254901960784,
+        0.4980392156862745,
+        1
+      ]
+    },
+    {
+      "name": "ResultDetail5",
+      "parent": "ResultDetailedJudges",
+      "kind": "text",
+      "x": 192,
+      "y": 102,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0.4980392156862745,
+        1,
+        0.5568627450980392,
+        1
+      ]
+    },
+    {
+      "name": "ResultDetail6",
+      "parent": "ResultDetailedJudges",
+      "kind": "text",
+      "x": 192,
+      "y": 112,
+      "width": 32,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        0.4980392156862745,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "ToggleJudges",
+      "parent": "OriginalResults",
+      "kind": "button",
+      "x": 112,
+      "y": 49,
+      "width": 111,
+      "height": 75,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ResultAdvancedWindow",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 112,
+      "y": 128,
+      "width": 111,
+      "height": 48,
+      "texture": "sp_2023res_advancedwindow"
+    },
+    {
+      "name": "ResultStatLabel0",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 117,
+      "y": 132,
+      "width": 66,
+      "height": 10,
+      "text": "EX Score",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "ResultStat0",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 179,
+      "y": 132,
+      "width": 40,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ResultStatLabel1",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 117,
+      "y": 142,
+      "width": 66,
+      "height": 10,
+      "text": "EX Grade",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "ResultStat1",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 179,
+      "y": 142,
+      "width": 40,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ResultStatLabel2",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 117,
+      "y": 152,
+      "width": 66,
+      "height": 10,
+      "text": "Max Combo",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "ResultStat2",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 179,
+      "y": 152,
+      "width": 40,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ResultStatLabel3",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 117,
+      "y": 162,
+      "width": 66,
+      "height": 10,
+      "text": "",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "ResultStat3",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 179,
+      "y": 162,
+      "width": 40,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2
+    },
+    {
+      "name": "ResultExtraKey",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 117,
+      "y": 162,
+      "width": 40,
+      "height": 10,
+      "text": "TAB",
+      "font": "fnt_phosphor"
+    },
+    {
+      "name": "ToggleStats",
+      "parent": "OriginalResults",
+      "kind": "button",
+      "x": 112,
+      "y": 128,
+      "width": 111,
+      "height": 48,
+      "color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "ResultEarningWindow",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 227,
+      "y": 49,
+      "width": 89,
+      "height": 75,
+      "texture": "sp_2023res_earningwindow"
+    },
+    {
+      "name": "ResultEarning0",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 231,
+      "y": 63,
+      "width": 44,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 0,
+      "color": [
+        0.4980392156862745,
+        0,
+        0.21568627450980393,
+        1
+      ]
+    },
+    {
+      "name": "ResultEarning1",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 269,
+      "y": 63,
+      "width": 44,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "color": [
+        1,
+        0,
+        0.43137254901960786,
+        1
+      ]
+    },
+    {
+      "name": "ResultEarning2",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 231,
+      "y": 74,
+      "width": 44,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 0,
+      "color": [
+        0,
+        0.2901960784313726,
+        0.4980392156862745,
+        1
+      ]
+    },
+    {
+      "name": "ResultEarning3",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 269,
+      "y": 74,
+      "width": 44,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "color": [
+        0,
+        0.5803921568627451,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "ResultPointsBoost",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 262,
+      "y": 63,
+      "width": 7,
+      "height": 9,
+      "texture": "sp_2023res_boost",
+      "frame": 1
+    },
+    {
+      "name": "ResultBatteryBoost",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 262,
+      "y": 74,
+      "width": 7,
+      "height": 9,
+      "texture": "sp_2023res_boost",
+      "frame": 3
+    },
+    {
+      "name": "ResultGauge",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 227,
+      "y": 102,
+      "width": 89,
+      "height": 10,
+      "text": "BASIC",
+      "font": "fnt_phosphor",
+      "align": 1,
+      "color": [
+        1,
+        0.4980392156862745,
+        0.4980392156862745,
+        1
+      ]
+    },
+    {
+      "name": "ResultScoreWindow",
+      "parent": "OriginalResults",
+      "kind": "raw",
+      "x": 227,
+      "y": 128,
+      "width": 89,
+      "height": 48,
+      "texture": "sp_2023res_scorewindow"
+    },
+    {
+      "name": "ResultScore",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 227,
+      "y": 132,
+      "width": 90,
+      "height": 18,
+      "text": "000000",
+      "font": "fnt_resultsscore",
+      "align": 1,
+      "outline": 2,
+      "shadow": 1
+    },
+    {
+      "name": "ResultGrade",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 233,
+      "y": 153,
+      "width": 38,
+      "height": 18,
+      "text": "E",
+      "font": "fnt_resultsscore",
+      "outline": 2,
+      "shadow": 1
+    },
+    {
+      "name": "ResultRecordLabel",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 276,
+      "y": 153,
+      "width": 35,
+      "height": 10,
+      "text": "Record",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "outline": 1,
+      "shadow": 1
+    },
+    {
+      "name": "ResultRecord",
+      "parent": "OriginalResults",
+      "kind": "text",
+      "x": 254,
+      "y": 162,
+      "width": 57,
+      "height": 10,
+      "text": "0",
+      "font": "fnt_phosphor",
+      "align": 2,
+      "outline": 1,
+      "shadow": 1
+    },
+    {
+      "name": "ResultsFlash",
+      "parent": "OriginalResults",
+      "kind": "image",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 180,
+      "color": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "ResultsMusic",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "name": "ResultsSounds",
+      "parent": "@controller",
+      "kind": "audio",
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "bindings": [
+    {
+      "field": "view",
+      "names": [
+        "OriginalResults"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "background",
+      "names": [
+        "ResultsBackdrop"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "backgroundLines",
+      "names": [
+        "ResultsEventline"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "playerClass",
+      "names": [
+        "PlayerClass"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "titleIcon",
+      "names": [
+        "PlayerTitleIcon"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "playerName",
+      "names": [
+        "PlayerName"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "playerTitle",
+      "names": [
+        "PlayerTitle"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "artist",
+      "names": [
+        "ResultArtist"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "rating",
+      "names": [
+        "ResultRating"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "title",
+      "names": [
+        "ResultTitle"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "rateBacking",
+      "names": [
+        "ResultsRateBacking"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "rateStar",
+      "names": [
+        "ResultsRateStar"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "songWindow",
+      "names": [
+        "ResultSongWindow"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "jacket",
+      "names": [
+        "ResultJacket"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "difficulty",
+      "names": [
+        "ResultDifficulty"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "level",
+      "names": [
+        "ResultLevel"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "multiplayerView",
+      "names": [
+        "ResultMultiplayer"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "multiplayerRows",
+      "names": [
+        "ResultMemberRows"
+      ],
+      "component": "rect",
+      "array": false
+    },
+    {
+      "field": "multiplayerNames",
+      "names": [
+        "ResultMemberName0",
+        "ResultMemberName1",
+        "ResultMemberName2",
+        "ResultMemberName3",
+        "ResultMemberName4",
+        "ResultMemberName5",
+        "ResultMemberName6",
+        "ResultMemberName7"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "multiplayerScores",
+      "names": [
+        "ResultMemberScore0",
+        "ResultMemberScore1",
+        "ResultMemberScore2",
+        "ResultMemberScore3",
+        "ResultMemberScore4",
+        "ResultMemberScore5",
+        "ResultMemberScore6",
+        "ResultMemberScore7"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "multiplayerWinner",
+      "names": [
+        "ResultWinner"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "multiplayerWins",
+      "names": [
+        "ResultWins"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "toggleSong",
+      "names": [
+        "ToggleResultSong"
+      ],
+      "component": "button",
+      "array": false
+    },
+    {
+      "field": "judgeWindow",
+      "names": [
+        "ResultJudgeWindow"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "simpleJudges",
+      "names": [
+        "ResultSimpleJudges"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "detailedJudges",
+      "names": [
+        "ResultDetailedJudges"
+      ],
+      "component": "go",
+      "array": false
+    },
+    {
+      "field": "judges",
+      "names": [
+        "ResultJudge0",
+        "ResultJudge1",
+        "ResultJudge2",
+        "ResultJudge3",
+        "ResultJudge4",
+        "ResultJudge5"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "details",
+      "names": [
+        "ResultDetail0",
+        "ResultDetail1",
+        "ResultDetail2",
+        "ResultDetail3",
+        "ResultDetail4",
+        "ResultDetail5",
+        "ResultDetail6"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "toggleJudges",
+      "names": [
+        "ToggleJudges"
+      ],
+      "component": "button",
+      "array": false
+    },
+    {
+      "field": "advancedWindow",
+      "names": [
+        "ResultAdvancedWindow"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "statLabels",
+      "names": [
+        "ResultStatLabel0",
+        "ResultStatLabel1",
+        "ResultStatLabel2",
+        "ResultStatLabel3"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "stats",
+      "names": [
+        "ResultStat0",
+        "ResultStat1",
+        "ResultStat2",
+        "ResultStat3"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "extraKey",
+      "names": [
+        "ResultExtraKey"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "toggleStats",
+      "names": [
+        "ToggleStats"
+      ],
+      "component": "button",
+      "array": false
+    },
+    {
+      "field": "earnings",
+      "names": [
+        "ResultEarning0",
+        "ResultEarning1",
+        "ResultEarning2",
+        "ResultEarning3"
+      ],
+      "component": "text",
+      "array": true
+    },
+    {
+      "field": "pointsBoost",
+      "names": [
+        "ResultPointsBoost"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "batteryBoost",
+      "names": [
+        "ResultBatteryBoost"
+      ],
+      "component": "raw",
+      "array": false
+    },
+    {
+      "field": "gauge",
+      "names": [
+        "ResultGauge"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "recordLabel",
+      "names": [
+        "ResultRecordLabel"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "score",
+      "names": [
+        "ResultScore"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "grade",
+      "names": [
+        "ResultGrade"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "record",
+      "names": [
+        "ResultRecord"
+      ],
+      "component": "text",
+      "array": false
+    },
+    {
+      "field": "flash",
+      "names": [
+        "ResultsFlash"
+      ],
+      "component": "image",
+      "array": false
+    },
+    {
+      "field": "music",
+      "names": [
+        "ResultsMusic"
+      ],
+      "component": 82,
+      "array": false
+    },
+    {
+      "field": "sounds",
+      "names": [
+        "ResultsSounds"
+      ],
+      "component": 82,
+      "array": false
+    },
+    {
+      "field": "earningWindow",
+      "names": [
+        "ResultEarningWindow"
+      ],
+      "component": "raw",
+      "array": false
+    }
+  ],
+  "sceneBindings": {
+    "resultTitle": "ResultTitle",
+    "resultScore": "ResultScore",
+    "resultStatus": "ResultGauge",
+    "resultJudgements": [
+      "ResultJudge0",
+      "ResultJudge1",
+      "ResultJudge2",
+      "ResultJudge3",
+      "ResultJudge4",
+      "ResultJudge5"
+    ],
+    "resultMetrics": [
+      "ResultStat2",
+      "ResultStat0",
+      "ResultStat1",
+      "ResultStat3",
+      "ResultStat3",
+      "ResultStat3",
+      "ResultRecord"
+    ],
+    "resultRetry": "ResultRetry",
+    "resultBack": "ResultContinue"
+  }
+}
